@@ -1,4 +1,4 @@
-module MSPM0L
+module MSPM0
   def self.peripheral_set_power(gprcm : GPRCM.class, enable : Bool) : Bool forall GPRCM
     if enable
       GPRCM::PWREN.set(key: :key, enable: :enable)

@@ -1,14 +1,10 @@
-module MSPM0L::GPIO
+module MSPM0::GPIO
   def self.peripheral_power=(enable : Bool) : Bool
-    MSPM0L.peripheral_set_power(GPIOA::GPRCM0, enable)
+    MSPM0.peripheral_set_power(GPIOA::GPRCM0, enable)
   end
 
   def self.peripheral_power : Bool
-    MSPM0L.peripheral_get_power(GPIOA::GPRCM0)
-  end
-
-  def self.[](num : UInt32) : GPIO
-    GPIO.new(num)
+    MSPM0.peripheral_get_power(GPIOA::GPRCM0)
   end
 
   enum Direction
@@ -20,16 +16,18 @@ module MSPM0L::GPIO
     abstract def gpio_num : Int32
 
     def direction : Direction
-      MSPM0L.ensure_power(GPIOA::GPRCM0)
+      MSPM0.ensure_power(GPIOA::GPRCM0)
 
       GPIOA::DOE31_0.value.to_int.bit?(gpio_num)
     end
 
     def output! : Output
-      MSPM0L.ensure_power(GPIOA::GPRCM0)
+      MSPM0.ensure_power(GPIOA::GPRCM0)
 
       GPIOA::DOESET31_0.value = GPIOA::DOESET31_0.new(1_u32 << gpio_num)
-      Output.new(gpio_num)
+      {% begin %}
+        {{@type}}::Output.new(gpio_num)
+      {% end %}
     end
 
     module Output
@@ -48,7 +46,7 @@ module MSPM0L::GPIO
   end
 
   {% for i in 0..31 %}
-    module GPIO{{i}}
+    module A{{i}}
       extend Impl
 
       def self.gpio_num : Int32
@@ -62,7 +60,7 @@ module MSPM0L::GPIO
           {{i}}
         end
 
-        def self.new(gpio_num : Int32) : Output
+        def self.new(gpio_num : Int32) : Impl::Output
           Output
         end
       end

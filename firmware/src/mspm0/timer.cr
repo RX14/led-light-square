@@ -1,4 +1,4 @@
-module MSPM0L::Timer
+module MSPM0::Timer
   enum ClockSource
     BUSCLK
     MFCLK
@@ -50,15 +50,15 @@ module MSPM0L::Timer
 
   module Impl(TIMx)
     def peripheral_power=(enable : Bool) : Bool
-      MSPM0L.peripheral_set_power(TIMx::GPRCM0, enable)
+      MSPM0.peripheral_set_power(TIMx::GPRCM0, enable)
     end
 
     def peripheral_power : Bool
-      MSPM0L.peripheral_get_power(TIMx::GPRCM0)
+      MSPM0.peripheral_get_power(TIMx::GPRCM0)
     end
 
     def configure_clock(*, source : ClockSource, clkdiv : Int32 = 1, prescale : Int32 = 1)
-      MSPM0L.ensure_power(TIMx::GPRCM0)
+      MSPM0.ensure_power(TIMx::GPRCM0)
 
       panic("Invalid timer clkdiv value") unless 1 <= clkdiv <= 8
       panic("Invalid timer prescale value") unless 1 <= prescale <= 256
@@ -83,7 +83,7 @@ module MSPM0L::Timer
     end
 
     def count_mode=(cm : CountMode) : CountMode
-      MSPM0L.ensure_power(TIMx::GPRCM0)
+      MSPM0.ensure_power(TIMx::GPRCM0)
 
       case cm
       in .up?
@@ -98,7 +98,7 @@ module MSPM0L::Timer
     end
 
     def count_mode : CountMode
-      MSPM0L.ensure_power(TIMx::GPRCM0)
+      MSPM0.ensure_power(TIMx::GPRCM0)
 
       case TIMx::COUNTERREGS0::CTRCTL.cm
       in .up?      then CountMode::Up
@@ -108,7 +108,7 @@ module MSPM0L::Timer
     end
 
     def repeat=(repeat : Bool) : Bool
-      MSPM0L.ensure_power(TIMx::GPRCM0)
+      MSPM0.ensure_power(TIMx::GPRCM0)
 
       if repeat
         TIMx::COUNTERREGS0::CTRCTL.repeat = :val_1
@@ -120,13 +120,13 @@ module MSPM0L::Timer
     end
 
     def repeat : Bool
-      MSPM0L.ensure_power(TIMx::GPRCM0)
+      MSPM0.ensure_power(TIMx::GPRCM0)
 
       TIMx::COUNTERREGS0::CTRCTL.repeat.val_1?
     end
 
     def advance_source=(advance_source : AdvanceSource)
-      MSPM0L.ensure_power(TIMx::GPRCM0)
+      MSPM0.ensure_power(TIMx::GPRCM0)
 
       case advance_source
       when .timclk?, .pin0?
@@ -154,7 +154,7 @@ module MSPM0L::Timer
     end
 
     def advance_source : AdvanceSource
-      MSPM0L.ensure_power(TIMx::GPRCM0)
+      MSPM0.ensure_power(TIMx::GPRCM0)
 
       case TIMx::COUNTERREGS0::CTRCTL.cac
       when .ccctl0_acond?
@@ -179,13 +179,13 @@ module MSPM0L::Timer
     end
 
     def load_value=(val : UInt16) : UInt16
-      MSPM0L.ensure_power(TIMx::GPRCM0)
+      MSPM0.ensure_power(TIMx::GPRCM0)
 
       TIMx::COUNTERREGS0::LOAD.ld = val
     end
 
     def load_value : UInt16
-      MSPM0L.ensure_power(TIMx::GPRCM0)
+      MSPM0.ensure_power(TIMx::GPRCM0)
 
       TIMx::COUNTERREGS0::LOAD.ld
     end
@@ -214,19 +214,19 @@ module MSPM0L::Timer
 
     module CC(TIMx, CC, CCACT)
       def value=(val : UInt16) : UInt16
-        MSPM0L.ensure_power(TIMx::GPRCM0)
+        MSPM0.ensure_power(TIMx::GPRCM0)
 
         CC.ccval = val
       end
 
       def value : UInt16
-        MSPM0L.ensure_power(TIMx::GPRCM0)
+        MSPM0.ensure_power(TIMx::GPRCM0)
 
         CC.ccval
       end
 
       def pin_dir=(dir : GPIO::Direction) : GPIO::Direction
-        MSPM0L.ensure_power(TIMx::GPRCM0)
+        MSPM0.ensure_power(TIMx::GPRCM0)
 
         case CC::ADDRESS
         when TIMx::COUNTERREGS0::CC_01_0::ADDRESS
@@ -247,7 +247,7 @@ module MSPM0L::Timer
       end
 
       def pin_dir : GPIO::Direction
-        MSPM0L.ensure_power(TIMx::GPRCM0)
+        MSPM0.ensure_power(TIMx::GPRCM0)
 
         case CC::ADDRESS
         when TIMx::COUNTERREGS0::CC_01_0::ADDRESS
@@ -266,7 +266,7 @@ module MSPM0L::Timer
       end
 
       def zero_pin_action=(action : PinAction) : PinAction
-        MSPM0L.ensure_power(TIMx::GPRCM0)
+        MSPM0.ensure_power(TIMx::GPRCM0)
 
         case action
         in .disabled? then CCACT.zact = :disabled
@@ -279,7 +279,7 @@ module MSPM0L::Timer
       end
 
       def zero_pin_action : PinAction
-        MSPM0L.ensure_power(TIMx::GPRCM0)
+        MSPM0.ensure_power(TIMx::GPRCM0)
 
         case CCACT.zact
         in .disabled?   then PinAction::Disabled
@@ -290,7 +290,7 @@ module MSPM0L::Timer
       end
 
       def compare_up_pin_action=(action : PinAction) : PinAction
-        MSPM0L.ensure_power(TIMx::GPRCM0)
+        MSPM0.ensure_power(TIMx::GPRCM0)
 
         case action
         in .disabled? then CCACT.cuact = :disabled
@@ -303,7 +303,7 @@ module MSPM0L::Timer
       end
 
       def compare_up_pin_action : PinAction
-        MSPM0L.ensure_power(TIMx::GPRCM0)
+        MSPM0.ensure_power(TIMx::GPRCM0)
 
         case CCACT.cuact
         in .disabled?   then PinAction::Disabled
@@ -315,51 +315,25 @@ module MSPM0L::Timer
     end
   end
 
-  module G0
-    extend Impl(TIMG0)
+  {% for i in {0, 1, 2, 4} %}
+    module G{{i}}
+      extend Impl(TIMG{{i}})
 
-    module CC0
-      extend Impl::CC(TIMG0, TIMG0::COUNTERREGS0::CC_01_0, TIMG0::COUNTERREGS0::CCACT_01_0)
+      module CC0
+        extend Impl::CC(
+          TIMG{{i}},
+          TIMG{{i}}::COUNTERREGS0::CC_01_0,
+          TIMG{{i}}::COUNTERREGS0::CCACT_01_0
+        )
+      end
+
+      module CC1
+        extend Impl::CC(
+          TIMG{{i}},
+          TIMG{{i}}::COUNTERREGS0::CC_01_1,
+          TIMG{{i}}::COUNTERREGS0::CCACT_01_1
+        )
+      end
     end
-
-    module CC1
-      extend Impl::CC(TIMG0, TIMG0::COUNTERREGS0::CC_01_1, TIMG0::COUNTERREGS0::CCACT_01_1)
-    end
-  end
-
-  module G1
-    extend Impl(TIMG1)
-
-    module CC0
-      extend Impl::CC(TIMG1, TIMG1::COUNTERREGS0::CC_01_0, TIMG1::COUNTERREGS0::CCACT_01_0)
-    end
-
-    module CC1
-      extend Impl::CC(TIMG1, TIMG1::COUNTERREGS0::CC_01_1, TIMG1::COUNTERREGS0::CCACT_01_1)
-    end
-  end
-
-  module G2
-    extend Impl(TIMG2)
-
-    module CC0
-      extend Impl::CC(TIMG2, TIMG2::COUNTERREGS0::CC_01_0, TIMG2::COUNTERREGS0::CCACT_01_0)
-    end
-
-    module CC1
-      extend Impl::CC(TIMG2, TIMG2::COUNTERREGS0::CC_01_1, TIMG2::COUNTERREGS0::CCACT_01_1)
-    end
-  end
-
-  module G4
-    extend Impl(TIMG4)
-
-    module CC0
-      extend Impl::CC(TIMG4, TIMG4::COUNTERREGS0::CC_01_0, TIMG4::COUNTERREGS0::CCACT_01_0)
-    end
-
-    module CC1
-      extend Impl::CC(TIMG4, TIMG4::COUNTERREGS0::CC_01_1, TIMG4::COUNTERREGS0::CCACT_01_1)
-    end
-  end
+  {% end %}
 end

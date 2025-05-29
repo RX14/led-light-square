@@ -1,4 +1,4 @@
-module MSPM0L
+module MSPM0
   module Opamp(OPA)
     enum GainBandwidth
       High
@@ -39,7 +39,7 @@ module MSPM0L
       enable : Bool? = nil,
       output_pin_enabled : Bool? = nil,
     ) : Nil
-      MSPM0L.ensure_power(OPA::GPRCM0)
+      MSPM0.ensure_power(OPA::GPRCM0)
 
       unless gain_bandwidth.nil?
         case gain_bandwidth

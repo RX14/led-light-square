@@ -1,4 +1,4 @@
-module MSPM0L
+module MSPM0
   lib MemoryLayout
     $__section_data_flashaddr : UInt32
     $__section_data_start : Void
