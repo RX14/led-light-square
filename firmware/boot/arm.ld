@@ -10,6 +10,10 @@ SECTIONS
         KEEP(*(.isr_vector))
         *(.text)
         *(.text.*)
+        *(.got)
+        *(.got.*)
+        *(.plt)
+        *(.plt.*)
         *(.rodata)
         *(.rodata.*)
         . = ALIGN(4);

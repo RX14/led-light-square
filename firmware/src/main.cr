@@ -1,5 +1,6 @@
 require "./bindings/*"
 require "./mspm0/*"
+require "./4b5b"
 
 MSPM0.init
 

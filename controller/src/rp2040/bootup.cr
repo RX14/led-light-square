@@ -75,10 +75,7 @@ module RP2040::Bootup
     CLOCKS::CLK_SYS_RESUS_CTRL.enable = false
 
     # TODO: non-default XOSC startup delay
-
-    XOSC::CTRL.set(enable: :enable, freq_range: :val_1_15MHZ)
-    until XOSC::STATUS.stable
-    end
+    XOSC.configure(12.mhz)
 
     # Select known-good sources for CLK_SYS and CLK_REF, in case they are selecting
     # PLLs we are about to configure.
