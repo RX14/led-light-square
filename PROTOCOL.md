@@ -1,0 +1,69 @@
+# LED Light Square — Tile Bus Protocol
+
+## Electrical
+
+- Single wire, 3.3V logic, idle high (held by a pull-up on the controller board).
+- Asynchronous serial, 8N1, 4800 baud.
+- One driver at a time. Devices drive the bus only while transmitting; at all
+  other times their pin is high-Z.
+- Every message ends with a stop bit (driven high, one bit period) before the
+  driver releases.
+- Turnaround: a device may begin driving no earlier than 2 bit periods after
+  the start of the controller's stop bit — equivalently, the bus sits
+  undriven for at least one bit period after the stop bit ends. The same
+  applies before the controller begins the next command.
+
+## Framing
+
+```
+request:   dest u8 | cmd u8 | args ...     | crc8
+response:  src  u8 | cmd u8 | payload ...  | crc8
+```
+
+- `dest` / `src`: device id (u8). Boards boot with id 0.
+- CRC-8, polynomial 0x07 (x^8 + x^2 + x + 1), init 0x00. Detects all
+  odd-weight error patterns and all bursts up to 8 bits.
+- A device responds only to requests addressed to it, and only when the
+  request's CRC is valid.
+- The response must begin within 50 ms of the command's stop bit. If none
+  does, or the response fails its CRC, the controller re-sends the command.
+
+## Domain terms
+
+- **target** — the value the current command is heading for.
+- **current** — the value the panel is delivering right now.
+
+## Units
+
+Every value field is u16.
+
+| quantity    | unit |
+|-------------|------|
+| brightness  | perceptual level, 0–65535 = 0–100% of panel peak output at any colour |
+| CCT         | centimireds (15385 = 6500K, 37037 = 2700K) |
+| ticks       | 100 ms (0 = jump; maximum ≈ 1.8 h) |
+| temperature | centikelvin |
+| voltage     | millivolts |
+
+## Commands
+
+| op   | name            | request               | response                                     |
+|------|-----------------|-----------------------|----------------------------------------------|
+| 0x01 | SET_BRIGHTNESS  | target u16, ticks u16 | status u8                                    |
+| 0x02 | SET_CCT         | target u16, ticks u16 | status u8                                    |
+| 0x10 | GET_FW_VER      | —                     | version u8                                   |
+| 0x11 | GET_BRIGHTNESS  | —                     | current u16, target u16, remaining_ticks u16 |
+| 0x12 | GET_CCT         | —                     | current u16, target u16, remaining_ticks u16 |
+| 0x13 | GET_TEMP        | —                     | centikelvin u16                              |
+| 0x14 | GET_VLED_V      | —                     | mV u16                                       |
+| 0x15 | GET_2700K_V     | —                     | mV u16                                       |
+| 0x16 | GET_6500K_V     | —                     | mV u16                                       |
+| 0xF0 | SET_ID          | id u8                 | status u8                                    |
+
+## Status codes
+
+| code | meaning |
+|------|---------|
+| 0    | OK      |
+
+Further codes are defined during implementation.
