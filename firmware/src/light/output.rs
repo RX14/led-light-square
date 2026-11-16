@@ -1,0 +1,143 @@
+//! Writes the PWM registers that set the LED current, and brings up the PWM
+//! timer and the two buffer amplifiers that drive the LED strings.
+//!
+//! [`set`] takes two fractions between 0 and each channel's maximum current.
+//! Every value it writes to the compare registers lands in
+//! `BASE..=BASE + RANGE` by construction: the clamp bounds each fraction to
+//! [0, 1], the map is affine with non-negative RANGE, and rounding adds at
+//! most half a count. The clamp is `max` then `min` on purpose — the f32
+//! operations ignore NaN, so the other order would send NaN to full output;
+//! this order sends it to dark.
+//!
+//! The fractional count (`BASE + frac * RANGE`, before rounding) is where
+//! the dither will later take over. That change stays inside `set`.
+//!
+//! This module owns TIMG0 and the two OPAs: no register of theirs is
+//! written anywhere else.
+
+use embassy_mspm0::gpio::Pin;
+use embassy_mspm0::pac;
+use embassy_mspm0::pac::opa::vals as opa_vals;
+use embassy_mspm0::pac::tim::vals;
+use embassy_mspm0::tim::TimerPin;
+use embassy_mspm0::{Peri, peripherals};
+
+/// Calibration of the LED current-control leg: BASE is the PWM count at zero
+/// LED current (the bias floor of the amplifier chain), BASE + RANGE is full
+/// channel current. These are this unit's calibrated values.
+pub const BASE_6500K: u16 = 91;
+pub const RANGE_6500K: u16 = 9910;
+pub const BASE_2700K: u16 = 85;
+pub const RANGE_2700K: u16 = 3955;
+
+/// Writes both channels' PWM compare values from fractions between 0 and
+/// each channel's maximum current. 0.0 lands on BASE, 1.0 lands on
+/// BASE + RANGE, rounded to the nearer count (floor would bias dark by one
+/// count, ~50 µA, exactly where output is thinnest).
+pub fn set(frac_warm: f32, frac_cool: f32) {
+    let frac_warm = frac_warm.max(0.0).min(1.0);
+    let frac_cool = frac_cool.max(0.0).min(1.0);
+
+    let t = pac::TIMG0;
+    t.counterregs(0)
+        .cc(0)
+        .write_value(libm::roundf(BASE_6500K as f32 + frac_cool * RANGE_6500K as f32) as u32);
+    t.counterregs(0)
+        .cc(1)
+        .write_value(libm::roundf(BASE_2700K as f32 + frac_warm * RANGE_2700K as f32) as u32);
+}
+
+/// Brings up TIMG0's PWM and the two buffer amplifiers. The compare
+/// registers are explicitly zeroed — not trusted from the reset value — so
+/// the panel is dark until something calls [`set`].
+pub fn init(
+    _tim: Peri<'static, peripherals::TIMG0>,
+    c0: Peri<'static, peripherals::PA23>,
+    c1: Peri<'static, peripherals::PA13>,
+) {
+    let t = pac::TIMG0;
+
+    // Pin muxing before any peripheral configuration.
+    pac::IOMUX.pincm(c0.pin_cm() as usize).write(|w| {
+        w.set_pf(c0.pf_num());
+        w.set_pc(true);
+        w.set_inena(true);
+    });
+    pac::IOMUX.pincm(c1.pin_cm() as usize).write(|w| {
+        w.set_pf(c1.pf_num());
+        w.set_pc(true);
+        w.set_inena(true);
+    });
+
+    t.gprcm(0).pwren().write(|w| {
+        w.set_enable(true);
+        w.set_key(vals::PwrenKey::Key);
+    });
+    cortex_m::asm::delay(4); // settle before further register access
+
+    // Undivided bus clock (32 MHz) and the full 16-bit count for maximum
+    // duty resolution: the carrier runs at 32 MHz/65536 ≈ 488 Hz, and one
+    // count of duty is ~50 µA of LED current.
+    t.clksel().write(|w| w.set_busclk_sel(true));
+    t.clkdiv().write(|w| w.set_ratio(0));
+    t.commonregs(0).cps().write(|w| w.set_pcnt(0));
+    t.commonregs(0).cclkctl().write(|w| w.set_clken(true));
+
+    // Free-running up-counter, advancing on every timer clock.
+    t.counterregs(0).ctrctl().modify(|w| {
+        w.set_cm(vals::Cm::Up);
+        w.set_repeat(vals::Repeat::Repeat1);
+        w.set_cac(vals::CxC::Cctl0);
+    });
+    t.counterregs(0).ccctl(0).modify(|w| w.set_acond(vals::Acond::Timclk));
+
+    t.counterregs(0).load().write_value(u16::MAX as u32);
+    t.counterregs(0).cc(0).write_value(0);
+    t.counterregs(0).cc(1).write_value(0);
+
+    // Output high at zero, low at compare: duty = CC / 65536.
+    for ch in [0, 1] {
+        t.counterregs(0).ccact(ch).modify(|w| {
+            w.set_zact(vals::Act::CcpHigh);
+            w.set_cuact(vals::Act::CcpLow);
+        });
+    }
+
+    t.commonregs(0).ccpd().write(|w| {
+        w.set_c0ccp(0, true);
+        w.set_c0ccp(1, true);
+    });
+
+    t.counterregs(0).ctrctl().modify(|w| w.set_en(true));
+    defmt::info!("init: pwm");
+
+    init_opa(pac::OPA0);
+    defmt::info!("init: opa0 ready");
+    init_opa(pac::OPA1);
+    defmt::info!("init: opa1 ready");
+}
+
+/// The OPA is analog IP with no driver anywhere in the HAL.
+///
+/// The output pin is only connected once the amplifier core reports ready, so
+/// the pin never drives an undefined level during power-up.
+fn init_opa(opa: pac::opa::Opa) {
+    opa.gprcm().pwren().write(|w| {
+        w.set_enable(true);
+        w.set_key(opa_vals::PwrenKey::Key);
+    });
+    cortex_m::asm::delay(4); // settle before further register access
+
+    opa.cfgbase().write(|w| {
+        w.set_gbw(opa_vals::Gbw::Highgain);
+        w.set_rri(true);
+    });
+    opa.cfg().write(|w| {
+        w.set_psel(opa_vals::Psel::Extpin0);
+        w.set_nsel(opa_vals::Nsel::Extpin0);
+    });
+    opa.ctl().write(|w| w.set_enable(true));
+    while !opa.stat().read().rdy() {}
+
+    opa.cfg().modify(|w| w.set_outpin(true));
+}

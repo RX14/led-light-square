@@ -5,3 +5,16 @@
 #![cfg_attr(not(test), no_std)]
 
 pub mod light;
+
+// Host tests link no RTT logger, so defmt needs one of its own.
+#[cfg(test)]
+#[defmt::global_logger]
+struct TestLogger;
+
+#[cfg(test)]
+unsafe impl defmt::Logger for TestLogger {
+    fn acquire() {}
+    unsafe fn write(_bytes: &[u8]) {}
+    unsafe fn flush() {}
+    unsafe fn release() {}
+}
