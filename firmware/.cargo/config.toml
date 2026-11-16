@@ -2,8 +2,8 @@
 # replace MSPM0L1306 with your chip as listed in `probe-rs chip list`
 runner = "probe-rs run --chip MSPM0L1306 --protocol=swd"
 
-[build]
-target = "thumbv6m-none-eabi"
+[alias]
+fw = "build --features firmware --target thumbv6m-none-eabi"
 
 [env]
 DEFMT_LOG = "trace"
