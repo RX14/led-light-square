@@ -43,3 +43,39 @@ module-level doc comments of the real firmware, not here.
   starves lows. Patch it out when tapping the tile bus.
 - 52.3k source = overdamped — ringing is not a hypothesis worth having.
 - Tile ROSC measured ~2.4% fast @ 4800 baud against the Glasgow crystal.
+
+## IOMUX (pin mux)
+
+- `pincm` in the chip metadata is the datasheet's 1-based register *number*;
+  the PAC's `IOMUX.pincm(n)` indexes from 0 (the HAL's `gpio_pincm()` subtracts
+  1). Hardcoding the metadata value as the index — done in the first bring-up
+  and AGAIN in the echo demo — silently configures a different pad: the target
+  pin still receives (the HAL muxed it) but never drives, which reads exactly
+  like a dead wire or a dead pad. Rule: take the index from `pin.pin_cm()`,
+  never from the metadata, and never assume a PA_n ↔ PINCM[n] correspondence
+  (that same assumption produced the wrong pad guesses in bring-up).
+
+## Comm window (half-duplex TX/RX)
+
+- A response started while the sender is still transmitting (a valid frame
+  *prefix* — the demo's length cap invented a boundary mid-transmission)
+  collides on the wire. That collision is survivable: the echo is corrupted and
+  the state machine recovers. What made it look like an "unrecoverable wedge"
+  was `debug_assert!(!busy())` in the respond path — a debug build PANICKED the
+  moment the collision left the receiver mid-byte (BUSY=1), and panic-probe
+  parks the chip in a HardFault_ loop. Rule: asserts on conditions the outside
+  world can produce are landmines; log-and-continue. And when the bench goes
+  totally silent, attach GDB and read the PC first — a loaded ELF names the
+  panic site in one backtrace, before any theory about the bus.
+- `monitor reset` is a no-op on this SWD wiring (no SRST line). The flash
+  ritual's `load` is what actually restarts the core, as does a power cycle.
+  A panicked chip is therefore a brick until reflash — budget accordingly.
+
+## TRM (SLAU847F)
+
+- The reference manual has real doc bugs: the UART STAT flag table is garbled
+  (RXFE/TXFE descriptions contradict themselves), and the TIMx PDBGCTL
+  "Reset = 00000000h" is wrong — silicon resets to 0x03 (verified on an
+  untouched timer, and the only HAL write site sets FREE on its own timer
+  only). Rule: cross-check register reset values with a readback before
+  relying on them; a one-line TRM claim is not ground truth.
