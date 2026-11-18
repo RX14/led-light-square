@@ -104,7 +104,7 @@ pub fn cct_state() -> (f32, f32, u16) {
 /// snapshot; the watchdog kick joins when watchdog.rs exists.
 #[cfg(target_os = "none")]
 #[embassy_executor::task]
-pub async fn run() -> ! {
+pub async fn run(mut wdt: embassy_mspm0::wwdt::Watchdog) -> ! {
     use embassy_time::{Duration, Ticker};
 
     const TEMP_C: f32 = 25.0;
@@ -116,6 +116,7 @@ pub async fn run() -> ! {
         let (warm, cool) = super::mixer::mix(brightness, mireds, TEMP_C);
         defmt::trace!("tick: frac_w={=f32} frac_c={=f32}", warm, cool);
         super::output::set(warm, cool);
+        wdt.pet();
     }
 }
 

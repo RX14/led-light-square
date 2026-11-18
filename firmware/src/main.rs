@@ -7,17 +7,21 @@ use panic_probe as _;
 use firmware::bus::link;
 use firmware::light::output;
 use firmware::light::ramp;
+use firmware::watchdog;
 
 #[embassy_executor::main]
 async fn main(spawner: embassy_executor::Spawner) -> ! {
     let p = embassy_mspm0::init(embassy_mspm0::Config::default());
+    // Stops the embassy timebase while the core is halted.
+    embassy_mspm0::pac::TIMG1.pdbgctl().write(|w| w.set_free(false));
     defmt::info!("init: clocks");
+    let wdt = watchdog::init(p.WWDT0);
     output::init(p.TIMG0, p.PA23, p.PA13);
 
     spawner.spawn(link::run(p.UART1, p.PA11, p.TIMG2, 0).unwrap()); // boots with id 0
     ramp::set_brightness(1.0, 0);
     let _ = ramp::set_cct(210.0, 0);
-    spawner.spawn(ramp::run().unwrap());
+    spawner.spawn(ramp::run(wdt).unwrap());
     defmt::info!("init: done");
 
     loop {

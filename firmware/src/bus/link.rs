@@ -39,7 +39,13 @@ const RX_TIMEOUT: Duration = Duration::from_micros((15 * 1_000_000 / BAUD_RATE) 
 
 /// Under the controller's 50 ms re-send: a handler that outlives this
 /// would drive into the re-send and collide, so it panics instead.
-const TX_TIMEOUT: Duration = Duration::from_millis(40);
+const RESPONSE_TIMEOUT: Duration = Duration::from_millis(40);
+
+/// How long a transmission may take once driving: the longest legal frame
+/// on the wire plus 50 ms.
+const TRANSMIT_TIMEOUT: Duration = Duration::from_millis(
+    MAX_FRAME as u64 * SLOTS_PER_BYTE as u64 * 1000 / BAUD_RATE as u64 + 50,
+);
 
 /// Sized to the largest message plus its header and crc bytes.
 const MAX_FRAME: usize = 24;
@@ -302,7 +308,7 @@ pub async fn run(
 
         defmt::info!("command {=u8}", buf[1]);
         // respond
-        let response = match with_timeout(TX_TIMEOUT, handler::handle(request)).await {
+        let response = match with_timeout(RESPONSE_TIMEOUT, handler::handle(request)).await {
             Ok(response) => response,
             Err(_) => panic!("handler exceeded the response window"),
         };
@@ -319,7 +325,9 @@ pub async fn run(
         }
         defmt::debug!("responding {=usize} bytes", frame + 1);
         enter_bus_tx(pincm);
-        transmit(&out[..frame + 1]).await;
+        if with_timeout(TRANSMIT_TIMEOUT, transmit(&out[..frame + 1])).await.is_err() {
+            panic!("transmit exceeded the wire budget");
+        }
         leave_bus_tx(pincm, pf_rx);
     }
 }
