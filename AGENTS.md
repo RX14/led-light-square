@@ -120,3 +120,9 @@ module-level doc comments of the real firmware, not here.
   and corrupted ~20% of responses at random. Moving the computation outside
   the lock took the identical run from 39/50 answered to 50/50. Rule: a
   critical section covers state access — compute outside, copy results in.
+
+## Panics
+
+- Panics are allowed only where the only sensible response is a watchdog
+  reset. Everything else either does something safe (possibly nothing) or
+  returns an error.
