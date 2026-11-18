@@ -641,3 +641,14 @@ macro_rules! impl_adc_pin {
         }
     };
 }
+
+/// The die temperature sensor (channel 11 on MSPM0L130x).
+pub struct TempSensor;
+
+impl<T: Instance> SealedAdcChannel<T> for TempSensor {
+    fn channel(&self) -> u8 {
+        11
+    }
+}
+
+impl<T: Instance> AdcChannel<T> for TempSensor {}

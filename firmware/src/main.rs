@@ -7,6 +7,7 @@ use panic_probe as _;
 use firmware::bus::link;
 use firmware::light::output;
 use firmware::light::ramp;
+use firmware::measure;
 use firmware::watchdog;
 
 #[embassy_executor::main]
@@ -19,6 +20,7 @@ async fn main(spawner: embassy_executor::Spawner) -> ! {
     output::init(p.TIMG0, p.PA23, p.PA13);
 
     spawner.spawn(link::run(p.UART1, p.PA11, p.TIMG2, 0).unwrap()); // boots with id 0
+    spawner.spawn(measure::run(p.ADC0, p.PA27, p.PA21, p.PA15).unwrap());
     ramp::set_brightness(1.0, 0);
     let _ = ramp::set_cct(210.0, 0);
     spawner.spawn(ramp::run(wdt).unwrap());

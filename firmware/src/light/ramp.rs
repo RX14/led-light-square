@@ -99,21 +99,18 @@ pub fn cct_state() -> (f32, f32, u16) {
 }
 
 /// The 10 ms loop: lighting state to drive fractions to PWM registers.
-///
-/// Temperature is fixed at bench ambient until measure.rs provides the
-/// snapshot; the watchdog kick joins when watchdog.rs exists.
 #[cfg(target_os = "none")]
 #[embassy_executor::task]
 pub async fn run(mut wdt: embassy_mspm0::wwdt::Watchdog) -> ! {
     use embassy_time::{Duration, Ticker};
 
-    const TEMP_C: f32 = 25.0;
     let mut ticker = Ticker::every(Duration::from_millis(10));
     defmt::info!("lighting task: started");
     loop {
         ticker.next().await;
         let (brightness, mireds) = critical_section::with(|cs| LIGHTS.borrow(cs).borrow_mut().step());
-        let (warm, cool) = super::mixer::mix(brightness, mireds, TEMP_C);
+        let temp = crate::measure::get().temp_c;
+        let (warm, cool) = super::mixer::mix(brightness, mireds, temp);
         defmt::trace!("tick: frac_w={=f32} frac_c={=f32}", warm, cool);
         super::output::set(warm, cool);
         wdt.pet();

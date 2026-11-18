@@ -11,6 +11,10 @@ pub mod error;
 #[cfg(target_os = "none")]
 pub mod watchdog;
 
+
+#[cfg(target_os = "none")]
+pub mod measure;
+
 // Host tests link no RTT logger, so defmt needs one of its own.
 #[cfg(test)]
 #[defmt::global_logger]
