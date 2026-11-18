@@ -79,3 +79,44 @@ module-level doc comments of the real firmware, not here.
   untouched timer, and the only HAL write site sets FREE on its own timer
   only). Rule: cross-check register reset values with a readback before
   relying on them; a one-line TRM claim is not ground truth.
+- Reading rule before touching a peripheral: the entire chapter, plus the
+  first 10 pages of registers, in order — no skips, no grep-hopping between
+  register tables.
+
+## Logging
+
+- Levels: `info` = a received command and other events; `debug` = how we got
+  there (the path that produced the event); `trace` = anything spammy enough to
+  make the log hard to read (the 100 Hz tick stream). `warn`/`error` =
+  wrongness.
+- Compile with `debug` when debugging; the standing default is `info`.
+- Never invent info just to log: only what is already computed, and no added
+  complexity due to logging. ISRs may log too — just be careful.
+
+- Don't log conditionally — log the value always, so a null result is visible;
+  silence is ambiguous.
+
+## Testing
+
+- Any wire timing under test must be injected in gateware: host-side sleeps
+  carry USB and process jitter the same size as the bit periods being
+  measured, and the conclusions drawn from them are void. The owner of the
+  bit clock generates the stimulus.
+
+- The BMP's RTT state lives in the probe and persists across GDB sessions:
+  bare `monitor rtt` is status only. While a session is attached and armed,
+  polling halts the CPU repeatedly (halting I/O) — measured: with the timing
+  bug fixed, that alone corrupts ~20% of bus responses; the identical build
+  with the reader off runs 50/50. Wire-integrity measurements need the reader
+  off; functional logging is fine. And the state is invisible and persistent,
+  so check `monitor rtt` before trusting what an instrument is doing.
+
+## Critical sections
+
+- `critical_section::with` masks interrupts for its whole duration, so real
+  computation inside one silently delays ISR-driven timing. The lighting tick
+  ran the mixer's soft-float math inside its state lock: up to 121 us of
+  masked interrupts stretched the bus bit engine's bits (0.6 of a bit period)
+  and corrupted ~20% of responses at random. Moving the computation outside
+  the lock took the identical run from 39/50 answered to 50/50. Rule: a
+  critical section covers state access — compute outside, copy results in.
