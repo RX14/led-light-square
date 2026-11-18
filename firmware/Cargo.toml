@@ -20,19 +20,19 @@ firmware = [
 bin-proto = { version = "=1.0.0", default-features = false, features = ["derive"] }
 libm = "0.2"
 critical-section = "1"
-embassy-mspm0 = { git = "https://github.com/embassy-rs/embassy", optional = true, features = [
+embassy-mspm0 = { path = "../vendor/embassy/embassy-mspm0", optional = true, features = [
     "mspm0l1306rhb",
     "rt",
     "time-driver-timg1",
     "defmt",
     "unstable-pac",
 ] }
-embassy-executor = { git = "https://github.com/embassy-rs/embassy", optional = true, features = [
+embassy-executor = { path = "../vendor/embassy/embassy-executor", optional = true, features = [
     "platform-cortex-m",
     "executor-thread",
 ] }
-embassy-time = { git = "https://github.com/embassy-rs/embassy", optional = true, features = ["defmt"] }
-embassy-sync = { git = "https://github.com/embassy-rs/embassy", optional = true }
+embassy-time = { path = "../vendor/embassy/embassy-time", optional = true, features = ["defmt"] }
+embassy-sync = { path = "../vendor/embassy/embassy-sync", optional = true }
 cortex-m = { version = "0.7.6", optional = true, features = ["inline-asm", "critical-section-single-core"] }
 cortex-m-rt = { version = "0.7.0", optional = true }
 defmt = "1.0.1"
