@@ -19,6 +19,14 @@ module-level doc comments of the real firmware, not here.
 - Instruments can lie by omission: the Glasgow analyzer looked broken for hours
   — my 5s kill timeout was cutting off its ~30s bitstream synthesis. Verify an
   instrument against a known signal before distrusting it or theorising.
+- RTT capture over a piped `cat` silently runs against a cooked tty: the
+  kernel line-buffers the binary stream (only newline-delimited scraps ever
+  arrive) and mangles bytes (icrnl/ixon). Sparse traffic looked like an
+  intermittent instrument; it was the tty. defmt-print sets the port raw only
+  when the port is its own stdin (its `serial` subcommand); piping defeats it.
+  Rule: use defmt-print normally — `defmt-print serial <port>` owns the port
+  and sets it raw. If piping is unavoidable, `stty -F <port> raw -echo -icanon
+  -ixon -icrnl` first.
 
 ## Timers (MSPM0 TIMx, SLAU847F §28.2.2)
 
@@ -43,6 +51,25 @@ module-level doc comments of the real firmware, not here.
   starves lows. Patch it out when tapping the tile bus.
 - 52.3k source = overdamped — ringing is not a hypothesis worth having.
 - Tile ROSC measured ~2.4% fast @ 4800 baud against the Glasgow crystal.
+- The BMP's GDB connection is single-attach and session-shaped: a second
+  connection freezes at the handshake, and killing a session that is attached
+  and continuing latches the BMP's DTR low — after that the BMP discards
+  every reply and all connects hang. Recovery is a DTR pulse (TIOCM ioctl) or
+  a BMP power cycle. Rule: one connection at a time, `detach` to end a
+  session; if the port goes silent anyway, re-sync DTR before debugging
+  anything else.
+- An on/off correlation across two builds looked decisive for a one-line
+  change blamed for an instrument dying; the confound (whether a live session
+  existed) moved with it, and a live register flip with everything else fixed
+  exonerated the line. Rule: correlation with uncontrolled instrument state is
+  a hypothesis; flip the suspected variable live.
+- Flash writes at 1 MHz failed 7/7 while the core was executing and succeeded
+  7/7 against a parked core (plus 1/1 mid-boot); the failure is "Error
+  writing data to flash" mid-`.text`, leaving a partial image that parks the
+  chip in HardFault — which is why the immediate retry works. One 500 kHz
+  write succeeded against a running core (n=1). Rule: the first write is a
+  freebie; retry before theorizing. Mechanism unproven: halting first did not
+  reliably help.
 
 ## IOMUX (pin mux)
 
@@ -103,13 +130,20 @@ module-level doc comments of the real firmware, not here.
   measured, and the conclusions drawn from them are void. The owner of the
   bit clock generates the stimulus.
 
-- The BMP's RTT state lives in the probe and persists across GDB sessions:
-  bare `monitor rtt` is status only. While a session is attached and armed,
-  polling halts the CPU repeatedly (halting I/O) — measured: with the timing
-  bug fixed, that alone corrupts ~20% of bus responses; the identical build
-  with the reader off runs 50/50. Wire-integrity measurements need the reader
-  off; functional logging is fine. And the state is invisible and persistent,
-  so check `monitor rtt` before trusting what an instrument is doing.
+- The BMP keeps the RTT *configuration* across GDB sessions, not the
+  *pumping*: search, drain and forwarding run only inside a connected session
+  with the target running. A silent targ port while `monitor rtt` reports
+  "enabled, found" is an unattended BMP, not a broken one — silence says
+  nothing about firmware until a live session is verified. Bare `monitor rtt`
+  is status only and lags the search (which runs on the poll timer): status
+  right after `enable` reads "not found" because nothing has searched yet;
+  `monitor rtt` `detect` is the synchronous verdict. While a session is
+  attached and armed, polling halts the CPU repeatedly (halting I/O) —
+  measured: with the timing bug fixed, that alone corrupts ~20% of bus
+  responses; the identical build with the reader off runs 50/50.
+  Wire-integrity measurements need the reader off; functional logging is fine.
+  And the state is invisible and persistent, so check `monitor rtt` before
+  trusting what an instrument is doing.
 
 ## Critical sections
 
