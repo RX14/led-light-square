@@ -9,6 +9,7 @@ firmware = [
     "dep:embassy-mspm0",
     "dep:embassy-executor",
     "dep:embassy-time",
+    "dep:embassy-sync",
     "dep:cortex-m",
     "dep:cortex-m-rt",
     "dep:defmt-rtt",
@@ -16,6 +17,7 @@ firmware = [
 ]
 
 [dependencies]
+bin-proto = { version = "=1.0.0", default-features = false, features = ["derive"] }
 libm = "0.2"
 critical-section = "1"
 embassy-mspm0 = { git = "https://github.com/embassy-rs/embassy", optional = true, features = [
@@ -30,6 +32,7 @@ embassy-executor = { git = "https://github.com/embassy-rs/embassy", optional = t
     "executor-thread",
 ] }
 embassy-time = { git = "https://github.com/embassy-rs/embassy", optional = true, features = ["defmt"] }
+embassy-sync = { git = "https://github.com/embassy-rs/embassy", optional = true }
 cortex-m = { version = "0.7.6", optional = true, features = ["inline-asm", "critical-section-single-core"] }
 cortex-m-rt = { version = "0.7.0", optional = true }
 defmt = "1.0.1"

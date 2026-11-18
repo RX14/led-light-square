@@ -6,12 +6,12 @@
 - Asynchronous serial, 8N1, 4800 baud.
 - One driver at a time. Devices drive the bus only while transmitting; at all
   other times their pin is high-Z.
-- Every message ends with a stop bit (driven high, one bit period) before the
-  driver releases.
-- Turnaround: a device may begin driving no earlier than 2 bit periods after
-  the start of the controller's stop bit — equivalently, the bus sits
-  undriven for at least one bit period after the stop bit ends. The same
-  applies before the controller begins the next command.
+- Every message ends with a stop bit (driven high) before the driver
+  releases. Within a message, bytes stream back-to-back: the stop bit width
+  and any idle before the next start bit never exceed 1.5 bit periods.
+- Between messages, the bus sits undriven for at least 10 bit periods. This
+  is what makes message boundaries detectable by silence alone. A reply is a
+  message like any other and follows its request after the same silence.
 
 ## Framing
 
@@ -21,6 +21,7 @@ response:  src  u8 | cmd u8 | payload ...  | crc8
 ```
 
 - `dest` / `src`: device id (u8). Boards boot with id 0.
+- A response's `cmd` is its request's `cmd` with the top bit set (0x80).
 - CRC-8, polynomial 0x07 (x^8 + x^2 + x + 1), init 0x00. Detects all
   odd-weight error patterns and all bursts up to 8 bits.
 - A device responds only to requests addressed to it, and only when the
@@ -35,7 +36,8 @@ response:  src  u8 | cmd u8 | payload ...  | crc8
 
 ## Units
 
-Every value field is u16.
+Every value field is u16; multi-byte values are little-endian (least
+significant byte first). The commit hash is a 160-bit value, sent the same way.
 
 | quantity    | unit |
 |-------------|------|
@@ -51,7 +53,7 @@ Every value field is u16.
 |------|-----------------|-----------------------|----------------------------------------------|
 | 0x01 | SET_BRIGHTNESS  | target u16, ticks u16 | status u8                                    |
 | 0x02 | SET_CCT         | target u16, ticks u16 | status u8                                    |
-| 0x10 | GET_FW_VER      | —                     | version u8                                   |
+| 0x10 | GET_FW_VER      | —                     | commit hash 160-bit                          |
 | 0x11 | GET_BRIGHTNESS  | —                     | current u16, target u16, remaining_ticks u16 |
 | 0x12 | GET_CCT         | —                     | current u16, target u16, remaining_ticks u16 |
 | 0x13 | GET_TEMP        | —                     | centikelvin u16                              |

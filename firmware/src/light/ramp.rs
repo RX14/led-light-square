@@ -62,14 +62,11 @@ impl Lights {
         }
     }
 
-    /// One 10 ms update: advance both ramps, then compute the two drive
-    /// fractions the output stage should show.
-    pub fn step(&mut self, temp_c: f32) -> (f32, f32) {
+    /// One 10 ms update: advance both ramps and return their values.
+    pub fn step(&mut self) -> (f32, f32) {
         self.brightness.tick();
         self.cct.tick();
-        let (brightness, ..) = self.brightness.state();
-        let (mireds, ..) = self.cct.state();
-        super::mixer::mix(brightness, mireds, temp_c)
+        (self.brightness.state().0, self.cct.state().0)
     }
 
 }
@@ -108,7 +105,8 @@ pub async fn run() -> ! {
     defmt::info!("lighting task: started");
     loop {
         ticker.next().await;
-        let (warm, cool) = critical_section::with(|cs| LIGHTS.borrow(cs).borrow_mut().step(TEMP_C));
+        let (brightness, mireds) = critical_section::with(|cs| LIGHTS.borrow(cs).borrow_mut().step());
+        let (warm, cool) = super::mixer::mix(brightness, mireds, TEMP_C);
         defmt::trace!("tick: frac_w={=f32} frac_c={=f32}", warm, cool);
         super::output::set(warm, cool);
     }
@@ -222,6 +220,6 @@ mod tests {
     #[test]
     fn step_feeds_the_mixer_its_own_state() {
         let mut lights = Lights::new(0.4, 250.0);
-        assert_eq!(lights.step(23.0), super::super::mixer::mix(0.4, 250.0, 23.0));
+        assert_eq!(lights.step(), (0.4, 250.0));
     }
 }

@@ -4,6 +4,7 @@
 use defmt_rtt as _;
 use panic_probe as _;
 
+use firmware::bus::link;
 use firmware::light::output;
 use firmware::light::ramp;
 
@@ -13,6 +14,7 @@ async fn main(spawner: embassy_executor::Spawner) -> ! {
     defmt::info!("init: clocks");
     output::init(p.TIMG0, p.PA23, p.PA13);
 
+    spawner.spawn(link::run(p.UART1, p.PA11, p.TIMG2, 0).unwrap()); // boots with id 0
     ramp::set_brightness(1.0, 0);
     ramp::set_cct(210.0, 0);
     spawner.spawn(ramp::run().unwrap());

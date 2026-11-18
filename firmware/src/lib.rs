@@ -5,6 +5,7 @@
 #![cfg_attr(not(test), no_std)]
 
 pub mod light;
+pub mod bus;
 
 // Host tests link no RTT logger, so defmt needs one of its own.
 #[cfg(test)]
