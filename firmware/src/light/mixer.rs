@@ -21,6 +21,8 @@
 //! drive fractions out, 1.0 at a channel's maximum current. The wire's
 //! u16 units are the codec's business.
 
+use crate::error::Error;
+
 // Base constants: stated, with provenance. Everything else derives.
 
 /// Luminous efficacy per LED at 85 °C, lm/A (datasheet).
@@ -53,6 +55,15 @@ const TOE_P: f32 = 0.08; // L* = 8
 const A: f32 = 1.16;
 const B: f32 = 0.16;
 const K_TOE: f32 = 9.033;
+
+/// Colour exists between the panel's bin centres.
+pub fn check_cct(mireds: f32) -> Result<(), Error> {
+    if (M_6500K..=M_2700K).contains(&mireds) {
+        Ok(())
+    } else {
+        Err(Error::CctOutOfRange)
+    }
+}
 
 /// Brightness is CIE L* of the output as a fraction of the panel's
 /// maximum. One cube, no roots.
@@ -207,6 +218,15 @@ mod tests {
         assert_eq!((wz, cz), (0.0, 0.0), "cutoff at T_MAX");
         let (wz, cz) = mix(0.5, 209.31, 200.0);
         assert_eq!((wz, cz), (0.0, 0.0), "beyond the cutoff");
+    }
+
+    #[test]
+    fn cct_range() {
+        assert!(check_cct(153.0876).is_ok());
+        assert!(check_cct(366.9585).is_ok());
+        assert!(check_cct(153.08).is_err());
+        assert!(check_cct(366.96).is_err());
+        assert!(check_cct(f32::NAN).is_err());
     }
 
     #[test]

@@ -67,5 +67,5 @@ significant byte first). The commit hash is a 160-bit value, sent the same way.
 | code | meaning |
 |------|---------|
 | 0    | OK      |
-
+| 1    | CCT out of range (SET_CCT target outside 15309–36695 centimireds) |
 Further codes are defined during implementation.

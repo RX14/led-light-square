@@ -1,6 +1,7 @@
 //! The bus's messages: requests and responses, and their wire encoding.
 
 use bin_proto::{BitDecode, BitEncode};
+use crate::error::Error;
 
 #[derive(BitDecode, BitEncode, PartialEq, Debug)]
 #[bin_proto(discriminant_type = u8)]
@@ -29,6 +30,16 @@ pub enum Request {
 #[bin_proto(discriminant_type = u8)]
 pub enum Status {
     Ok = 0,
+    CctOutOfRange = 1,
+}
+
+impl<T> From<Result<T, Error>> for Status {
+    fn from(result: Result<T, Error>) -> Self {
+        match result {
+            Ok(_) => Status::Ok,
+            Err(Error::CctOutOfRange) => Status::CctOutOfRange,
+        }
+    }
 }
 
 #[derive(BitDecode, BitEncode, PartialEq, Debug)]

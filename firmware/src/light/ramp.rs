@@ -8,6 +8,8 @@ use core::cell::RefCell;
 
 use critical_section::Mutex;
 
+use crate::error::Error;
+
 /// One channel of the lighting state.
 pub struct Ramp {
     target: f32,
@@ -41,7 +43,7 @@ impl Ramp {
         }
     }
 
-    /// Current value, target, and the 100 ms ticks left to get there.
+    /// Commanded value, target, and the 100 ms ticks left to get there.
     pub fn state(&self) -> (f32, f32, u16) {
         (self.commanded, self.target, ((self.steps + 9) / 10) as u16)
     }
@@ -78,9 +80,14 @@ pub fn set_brightness(target: f32, ticks: u16) {
     defmt::info!("set: brightness {=f32}, {=u32} ticks", target, ticks as u32);
 }
 
-pub fn set_cct(target: f32, ticks: u16) {
+pub fn set_cct(target: f32, ticks: u16) -> Result<(), Error> {
+    if let Err(e) = super::mixer::check_cct(target) {
+        defmt::warn!("set: cct refused, target {=f32} mireds", target);
+        return Err(e);
+    }
     critical_section::with(|cs| LIGHTS.borrow(cs).borrow_mut().cct.set(target, ticks));
     defmt::info!("set: cct {=f32} mireds, {=u32} ticks", target, ticks as u32);
+    Ok(())
 }
 
 pub fn brightness_state() -> (f32, f32, u16) {

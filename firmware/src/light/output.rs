@@ -47,6 +47,19 @@ pub fn set(frac_warm: f32, frac_cool: f32) {
         .write_value(libm::roundf(BASE_2700K as f32 + frac_warm * RANGE_2700K as f32) as u32);
 }
 
+/// Reads both channels' PWM compare values back and converts them to the
+/// same fractions [`set`] takes. A value below BASE (the zeroed registers
+/// before the first write) reads as 0.
+pub fn read() -> (f32, f32) {
+    let t = pac::TIMG0;
+    let cool = t.counterregs(0).cc(0).read();
+    let warm = t.counterregs(0).cc(1).read();
+    (
+        ((warm as f32 - BASE_2700K as f32) / RANGE_2700K as f32).clamp(0.0, 1.0),
+        ((cool as f32 - BASE_6500K as f32) / RANGE_6500K as f32).clamp(0.0, 1.0),
+    )
+}
+
 /// Brings up TIMG0's PWM and the two buffer amplifiers. The compare
 /// registers are explicitly zeroed — not trusted from the reset value — so
 /// the panel is dark until something calls [`set`].

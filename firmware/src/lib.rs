@@ -6,6 +6,7 @@
 
 pub mod light;
 pub mod bus;
+pub mod error;
 
 // Host tests link no RTT logger, so defmt needs one of its own.
 #[cfg(test)]

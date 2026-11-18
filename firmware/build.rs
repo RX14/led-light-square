@@ -7,11 +7,13 @@
 //! Cargo re-run the build script whenever `memory.x` is changed,
 //! updating `memory.x` ensures a rebuild of the application with the
 //! new memory settings.
+//! Also generates the firmware's identity: the commit hash of the source tree.
 
 use std::env;
 use std::fs::File;
 use std::io::Write;
 use std::path::PathBuf;
+use std::process::Command;
 
 fn main() {
     // Put `memory.x` in our output directory and ensure it's
@@ -34,4 +36,26 @@ fn main() {
     println!("cargo:rustc-link-arg-bins=-Tdefmt.x");
     // You must tell cargo to link interrupt groups if the rt feature is enabled.
     println!("cargo:rustc-link-arg-bins=-Tinterrupt_group.x");
+
+    // The commit hash as a 160-bit little-endian value: least significant
+    // byte first, so the digest goes in reversed.
+    println!("cargo:rerun-if-changed=../.git/HEAD");
+    let mut commit = [0u8; 20];
+    if let Some(git) = Command::new("git").args(["rev-parse", "HEAD"]).output().ok() {
+        if git.status.success() {
+            if let Ok(hex) = std::str::from_utf8(&git.stdout) {
+                let hex = hex.trim();
+                if hex.len() == 40 {
+                    for (i, byte) in commit.iter_mut().enumerate() {
+                        let j = 19 - i;
+                        *byte = u8::from_str_radix(&hex[2 * j..2 * j + 2], 16).unwrap_or(0);
+                    }
+                }
+            }
+        }
+    }
+    File::create(out.join("fw_commit.rs"))
+        .unwrap()
+        .write_all(format!("pub const FW_COMMIT: [u8; 20] = {commit:?};\n").as_bytes())
+        .unwrap();
 }

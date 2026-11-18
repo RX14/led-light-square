@@ -16,7 +16,7 @@ async fn main(spawner: embassy_executor::Spawner) -> ! {
 
     spawner.spawn(link::run(p.UART1, p.PA11, p.TIMG2, 0).unwrap()); // boots with id 0
     ramp::set_brightness(1.0, 0);
-    ramp::set_cct(210.0, 0);
+    let _ = ramp::set_cct(210.0, 0);
     spawner.spawn(ramp::run().unwrap());
     defmt::info!("init: done");
 
