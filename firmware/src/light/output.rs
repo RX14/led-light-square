@@ -25,9 +25,9 @@ use embassy_mspm0::{Peri, peripherals};
 /// Calibration of the LED current-control leg: BASE is the PWM count at zero
 /// LED current (the bias floor of the amplifier chain), BASE + RANGE is full
 /// channel current. These are this unit's calibrated values.
-pub const BASE_6500K: u16 = 91;
+pub const BASE_6500K: u16 = 90;
 pub const RANGE_6500K: u16 = 9910;
-pub const BASE_2700K: u16 = 85;
+pub const BASE_2700K: u16 = 83;
 pub const RANGE_2700K: u16 = 3955;
 
 /// Writes both channels' PWM compare values from fractions between 0 and
