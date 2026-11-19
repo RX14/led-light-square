@@ -40,8 +40,8 @@ const K_W: f32 = (W + C) / W;
 const K_C: f32 = (W + C) / C;
 
 /// Bin centres, mireds (2725.1 K warm, 6532.2 K cool).
-const M_2700K: f32 = 366.9585;
-const M_6500K: f32 = 153.0876;
+pub const M_2700K: f32 = 366.9585;
+pub const M_6500K: f32 = 153.0876;
 const M_SPAN: f32 = M_2700K - M_6500K;
 
 /// The thermal derate reaches zero at this temperature (105 °C).
