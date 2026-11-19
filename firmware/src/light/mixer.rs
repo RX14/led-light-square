@@ -2,7 +2,7 @@
 //!
 //! The mixer's contract:
 //!
-//! 1. The brightness curve is CIE L* applied against the panel's maximum
+//! 1. The brightness curve is gamma 2.5 against the panel's maximum
 //!    possible brightness: equal brightness steps are equal perceptual
 //!    steps, at any colour.
 //! 2. Colour is mireds, linear: the delivered warm/cool flux share is
@@ -17,7 +17,7 @@
 //! 7. No panics on any inputs; off-contract inputs saturate.
 //!
 //! Everything is f32 and the interface speaks domain quantities:
-//! brightness 0..1 (L*/100 of the panel's maximum), mireds, celsius in;
+//! brightness 0..1 (perceptual fraction of the panel's maximum), mireds, celsius in;
 //! drive fractions out, 1.0 at a channel's maximum current. The wire's
 //! u16 units are the codec's business.
 
@@ -49,12 +49,6 @@ const T_MAX: f32 = 105.0;
 /// Degrees of derate ramp from full output down to zero.
 const THERMAL_DERATE_RANGE: f32 = 10.0;
 
-// CIE 1976 L* definition.
-const TOE_Y: f32 = 216.0 / 24_389.0; // (6/29)³
-const TOE_P: f32 = 0.08; // L* = 8
-const A: f32 = 1.16;
-const B: f32 = 0.16;
-const K_TOE: f32 = 9.033;
 
 /// Colour exists between the panel's bin centres.
 pub fn check_cct(mireds: f32) -> Result<(), Error> {
@@ -65,29 +59,16 @@ pub fn check_cct(mireds: f32) -> Result<(), Error> {
     }
 }
 
-/// Brightness is CIE L* of the output as a fraction of the panel's
-/// maximum. One cube, no roots.
+/// Gamma 2.5 perceptual brightness: flux = brightness^2.5, as b²·√b.
 fn brightness_to_flux(brightness: f32) -> f32 {
     let brightness = brightness.clamp(0.0, 1.0);
-    if brightness > TOE_P {
-        // p = (L* + 16)/116 = (brightness + B)/A; the flux is p³.
-        let p = (brightness + B) / A;
-        p * p * p
-    } else {
-        brightness / K_TOE
-    }
+    brightness * brightness * libm::sqrtf(brightness)
 }
 
-/// The inverse of [`brightness_to_flux`]. The cube root makes this the
-/// cold path: only GET calls it.
+/// The inverse of [`brightness_to_flux`]. powf makes this the cold path:
+/// only GET calls it.
 fn flux_to_brightness(flux: f32) -> f32 {
-    // Only [0, 1] is meaningful.
-    let flux = flux.clamp(0.0, 1.0);
-    if flux > TOE_Y {
-        libm::cbrtf(flux) * A - B
-    } else {
-        flux * K_TOE
-    }
+    libm::powf(flux.clamp(0.0, 1.0), 0.4)
 }
 
 
@@ -146,31 +127,24 @@ mod tests {
             prev = y;
         }
     }
-
     #[test]
-    fn toe_branches_agree() {
-        // The two closed forms of L* meet at the toe; a sloppy constant
-        // would show up as a step there.
-        for y in [TOE_Y - 1e-5, TOE_Y, TOE_Y + 1e-5] {
-            let hi = libm::cbrtf(y) * A - B;
-            let lo = y * K_TOE;
-            let d = (hi - lo).abs() * WIRE;
-            assert!(d <= 1.0, "toe branches differ by {d} wire LSB at y={y}");
-        }
+    fn curve_anchor() {
+        // 0.01^2.5 = 1e-5 exactly; pins the exponent.
+        assert!((brightness_to_flux(0.01) - 1e-5).abs() < 1e-7);
     }
 
     #[test]
     fn caps_and_blend() {
         // Full brightness at a bin end pins the active channel; what comes
-        // back is the panel's cap at that colour (~0.583 warm, ~0.888 cool).
+        // back is the panel's cap at that colour (~0.586 warm, ~0.885 cool).
         let (w, c) = mix(1.0, M_2700K, 85.0);
         assert_eq!(c, 0.0);
         let (lv, _) = delivered(w, c);
-        assert!((lv - 0.583).abs() < 0.003, "warm cap {lv}");
+        assert!((lv - 0.586).abs() < 0.003, "warm cap {lv}");
         let (w, c) = mix(1.0, M_6500K, 85.0);
         assert_eq!(w, 0.0);
         let (lv, _) = delivered(w, c);
-        assert!((lv - 0.888).abs() < 0.003, "cool cap {lv}");
+        assert!((lv - 0.885).abs() < 0.003, "cool cap {lv}");
 
         // The blend point is the one colour that delivers full brightness.
         let m_blend = M_6500K + K_C / (K_W + K_C) * M_SPAN;
