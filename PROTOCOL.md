@@ -33,6 +33,8 @@ response:  src  u8 | cmd u8 | payload ...  | crc8
 
 - **target** — the value the current command is heading for.
 - **current** — the value the panel is delivering right now.
+- **base** — the PWM count at zero LED current.
+- **range** — the PWM counts to full channel current.
 
 ## Units
 
@@ -46,6 +48,8 @@ significant byte first). The commit hash is a 160-bit value, sent the same way.
 | ticks       | 100 ms (0 = jump; maximum ≈ 1.8 h) |
 | temperature | centikelvin |
 | voltage     | millivolts |
+| base        | PWM counts |
+| range       | PWM counts |
 
 ## Commands
 
@@ -53,6 +57,8 @@ significant byte first). The commit hash is a 160-bit value, sent the same way.
 |------|-----------------|-----------------------|----------------------------------------------|
 | 0x01 | SET_BRIGHTNESS  | target u16, ticks u16 | status u8                                    |
 | 0x02 | SET_CCT         | target u16, ticks u16 | status u8                                    |
+| 0x03 | SET_CAL_6500K   | base u16, range u16   | status u8                                    |
+| 0x04 | SET_CAL_2700K   | base u16, range u16   | status u8                                    |
 | 0x10 | GET_FW_VER      | —                     | commit hash 160-bit                          |
 | 0x11 | GET_BRIGHTNESS  | —                     | current u16, target u16, remaining_ticks u16 |
 | 0x12 | GET_CCT         | —                     | current u16, target u16, remaining_ticks u16 |

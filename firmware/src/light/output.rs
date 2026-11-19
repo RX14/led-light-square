@@ -3,13 +3,13 @@
 //!
 //! [`set`] takes two fractions between 0 and each channel's maximum current.
 //! Every value it writes to the compare registers lands in
-//! `BASE..=BASE + RANGE` by construction: the clamp bounds each fraction to
-//! [0, 1], the map is affine with non-negative RANGE, and rounding adds at
-//! most half a count. The clamp is `max` then `min` on purpose — the f32
-//! operations ignore NaN, so the other order would send NaN to full output;
-//! this order sends it to dark.
+//! `base..=base + range` of the active calibration by construction: the clamp
+//! bounds each fraction to [0, 1], the map is affine with non-negative
+//! range, and rounding adds at most half a count. The clamp is `max` then
+//! `min` on purpose — the f32 operations ignore NaN, so the other order
+//! would send NaN to full output; this order sends it to dark.
 //!
-//! The fractional count (`BASE + frac * RANGE`, before rounding) is where
+//! The fractional count (`base + frac * range`, before rounding) is where
 //! the dither will later take over. That change stays inside `set`.
 //!
 //! This module owns TIMG0 and the two OPAs: no register of theirs is
@@ -30,33 +30,73 @@ pub const RANGE_6500K: u16 = 9910;
 pub const BASE_2700K: u16 = 83;
 pub const RANGE_2700K: u16 = 3955;
 
+/// One channel's output map: `base` is the PWM count at zero LED current,
+/// `base + range` is full channel current. Settable over the bus at runtime;
+/// boots from the constants above and reset restores them.
+#[derive(Clone, Copy)]
+struct Cal {
+    base: u16,
+    range: u16,
+}
+
+static CAL_6500K: critical_section::Mutex<core::cell::RefCell<Cal>> =
+    critical_section::Mutex::new(core::cell::RefCell::new(Cal {
+        base: BASE_6500K,
+        range: RANGE_6500K,
+    }));
+static CAL_2700K: critical_section::Mutex<core::cell::RefCell<Cal>> =
+    critical_section::Mutex::new(core::cell::RefCell::new(Cal {
+        base: BASE_2700K,
+        range: RANGE_2700K,
+    }));
+
+/// Replaces the 6500K channel's base and range, in PWM counts. Range is
+/// capped at 110% of the calibrated range (current protection).
+pub fn set_cal_6500k(base: u16, range: u16) {
+    let range = range.min(RANGE_6500K + RANGE_6500K / 10);
+    critical_section::with(|cs| *CAL_6500K.borrow(cs).borrow_mut() = Cal { base, range });
+    defmt::info!("cal: 6500k base={=u16} range={=u16}", base, range);
+}
+
+/// Replaces the 2700K channel's base and range, in PWM counts. Range is
+/// capped at 110% of the calibrated range (current protection).
+pub fn set_cal_2700k(base: u16, range: u16) {
+    let range = range.min(RANGE_2700K + RANGE_2700K / 10);
+    critical_section::with(|cs| *CAL_2700K.borrow(cs).borrow_mut() = Cal { base, range });
+    defmt::info!("cal: 2700k base={=u16} range={=u16}", base, range);
+}
+
 /// Writes both channels' PWM compare values from fractions between 0 and
-/// each channel's maximum current. 0.0 lands on BASE, 1.0 lands on
-/// BASE + RANGE, rounded to the nearer count (floor would bias dark by one
+/// each channel's maximum current. 0.0 lands on base, 1.0 lands on
+/// base + range, rounded to the nearer count (floor would bias dark by one
 /// count, ~50 µA, exactly where output is thinnest).
 pub fn set(frac_warm: f32, frac_cool: f32) {
     let frac_warm = frac_warm.max(0.0).min(1.0);
     let frac_cool = frac_cool.max(0.0).min(1.0);
+    let cal_cool = critical_section::with(|cs| *CAL_6500K.borrow(cs).borrow());
+    let cal_warm = critical_section::with(|cs| *CAL_2700K.borrow(cs).borrow());
 
     let t = pac::TIMG0;
     t.counterregs(0)
         .cc(0)
-        .write_value(libm::roundf(BASE_6500K as f32 + frac_cool * RANGE_6500K as f32) as u32);
+        .write_value(libm::roundf(cal_cool.base as f32 + frac_cool * cal_cool.range as f32) as u32);
     t.counterregs(0)
         .cc(1)
-        .write_value(libm::roundf(BASE_2700K as f32 + frac_warm * RANGE_2700K as f32) as u32);
+        .write_value(libm::roundf(cal_warm.base as f32 + frac_warm * cal_warm.range as f32) as u32);
 }
 
 /// Reads both channels' PWM compare values back and converts them to the
-/// same fractions [`set`] takes. A value below BASE (the zeroed registers
+/// same fractions [`set`] takes. A value below base (the zeroed registers
 /// before the first write) reads as 0.
 pub fn read() -> (f32, f32) {
+    let cal_cool = critical_section::with(|cs| *CAL_6500K.borrow(cs).borrow());
+    let cal_warm = critical_section::with(|cs| *CAL_2700K.borrow(cs).borrow());
     let t = pac::TIMG0;
     let cool = t.counterregs(0).cc(0).read();
     let warm = t.counterregs(0).cc(1).read();
     (
-        ((warm as f32 - BASE_2700K as f32) / RANGE_2700K as f32).clamp(0.0, 1.0),
-        ((cool as f32 - BASE_6500K as f32) / RANGE_6500K as f32).clamp(0.0, 1.0),
+        ((warm as f32 - cal_warm.base as f32) / cal_warm.range as f32).clamp(0.0, 1.0),
+        ((cool as f32 - cal_cool.base as f32) / cal_cool.range as f32).clamp(0.0, 1.0),
     )
 }
 

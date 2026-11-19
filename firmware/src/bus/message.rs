@@ -10,6 +10,10 @@ pub enum Request {
     SetBrightness { target: u16, ticks: u16 },
     #[bin_proto(discriminant = 0x02)]
     SetCct { target: u16, ticks: u16 },
+    #[bin_proto(discriminant = 0x03)]
+    SetCal6500k { base: u16, range: u16 },
+    #[bin_proto(discriminant = 0x04)]
+    SetCal2700k { base: u16, range: u16 },
     #[bin_proto(discriminant = 0x10)]
     GetFwVer,
     #[bin_proto(discriminant = 0x11)]
@@ -49,6 +53,10 @@ pub enum Response {
     SetBrightness(Status),
     #[bin_proto(discriminant = 0x82)]
     SetCct(Status),
+    #[bin_proto(discriminant = 0x83)]
+    SetCal6500k(Status),
+    #[bin_proto(discriminant = 0x84)]
+    SetCal2700k(Status),
     #[bin_proto(discriminant = 0x90)]
     GetFwVer([u8; 20]),
     #[bin_proto(discriminant = 0x91)]
@@ -90,6 +98,15 @@ mod tests {
             })
         );
         assert_eq!(
+            Request::decode_bytes::<bin_proto::LittleEndian>(&[0x03, 0x5A, 0x00, 0xB6, 0x26])
+                .ok()
+                .map(|(v, _)| v),
+            Some(Request::SetCal6500k {
+                base: 90,
+                range: 9910
+            })
+        );
+        assert_eq!(
             Request::decode_bytes::<bin_proto::LittleEndian>(&[0x13])
                 .ok()
                 .map(|(v, _)| v),
@@ -113,6 +130,11 @@ mod tests {
             .unwrap() as usize;
         assert_eq!(&buf[..n], &[0x81, 0x00]);
 
+
+        let n = Response::SetCal6500k(Status::Ok)
+            .encode_bytes_buf::<bin_proto::LittleEndian>(&mut buf)
+            .unwrap() as usize;
+        assert_eq!(&buf[..n], &[0x83, 0x00]);
         let hash = [0x55; 20];
         let n = Response::GetFwVer(hash)
             .encode_bytes_buf::<bin_proto::LittleEndian>(&mut buf)

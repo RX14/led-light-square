@@ -17,6 +17,14 @@ pub async fn handle(request: Request) -> Response {
         Request::SetCct { target, ticks } => {
             Response::SetCct(ramp::set_cct(target as f32 / 100.0, ticks).into())
         }
+        Request::SetCal6500k { base, range } => {
+            output::set_cal_6500k(base, range);
+            Response::SetCal6500k(Status::Ok)
+        }
+        Request::SetCal2700k { base, range } => {
+            output::set_cal_2700k(base, range);
+            Response::SetCal2700k(Status::Ok)
+        }
         Request::GetFwVer => Response::GetFwVer(FW_COMMIT),
         Request::GetBrightness => {
             let (warm, cool) = output::read();
