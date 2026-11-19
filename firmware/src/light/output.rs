@@ -25,9 +25,9 @@ use embassy_mspm0::{Peri, peripherals};
 /// Calibration of the LED current-control leg: BASE is the PWM count at zero
 /// LED current (the bias floor of the amplifier chain), BASE + RANGE is full
 /// channel current. These are this unit's calibrated values.
-pub const BASE_6500K: u16 = 90;
+pub const BASE_6500K: u16 = 79;
 pub const RANGE_6500K: u16 = 9910;
-pub const BASE_2700K: u16 = 83;
+pub const BASE_2700K: u16 = 76;
 pub const RANGE_2700K: u16 = 3955;
 
 /// One channel's output map: `base` is the PWM count at zero LED current,
@@ -188,6 +188,8 @@ fn init_opa(opa: pac::opa::Opa) {
     opa.cfg().write(|w| {
         w.set_psel(opa_vals::Psel::Extpin0);
         w.set_nsel(opa_vals::Nsel::Extpin0);
+        // Standard chopping; 125 kHz at GAIN = 0 (TRM Table 17-4).
+        w.set_chop(opa_vals::Chop::On);
     });
     opa.ctl().write(|w| w.set_enable(true));
     while !opa.stat().read().rdy() {}
