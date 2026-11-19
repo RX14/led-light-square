@@ -27,7 +27,7 @@ use embassy_mspm0::{Peri, peripherals};
 /// channel current. These are this unit's calibrated values.
 pub const BASE_6500K: u16 = 79;
 pub const RANGE_6500K: u16 = 9910;
-pub const BASE_2700K: u16 = 76;
+pub const BASE_2700K: u16 = 75;
 pub const RANGE_2700K: u16 = 3955;
 
 /// One channel's output map: `base` is the PWM count at zero LED current,
