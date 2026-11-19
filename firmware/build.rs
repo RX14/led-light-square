@@ -39,7 +39,20 @@ fn main() {
 
     // The commit hash as a 160-bit little-endian value: least significant
     // byte first, so the digest goes in reversed.
-    println!("cargo:rerun-if-changed=../.git/HEAD");
+    // Rebuild when HEAD, refs, or packed refs change.
+    if let Some(git) = Command::new("git").args(["rev-parse", "--git-dir"]).output().ok() {
+        if git.status.success() {
+            if let Ok(dir) = std::str::from_utf8(&git.stdout) {
+                let dir = PathBuf::from(dir.trim());
+                for p in ["HEAD", "packed-refs", "refs/heads", "refs/tags"] {
+                    let p = dir.join(p);
+                    if p.exists() {
+                        println!("cargo:rerun-if-changed={}", p.display());
+                    }
+                }
+            }
+        }
+    }
     let mut commit = [0u8; 20];
     if let Some(git) = Command::new("git").args(["rev-parse", "HEAD"]).output().ok() {
         if git.status.success() {
