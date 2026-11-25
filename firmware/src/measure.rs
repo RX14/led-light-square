@@ -33,9 +33,9 @@ const R_TOP: f32 = 1_000_000.0;
 /// Divider below the sense point, ohms (schematic).
 const R_BOT: f32 = 52_300.0;
 /// ADC reference voltage; every channel samples against it.
-const VREF: f32 = 2.5;
+pub(crate) const VREF: f32 = 2.5;
 /// ADC full scale, codes.
-const ADC_MAX: f32 = 4096.0;
+pub(crate) const ADC_MAX: f32 = 4096.0;
 /// Factory trim temperature, celsius.
 const TSTRIM: f32 = 30.0;
 /// Temperature sensor slope, volts per celsius.
@@ -119,13 +119,16 @@ bind_interrupts!(struct Irqs {
 });
 
 /// The measurement task: sample the four channels as fast as sequences
-/// complete, publish the block average every 100 ms.
+/// complete, publish the block average every 100 ms, then sample the gate
+/// drives for base calibration.
 #[embassy_executor::task]
 pub async fn run(
     adc: Peri<'static, peripherals::ADC0>,
     mut p_a0: Peri<'static, peripherals::PA27>,
     mut p_a5: Peri<'static, peripherals::PA21>,
     mut p_a9: Peri<'static, peripherals::PA15>,
+    mut p_a22: Peri<'static, peripherals::PA22>,
+    mut p_a16: Peri<'static, peripherals::PA16>,
 ) -> ! {
     use embassy_time::{Duration, Instant};
 
@@ -182,6 +185,7 @@ pub async fn run(
                 temp_c: temp_c(ch.temp.take(), trim as f32),
             };
             critical_section::with(|cs| *MEASURED.borrow(cs).borrow_mut() = m);
+            crate::light::output::step(&mut adc, &mut p_a22, &mut p_a16).await;
             block_end += Duration::from_millis(100);
         }
     }

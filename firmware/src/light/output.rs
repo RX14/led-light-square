@@ -21,14 +21,26 @@ use embassy_mspm0::pac::opa::vals as opa_vals;
 use embassy_mspm0::pac::tim::vals;
 use embassy_mspm0::tim::TimerPin;
 use embassy_mspm0::{Peri, peripherals};
+use embassy_mspm0::adc::{Adc, AdcChannel, Conversion, SampleTimeComparator, Vrsel};
+use embassy_mspm0::mode::Async;
+
+use crate::measure::{ADC_MAX, VREF};
 
 /// Calibration of the LED current-control leg: BASE is the PWM count at zero
 /// LED current (the bias floor of the amplifier chain), BASE + RANGE is full
-/// channel current. These are this unit's calibrated values.
-pub const BASE_6500K: u16 = 79;
+/// channel current. BASE starts at the chain's 4 mV bias floor in counts; the
+/// servo walks each channel to its own knee. RANGE is per channel.
+pub const BASE: u16 = (4.0e-3 / 3.3 * 65535.0) as u16;
 pub const RANGE_6500K: u16 = 9910;
-pub const BASE_2700K: u16 = 75;
 pub const RANGE_2700K: u16 = 3955;
+
+/// Gate drive volts above which the loop counts as regulating. Below it the
+/// loop is railed and the pass device is off.
+const GATE_THRESHOLD: f32 = 0.8;
+/// How far the servo may walk base from [`BASE`], counts.
+const BASE_ADJ_RANGE: u16 = 16;
+/// Gate samples per channel in one servo slice (~1 ms of passes).
+const GATE_SAMPLES: usize = 12;
 
 /// One channel's output map: `base` is the PWM count at zero LED current,
 /// `base + range` is full channel current. Settable over the bus at runtime;
@@ -41,12 +53,12 @@ struct Cal {
 
 static CAL_6500K: critical_section::Mutex<core::cell::RefCell<Cal>> =
     critical_section::Mutex::new(core::cell::RefCell::new(Cal {
-        base: BASE_6500K,
+        base: BASE,
         range: RANGE_6500K,
     }));
 static CAL_2700K: critical_section::Mutex<core::cell::RefCell<Cal>> =
     critical_section::Mutex::new(core::cell::RefCell::new(Cal {
-        base: BASE_2700K,
+        base: BASE,
         range: RANGE_2700K,
     }));
 
@@ -195,4 +207,75 @@ fn init_opa(opa: pac::opa::Opa) {
     while !opa.stat().read().rdy() {}
 
     opa.cfg().modify(|w| w.set_outpin(true));
+}
+
+/// One auto-base-cal slice: sample both gate drives for a millisecond, then
+/// move each channel's base one count toward where the loop starts
+/// regulating. BASE is the highest count with zero device current and
+/// BASE + 1 is the smallest on; the walk lands there once a one-count demand
+/// has been written and holds otherwise.
+pub async fn step(
+    adc: &mut Adc<'_, peripherals::ADC0, Async>,
+    g_cool: &mut Peri<'static, peripherals::PA22>,
+    g_warm: &mut Peri<'static, peripherals::PA16>,
+) {
+    let (gate_cool, gate_warm) = sample_gates(adc, g_cool, g_warm).await;
+    let (fw, fc) = read();
+
+    for (name, cal, demand, gate) in [
+        ("6500k", &CAL_6500K, fc, gate_cool),
+        ("2700k", &CAL_2700K, fw, gate_warm),
+    ] {
+        let base = critical_section::with(|cs| {
+            let mut cal = cal.borrow(cs).borrow_mut();
+            if demand == 0.0 && gate > GATE_THRESHOLD {
+                cal.base = cal.base.saturating_sub(1);
+            } else if demand > 0.0 && gate < GATE_THRESHOLD {
+                cal.base = cal.base.saturating_add(1);
+            }
+            cal.base = cal.base.clamp(BASE - BASE_ADJ_RANGE, BASE + BASE_ADJ_RANGE);
+            cal.base
+        });
+        defmt::trace!(
+            "base: {=str} {=u16} gate {=f32} demand {=f32}",
+            name,
+            base,
+            gate,
+            demand
+        );
+    }
+}
+
+/// Median gate drive of both pads over one slice, in volts.
+async fn sample_gates(
+    adc: &mut Adc<'_, peripherals::ADC0, Async>,
+    g_cool: &mut Peri<'static, peripherals::PA22>,
+    g_warm: &mut Peri<'static, peripherals::PA16>,
+) -> (f32, f32) {
+    let conv = Conversion {
+        vrsel: Vrsel::IntrefVssa,
+        stime: SampleTimeComparator::Scomp0,
+    };
+    let mut cool = [0u16; GATE_SAMPLES];
+    let mut warm = [0u16; GATE_SAMPLES];
+    for i in 0..GATE_SAMPLES {
+        let mut codes = [0u16; 2];
+        adc.irq_read_sequence(
+            [(g_cool.reborrow_adc(), conv), (g_warm.reborrow_adc(), conv)].into_iter(),
+            &mut codes,
+        )
+        .await;
+        cool[i] = codes[0];
+        warm[i] = codes[1];
+    }
+    (
+        median(cool) as f32 * VREF / ADC_MAX,
+        median(warm) as f32 * VREF / ADC_MAX,
+    )
+}
+
+/// The middle of the slice's samples.
+fn median(mut v: [u16; GATE_SAMPLES]) -> u16 {
+    v.sort_unstable();
+    v[GATE_SAMPLES / 2]
 }
