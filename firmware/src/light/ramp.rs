@@ -102,15 +102,29 @@ pub fn cct_state() -> (f32, f32, u16) {
 #[cfg(target_os = "none")]
 #[embassy_executor::task]
 pub async fn run(mut wdt: embassy_mspm0::wwdt::Watchdog) -> ! {
-    use embassy_time::{Duration, Ticker};
+    use embassy_time::{Duration, Instant, Ticker};
+
+    /// Maximum rate at which the temperature handed to the mixer may move.
+    const TEMP_SLEW: f32 = 0.2; // K/s
 
     let mut ticker = Ticker::every(Duration::from_millis(10));
+    // Starts at the derate knee: below it the derate factor is flat, so a
+    // cold boot is unaffected while the limiter converges.
+    let mut limited = 95.0;
+    let mut last = Instant::now();
     defmt::info!("lighting task: started");
     loop {
         ticker.next().await;
+
         let (brightness, mireds) = critical_section::with(|cs| LIGHTS.borrow(cs).borrow_mut().step());
-        let temp = crate::measure::get().temp_c;
-        let (warm, cool) = super::mixer::mix(brightness, mireds, temp);
+        let raw_temp = crate::measure::get().temp_c;
+
+        let now = Instant::now();
+        let step = TEMP_SLEW * (now - last).as_millis() as f32 / 1000.0;
+        limited += (raw_temp - limited).clamp(-step, step);
+        last = now;
+
+        let (warm, cool) = super::mixer::mix(brightness, mireds, limited);
         defmt::trace!("tick: frac_w={=f32} frac_c={=f32}", warm, cool);
         super::output::set(warm, cool);
         wdt.pet();
