@@ -89,12 +89,20 @@ pub fn set(frac_warm: f32, frac_cool: f32) {
     let cal_warm = critical_section::with(|cs| *CAL_2700K.borrow(cs).borrow());
 
     let t = pac::TIMG0;
-    t.counterregs(0)
-        .cc(0)
-        .write_value(libm::roundf(cal_cool.base as f32 + frac_cool * cal_cool.range as f32) as u32);
-    t.counterregs(0)
-        .cc(1)
-        .write_value(libm::roundf(cal_warm.base as f32 + frac_warm * cal_warm.range as f32) as u32);
+    let cool_count = libm::roundf(cal_cool.base as f32 + frac_cool * cal_cool.range as f32) as u32;
+    let warm_count = libm::roundf(cal_warm.base as f32 + frac_warm * cal_warm.range as f32) as u32;
+
+    // Interrupts cannot interleave between reading the counter and writing
+    // the compares, so the 100-count guard always has its promised runway.
+    critical_section::with(|_| {
+        let ctr = t.counterregs(0).ctr().read();
+        if ctr + 100 < cool_count {
+            t.counterregs(0).cc(0).write_value(cool_count);
+        }
+        if ctr + 100 < warm_count {
+            t.counterregs(0).cc(1).write_value(warm_count);
+        }
+    });
 }
 
 /// Reads both channels' PWM compare values back and converts them to the
