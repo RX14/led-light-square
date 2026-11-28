@@ -102,10 +102,11 @@
                 1000000,
                 1000000
             ],
-            "spacing_square": 250000
+            "spacing_square": 100000
         },
         "grids": {}
     },
+    "height_restrictions": {},
     "holes": {
         "17ac823b-5f65-4b65-8b38-398b77d3c956": {
             "padstack": "762c84c2-187d-454a-af81-d3381bec5257",
@@ -2493,6 +2494,22 @@
             "smashed": false,
             "texts": []
         },
+        "30db305e-a774-45c6-b8c2-8afdff7095b4": {
+            "component": "384a5109-51a6-4c99-a9b1-b00fec3e9ad1",
+            "fixed": false,
+            "flip": false,
+            "omit_silkscreen": false,
+            "placement": {
+                "angle": 32768,
+                "mirror": false,
+                "shift": [
+                    10400000,
+                    0
+                ]
+            },
+            "smashed": false,
+            "texts": []
+        },
         "312c4111-03d7-45cc-b7ba-95c38eff5636": {
             "component": "ae7aabbb-1e28-4022-b7cf-9ac959cd36fa",
             "fixed": false,
@@ -2644,6 +2661,40 @@
             "smashed": true,
             "texts": [
                 "6dc35a50-cc75-42c5-addb-c948db7754e7"
+            ]
+        },
+        "51a66b53-ebee-4ae0-ae8c-a9432b1c9acc": {
+            "component": "cf2e27a5-95a1-4dcc-8463-fefeda5e31aa",
+            "fixed": false,
+            "flip": false,
+            "omit_silkscreen": false,
+            "placement": {
+                "angle": 32768,
+                "mirror": false,
+                "shift": [
+                    10000000,
+                    -40000000
+                ]
+            },
+            "smashed": false,
+            "texts": []
+        },
+        "53c3889d-e521-4ddd-81da-099d8b0a323b": {
+            "component": "2695528a-0e2a-43a2-a903-b4aa9ea1285d",
+            "fixed": false,
+            "flip": false,
+            "omit_silkscreen": false,
+            "placement": {
+                "angle": 32768,
+                "mirror": false,
+                "shift": [
+                    10000000,
+                    40000000
+                ]
+            },
+            "smashed": true,
+            "texts": [
+                "cb010ceb-09bb-46c8-90c6-9000eccc8db1"
             ]
         },
         "553b5cc2-d9ad-461e-b838-2bd2629e67ee": {
@@ -3008,6 +3059,22 @@
             "smashed": true,
             "texts": []
         },
+        "85f3b16d-d297-4b6d-9c1c-c0ff685d0ec7": {
+            "component": "b95b0dac-cbf0-4262-ac7a-06885ee98a44",
+            "fixed": false,
+            "flip": false,
+            "omit_silkscreen": false,
+            "placement": {
+                "angle": 32768,
+                "mirror": false,
+                "shift": [
+                    -39600000,
+                    10000000
+                ]
+            },
+            "smashed": false,
+            "texts": []
+        },
         "87d508fe-5ec6-4d95-aa45-a30a74fe9840": {
             "alternate_package": "0c1c19ee-b49a-49af-b85a-b8cdb38f505d",
             "component": "6f8292ff-0ba8-476b-96d4-17149c5fcb04",
@@ -3288,6 +3355,22 @@
                 "shift": [
                     -19100000,
                     20000000
+                ]
+            },
+            "smashed": false,
+            "texts": []
+        },
+        "bb3e22c8-57f9-4a9d-8bd7-c82afbdbee98": {
+            "component": "e559f1bd-af81-4861-ab48-9c15f594cf0a",
+            "fixed": false,
+            "flip": false,
+            "omit_silkscreen": false,
+            "placement": {
+                "angle": 32768,
+                "mirror": false,
+                "shift": [
+                    -39600000,
+                    -10000000
                 ]
             },
             "smashed": false,
@@ -3790,6 +3873,15 @@
                 "enabled": false,
                 "mode": "outline"
             },
+            "10001": {
+                "color": {
+                    "b": 0.0,
+                    "g": 0.0,
+                    "r": 0.0
+                },
+                "enabled": false,
+                "mode": "outline"
+            },
             "110": {
                 "color": {
                     "b": 0.0,
@@ -3950,7 +4042,7 @@
         },
         "2623cd84-3d19-4825-93fc-c3fc82e354ab": {
             "from_rules": true,
-            "net": "0936b3de-3ad5-4851-bcd6-eb9adbeb8246",
+            "net": "893cdea0-bd85-41d9-9111-a2dd7a4661d0",
             "polygon": "e93a6f40-7f50-4896-900a-25cc1dfbad20",
             "priority": 10,
             "settings": {
@@ -3995,6 +4087,27 @@
             "net": "99bb9a17-6ce4-4b5c-bd35-67c9f1241703",
             "polygon": "21c96e76-2b29-4ee6-bf68-d02c1f81e1c0",
             "priority": 2,
+            "settings": {
+                "angle": 0,
+                "connect_style": "solid",
+                "fill_style": "solid",
+                "hatch_border_width": 500000,
+                "hatch_line_spacing": 500000,
+                "hatch_line_width": 200000,
+                "keep_orphans": false,
+                "min_width": 200000,
+                "n_spokes": 4,
+                "style": "round",
+                "text_style": "expand",
+                "thermal_gap_width": 200000,
+                "thermal_spoke_width": 200000
+            }
+        },
+        "36b35fba-17e6-469c-8595-e171f3f4d72e": {
+            "from_rules": true,
+            "net": "4ddc6ba4-cbc2-4404-ab40-fb250ae295c9",
+            "polygon": "63757e18-b2f1-486b-b983-1ab4333ba165",
+            "priority": 0,
             "settings": {
                 "angle": 0,
                 "connect_style": "solid",
@@ -4578,11 +4691,53 @@
                 "thermal_spoke_width": 200000
             }
         },
+        "a3a53ddb-02a4-4ce2-b94d-0fc091667671": {
+            "from_rules": true,
+            "net": "cdb13016-1e11-42f9-9373-9cc1fc6ccb25",
+            "polygon": "fea470f3-e289-44d1-b919-dd99f67aed67",
+            "priority": 10,
+            "settings": {
+                "angle": 0,
+                "connect_style": "solid",
+                "fill_style": "solid",
+                "hatch_border_width": 500000,
+                "hatch_line_spacing": 500000,
+                "hatch_line_width": 200000,
+                "keep_orphans": false,
+                "min_width": 200000,
+                "n_spokes": 4,
+                "style": "round",
+                "text_style": "expand",
+                "thermal_gap_width": 200000,
+                "thermal_spoke_width": 200000
+            }
+        },
         "a474d151-d406-4243-a0fa-86ea1953ddd2": {
             "from_rules": true,
             "net": "3c53991d-a663-4fe0-98e9-3071241932f5",
             "polygon": "bfe2345c-bb48-43c9-8b2c-ba87c4699a60",
             "priority": 2,
+            "settings": {
+                "angle": 0,
+                "connect_style": "solid",
+                "fill_style": "solid",
+                "hatch_border_width": 500000,
+                "hatch_line_spacing": 500000,
+                "hatch_line_width": 200000,
+                "keep_orphans": false,
+                "min_width": 200000,
+                "n_spokes": 4,
+                "style": "round",
+                "text_style": "expand",
+                "thermal_gap_width": 200000,
+                "thermal_spoke_width": 200000
+            }
+        },
+        "aa5b9158-8a80-4e2c-a50f-3cb43b8237d3": {
+            "from_rules": true,
+            "net": "1f5c99ea-8be7-4eda-8b5f-3aec2162c61b",
+            "polygon": "2ba2e396-1a9e-433a-954e-746b55b04f28",
+            "priority": 10,
             "settings": {
                 "angle": 0,
                 "connect_style": "solid",
@@ -4688,6 +4843,27 @@
             "net": "2c79006a-0828-47ee-9302-e1f681b2a08f",
             "polygon": "b9afcdb9-2c5a-4faa-89bd-b80ecec0e666",
             "priority": 10,
+            "settings": {
+                "angle": 0,
+                "connect_style": "solid",
+                "fill_style": "solid",
+                "hatch_border_width": 500000,
+                "hatch_line_spacing": 500000,
+                "hatch_line_width": 200000,
+                "keep_orphans": false,
+                "min_width": 200000,
+                "n_spokes": 4,
+                "style": "round",
+                "text_style": "expand",
+                "thermal_gap_width": 200000,
+                "thermal_spoke_width": 200000
+            }
+        },
+        "b64b1881-0338-4f3d-9d20-563a24240580": {
+            "from_rules": true,
+            "net": "4c1acbb3-31e4-4216-99cf-e6455a1d6ed8",
+            "polygon": "8263e137-b285-4af7-b8ce-914d75917b0d",
+            "priority": 0,
             "settings": {
                 "angle": 0,
                 "connect_style": "solid",
@@ -4851,11 +5027,11 @@
                 "thermal_spoke_width": 200000
             }
         },
-        "d91e99cb-65ab-4d58-8b41-28d57a4c7b78": {
+        "d791978c-6ea6-4eb0-8bf3-2eccbc42e0f3": {
             "from_rules": true,
-            "net": "99bb9a17-6ce4-4b5c-bd35-67c9f1241703",
-            "polygon": "c98dcad0-0b1c-4fb5-9a35-a94a9f007401",
-            "priority": 2,
+            "net": "ba061217-d80b-4807-a4c4-4559682ca718",
+            "polygon": "82459e41-073e-4547-8645-bf6314402519",
+            "priority": 10,
             "settings": {
                 "angle": 0,
                 "connect_style": "solid",
@@ -4872,11 +5048,11 @@
                 "thermal_spoke_width": 200000
             }
         },
-        "dbe851a9-7969-465d-9c8c-16e92e2b5e14": {
+        "d91e99cb-65ab-4d58-8b41-28d57a4c7b78": {
             "from_rules": true,
-            "net": "ce1f6205-40ab-4ada-a839-366ffc3d5e59",
-            "polygon": "8263e137-b285-4af7-b8ce-914d75917b0d",
-            "priority": 10,
+            "net": "99bb9a17-6ce4-4b5c-bd35-67c9f1241703",
+            "polygon": "c98dcad0-0b1c-4fb5-9a35-a94a9f007401",
+            "priority": 2,
             "settings": {
                 "angle": 0,
                 "connect_style": "solid",
@@ -5932,6 +6108,60 @@
                 }
             ]
         },
+        "2ba2e396-1a9e-433a-954e-746b55b04f28": {
+            "layer": 0,
+            "parameter_class": "",
+            "vertices": [
+                {
+                    "arc_center": [
+                        0,
+                        0
+                    ],
+                    "arc_reverse": false,
+                    "position": [
+                        20199997,
+                        -44800001
+                    ],
+                    "type": "line"
+                },
+                {
+                    "arc_center": [
+                        0,
+                        0
+                    ],
+                    "arc_reverse": false,
+                    "position": [
+                        20199997,
+                        -30199999
+                    ],
+                    "type": "line"
+                },
+                {
+                    "arc_center": [
+                        0,
+                        0
+                    ],
+                    "arc_reverse": false,
+                    "position": [
+                        10200000,
+                        -30200000
+                    ],
+                    "type": "line"
+                },
+                {
+                    "arc_center": [
+                        0,
+                        0
+                    ],
+                    "arc_reverse": false,
+                    "position": [
+                        10200000,
+                        -44800001
+                    ],
+                    "type": "line"
+                }
+            ]
+        },
         "310e68cc-bf92-47c4-a096-49c9eee52df1": {
             "layer": 0,
             "parameter_class": "",
@@ -6087,7 +6317,7 @@
                     ],
                     "arc_reverse": false,
                     "position": [
-                        20199997,
+                        9800000,
                         44800001
                     ],
                     "type": "line"
@@ -6099,31 +6329,7 @@
                     ],
                     "arc_reverse": false,
                     "position": [
-                        20199997,
-                        30199999
-                    ],
-                    "type": "line"
-                },
-                {
-                    "arc_center": [
-                        0,
-                        0
-                    ],
-                    "arc_reverse": false,
-                    "position": [
-                        10200000,
-                        30200000
-                    ],
-                    "type": "line"
-                },
-                {
-                    "arc_center": [
-                        0,
-                        0
-                    ],
-                    "arc_reverse": false,
-                    "position": [
-                        10200000,
+                        9800000,
                         35200000
                     ],
                     "type": "line"
@@ -6544,6 +6750,84 @@
                 }
             ]
         },
+        "63757e18-b2f1-486b-b983-1ab4333ba165": {
+            "layer": 0,
+            "parameter_class": "",
+            "vertices": [
+                {
+                    "arc_center": [
+                        0,
+                        0
+                    ],
+                    "arc_reverse": false,
+                    "position": [
+                        -39300000,
+                        -9500000
+                    ],
+                    "type": "line"
+                },
+                {
+                    "arc_center": [
+                        0,
+                        0
+                    ],
+                    "arc_reverse": false,
+                    "position": [
+                        -29999999,
+                        -199999
+                    ],
+                    "type": "line"
+                },
+                {
+                    "arc_center": [
+                        0,
+                        0
+                    ],
+                    "arc_reverse": false,
+                    "position": [
+                        -29800000,
+                        -399999
+                    ],
+                    "type": "line"
+                },
+                {
+                    "arc_center": [
+                        0,
+                        0
+                    ],
+                    "arc_reverse": false,
+                    "position": [
+                        -29800000,
+                        -19600001
+                    ],
+                    "type": "line"
+                },
+                {
+                    "arc_center": [
+                        0,
+                        0
+                    ],
+                    "arc_reverse": false,
+                    "position": [
+                        -29999999,
+                        -19800001
+                    ],
+                    "type": "line"
+                },
+                {
+                    "arc_center": [
+                        0,
+                        0
+                    ],
+                    "arc_reverse": false,
+                    "position": [
+                        -39300000,
+                        -10500000
+                    ],
+                    "type": "line"
+                }
+            ]
+        },
         "65750516-dfa7-4d70-a6a7-194f29eff4e0": {
             "layer": 0,
             "parameter_class": "",
@@ -6856,7 +7140,7 @@
                 }
             ]
         },
-        "8263e137-b285-4af7-b8ce-914d75917b0d": {
+        "82459e41-073e-4547-8645-bf6314402519": {
             "layer": 0,
             "parameter_class": "",
             "vertices": [
@@ -6892,10 +7176,28 @@
                     "arc_reverse": false,
                     "position": [
                         -39800000,
-                        10500000
+                        -44800000
                     ],
                     "type": "line"
                 },
+                {
+                    "arc_center": [
+                        0,
+                        0
+                    ],
+                    "arc_reverse": false,
+                    "position": [
+                        -44800000,
+                        -44800000
+                    ],
+                    "type": "line"
+                }
+            ]
+        },
+        "8263e137-b285-4af7-b8ce-914d75917b0d": {
+            "layer": 0,
+            "parameter_class": "",
+            "vertices": [
                 {
                     "arc_center": [
                         0,
@@ -6965,138 +7267,6 @@
                     "position": [
                         -39300000,
                         9500000
-                    ],
-                    "type": "line"
-                },
-                {
-                    "arc_center": [
-                        0,
-                        0
-                    ],
-                    "arc_reverse": false,
-                    "position": [
-                        -39800000,
-                        9500000
-                    ],
-                    "type": "line"
-                },
-                {
-                    "arc_center": [
-                        0,
-                        0
-                    ],
-                    "arc_reverse": false,
-                    "position": [
-                        -39800000,
-                        -9500000
-                    ],
-                    "type": "line"
-                },
-                {
-                    "arc_center": [
-                        0,
-                        0
-                    ],
-                    "arc_reverse": false,
-                    "position": [
-                        -39300000,
-                        -9500000
-                    ],
-                    "type": "line"
-                },
-                {
-                    "arc_center": [
-                        0,
-                        0
-                    ],
-                    "arc_reverse": false,
-                    "position": [
-                        -29999999,
-                        -199999
-                    ],
-                    "type": "line"
-                },
-                {
-                    "arc_center": [
-                        0,
-                        0
-                    ],
-                    "arc_reverse": false,
-                    "position": [
-                        -29800000,
-                        -399999
-                    ],
-                    "type": "line"
-                },
-                {
-                    "arc_center": [
-                        0,
-                        0
-                    ],
-                    "arc_reverse": false,
-                    "position": [
-                        -29800000,
-                        -19600001
-                    ],
-                    "type": "line"
-                },
-                {
-                    "arc_center": [
-                        0,
-                        0
-                    ],
-                    "arc_reverse": false,
-                    "position": [
-                        -29999999,
-                        -19800001
-                    ],
-                    "type": "line"
-                },
-                {
-                    "arc_center": [
-                        0,
-                        0
-                    ],
-                    "arc_reverse": false,
-                    "position": [
-                        -39300000,
-                        -10500000
-                    ],
-                    "type": "line"
-                },
-                {
-                    "arc_center": [
-                        0,
-                        0
-                    ],
-                    "arc_reverse": false,
-                    "position": [
-                        -39800000,
-                        -10500000
-                    ],
-                    "type": "line"
-                },
-                {
-                    "arc_center": [
-                        0,
-                        0
-                    ],
-                    "arc_reverse": false,
-                    "position": [
-                        -39800000,
-                        -44800000
-                    ],
-                    "type": "line"
-                },
-                {
-                    "arc_center": [
-                        0,
-                        0
-                    ],
-                    "arc_reverse": false,
-                    "position": [
-                        -44800000,
-                        -44800000
                     ],
                     "type": "line"
                 }
@@ -8475,7 +8645,7 @@
                     ],
                     "arc_reverse": false,
                     "position": [
-                        20199997,
+                        9800000,
                         -44800001
                     ],
                     "type": "line"
@@ -8487,31 +8657,7 @@
                     ],
                     "arc_reverse": false,
                     "position": [
-                        20199997,
-                        -30199999
-                    ],
-                    "type": "line"
-                },
-                {
-                    "arc_center": [
-                        0,
-                        0
-                    ],
-                    "arc_reverse": false,
-                    "position": [
-                        10200000,
-                        -30200000
-                    ],
-                    "type": "line"
-                },
-                {
-                    "arc_center": [
-                        0,
-                        0
-                    ],
-                    "arc_reverse": false,
-                    "position": [
-                        10200000,
+                        9800000,
                         -35200000
                     ],
                     "type": "line"
@@ -9321,6 +9467,84 @@
                     "type": "line"
                 }
             ]
+        },
+        "fea470f3-e289-44d1-b919-dd99f67aed67": {
+            "layer": 0,
+            "parameter_class": "",
+            "vertices": [
+                {
+                    "arc_center": [
+                        0,
+                        0
+                    ],
+                    "arc_reverse": false,
+                    "position": [
+                        10200000,
+                        35200000
+                    ],
+                    "type": "line"
+                },
+                {
+                    "arc_center": [
+                        0,
+                        0
+                    ],
+                    "arc_reverse": false,
+                    "position": [
+                        10200000,
+                        44800000
+                    ],
+                    "type": "line"
+                },
+                {
+                    "arc_center": [
+                        0,
+                        0
+                    ],
+                    "arc_reverse": false,
+                    "position": [
+                        20199997,
+                        44800001
+                    ],
+                    "type": "line"
+                },
+                {
+                    "arc_center": [
+                        0,
+                        0
+                    ],
+                    "arc_reverse": false,
+                    "position": [
+                        20199997,
+                        30199999
+                    ],
+                    "type": "line"
+                },
+                {
+                    "arc_center": [
+                        0,
+                        0
+                    ],
+                    "arc_reverse": false,
+                    "position": [
+                        10200000,
+                        30200000
+                    ],
+                    "type": "line"
+                },
+                {
+                    "arc_center": [
+                        0,
+                        0
+                    ],
+                    "arc_reverse": false,
+                    "position": [
+                        10200000,
+                        35200000
+                    ],
+                    "type": "line"
+                }
+            ]
         }
     },
     "rules": {
@@ -9939,6 +10163,10 @@
             "pads_only": false
         },
         "diffpair": {},
+        "height_restrictions": {
+            "enabled": true,
+            "order": -1
+        },
         "hole_size": {},
         "layer_pair": {
             "a2e80126-8dd0-4b5e-94c1-ebc9c7b0887b": {
@@ -10158,6 +10386,7 @@
         "include_3d_models": true,
         "prefix": ""
     },
+    "tables": {},
     "texts": {
         "0419c7ff-3134-4920-9874-e28471f431db": {
             "font": "simplex",
@@ -10391,6 +10620,23 @@
                 "shift": [
                     -1200000,
                     -37400000
+                ]
+            },
+            "size": 1000000,
+            "text": "$RD",
+            "width": 150000
+        },
+        "cb010ceb-09bb-46c8-90c6-9000eccc8db1": {
+            "font": "simplex",
+            "from_smash": true,
+            "layer": 20,
+            "origin": "center",
+            "placement": {
+                "angle": 32768,
+                "mirror": false,
+                "shift": [
+                    11200000,
+                    38500000
                 ]
             },
             "size": 1000000,
@@ -15262,20 +15508,6 @@
             "width": 200000,
             "width_from_net_class": true
         },
-        "cdc2295b-d364-4071-8b06-a7ad01df231e": {
-            "from": {
-                "junc": null,
-                "pad": "93130e5d-b75f-42b1-a227-adbb3cf7a93d/5464b95d-8b39-4a64-a57e-7888bb411d05"
-            },
-            "layer": 0,
-            "locked": false,
-            "to": {
-                "junc": null,
-                "pad": "1439f09c-68d3-46f1-93b6-9cb9c8da937b/b7a6aa48-4042-4238-92e1-29792ac8c7ae"
-            },
-            "width": 200000,
-            "width_from_net_class": true
-        },
         "cdf5d228-6ab9-4826-93a5-0d31174aac95": {
             "from": {
                 "junc": "db579773-327a-4a4a-b4b3-62899a2c2e0a",
@@ -16293,6 +16525,6 @@
     },
     "type": "board",
     "uuid": "00330b34-4721-4eb9-b81c-174fe6c358ce",
-    "version": 21,
+    "version": 24,
     "vias": {}
 }
