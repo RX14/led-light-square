@@ -96,10 +96,10 @@ pub fn set(frac_warm: f32, frac_cool: f32) {
     // the compares, so the 100-count guard always has its promised runway.
     critical_section::with(|_| {
         let ctr = t.counterregs(0).ctr().read();
-        if ctr + 100 < cool_count {
+        if ctr + 100 < cool_count || cool_count < ctr {
             t.counterregs(0).cc(0).write_value(cool_count);
         }
-        if ctr + 100 < warm_count {
+        if ctr + 100 < warm_count || warm_count < ctr {
             t.counterregs(0).cc(1).write_value(warm_count);
         }
     });
