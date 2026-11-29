@@ -155,6 +155,12 @@
                         148750000
                     ]
                 },
+                "25cb7c3d-d998-4231-b674-c22bdfd26ef8": {
+                    "position": [
+                        130000000,
+                        151250000
+                    ]
+                },
                 "26d97a26-780c-4d45-959c-e8bf424fb2d3": {
                     "position": [
                         61250000,
@@ -717,6 +723,12 @@
                     "position": [
                         115000000,
                         151250000
+                    ]
+                },
+                "a6f0800a-362c-4d37-9951-de9d178ecdcd": {
+                    "position": [
+                        130000000,
+                        153750000
                     ]
                 },
                 "aab97fb8-6cf5-4755-afcf-326aefde52eb": {
@@ -2089,8 +2101,8 @@
                     },
                     "to": {
                         "bus_ripper": null,
-                        "junc": null,
-                        "pin": "5cd44956-605e-483c-b416-4029cc864e4d/f36dab99-9cb1-4225-a66f-26f42f675c2a",
+                        "junc": "25cb7c3d-d998-4231-b674-c22bdfd26ef8",
+                        "pin": null,
                         "port": null
                     }
                 },
@@ -3746,6 +3758,20 @@
                         "port": null
                     }
                 },
+                "b1e60a69-a2b3-489f-a753-d5162343fa8e": {
+                    "from": {
+                        "bus_ripper": null,
+                        "junc": null,
+                        "pin": "5cd44956-605e-483c-b416-4029cc864e4d/962ea7da-2b78-4e71-bc1f-f53e63b3c79b",
+                        "port": null
+                    },
+                    "to": {
+                        "bus_ripper": null,
+                        "junc": "a6f0800a-362c-4d37-9951-de9d178ecdcd",
+                        "pin": null,
+                        "port": null
+                    }
+                },
                 "b21a8f6b-225f-4a37-8ad1-283fa7e0f72d": {
                     "from": {
                         "bus_ripper": null,
@@ -3770,6 +3796,20 @@
                     "to": {
                         "bus_ripper": null,
                         "junc": "c2924159-bbfc-4e58-802b-0965aa7d16b0",
+                        "pin": null,
+                        "port": null
+                    }
+                },
+                "b93d3c3d-69c3-4ab4-b296-73002c27f71f": {
+                    "from": {
+                        "bus_ripper": null,
+                        "junc": "a6f0800a-362c-4d37-9951-de9d178ecdcd",
+                        "pin": null,
+                        "port": null
+                    },
+                    "to": {
+                        "bus_ripper": null,
+                        "junc": "25cb7c3d-d998-4231-b674-c22bdfd26ef8",
                         "pin": null,
                         "port": null
                     }
@@ -4275,6 +4315,20 @@
                         "bus_ripper": null,
                         "junc": null,
                         "pin": "919ab392-2f6b-4f99-9deb-645d1b98dc57/dda0ec99-5d70-4fbe-a8db-897542e7554e",
+                        "port": null
+                    }
+                },
+                "f143d811-e6a7-4a31-ba5d-cc566bd95a91": {
+                    "from": {
+                        "bus_ripper": null,
+                        "junc": "25cb7c3d-d998-4231-b674-c22bdfd26ef8",
+                        "pin": null,
+                        "port": null
+                    },
+                    "to": {
+                        "bus_ripper": null,
+                        "junc": null,
+                        "pin": "5cd44956-605e-483c-b416-4029cc864e4d/f36dab99-9cb1-4225-a66f-26f42f675c2a",
                         "port": null
                     }
                 },

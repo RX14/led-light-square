@@ -1074,7 +1074,7 @@
             "alt_pins": {},
             "connections": {
                 "48af78e5-730e-44eb-977a-cf188e4fcb39/6a44037c-65e2-4876-9359-42890048841d": {
-                    "net": "f56dad0f-8844-416d-839e-db232245b39a"
+                    "net": "f9029780-29c3-4391-b35b-e2b68e25139f"
                 },
                 "48af78e5-730e-44eb-977a-cf188e4fcb39/dda0ec99-5d70-4fbe-a8db-897542e7554e": {
                     "net": "3c53991d-a663-4fe0-98e9-3071241932f5"
@@ -1562,6 +1562,15 @@
                     "use_custom_name": false,
                     "use_primary_name": false
                 },
+                "da464dd4-d956-4bb6-b9dd-bad0f46e6adf/962ea7da-2b78-4e71-bc1f-f53e63b3c79b": {
+                    "custom_direction": "bidirectional",
+                    "custom_name": "",
+                    "pin_names": [
+                        "5b25e088-1c57-4224-92b9-044be016d533"
+                    ],
+                    "use_custom_name": false,
+                    "use_primary_name": false
+                },
                 "da464dd4-d956-4bb6-b9dd-bad0f46e6adf/c6ad0c6a-6379-43b9-8fe5-11df39fad407": {
                     "custom_direction": "bidirectional",
                     "custom_name": "",
@@ -1585,6 +1594,15 @@
                     "custom_name": "",
                     "pin_names": [
                         "664ee84a-31da-4079-847b-8895afcfa38e"
+                    ],
+                    "use_custom_name": false,
+                    "use_primary_name": false
+                },
+                "da464dd4-d956-4bb6-b9dd-bad0f46e6adf/f36dab99-9cb1-4225-a66f-26f42f675c2a": {
+                    "custom_direction": "bidirectional",
+                    "custom_name": "",
+                    "pin_names": [
+                        "bb6db735-3f1a-4aa6-b3bb-2c37fc0b0d35"
                     ],
                     "use_custom_name": false,
                     "use_primary_name": false
@@ -1658,7 +1676,7 @@
                     "net": null
                 },
                 "da464dd4-d956-4bb6-b9dd-bad0f46e6adf/962ea7da-2b78-4e71-bc1f-f53e63b3c79b": {
-                    "net": null
+                    "net": "f9029780-29c3-4391-b35b-e2b68e25139f"
                 },
                 "da464dd4-d956-4bb6-b9dd-bad0f46e6adf/98074387-95b6-4445-afc0-cc0973a3f75c": {
                     "net": "4961a928-b8c9-4c93-b292-d71ee821021e"
@@ -1685,7 +1703,7 @@
                     "net": "8ecdba8b-b35e-4067-bd1c-e751e2ddaa09"
                 },
                 "da464dd4-d956-4bb6-b9dd-bad0f46e6adf/f36dab99-9cb1-4225-a66f-26f42f675c2a": {
-                    "net": "f56dad0f-8844-416d-839e-db232245b39a"
+                    "net": "f9029780-29c3-4391-b35b-e2b68e25139f"
                 },
                 "da464dd4-d956-4bb6-b9dd-bad0f46e6adf/f6260aab-3471-4e3b-baaa-253b13ca333f": {
                     "net": null
@@ -2602,7 +2620,7 @@
             "power_symbol_name_visible": true,
             "power_symbol_style": "gnd"
         },
-        "f56dad0f-8844-416d-839e-db232245b39a": {
+        "f9029780-29c3-4391-b35b-e2b68e25139f": {
             "is_port": false,
             "is_power": false,
             "name": "",
