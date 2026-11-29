@@ -131,6 +131,24 @@
             "tag": "cbdb4e43-3a35-4874-ae2a-849e49be38fd",
             "value": ""
         },
+        "0af50089-bbb5-4658-a9b3-357dce0e98e7": {
+            "alt_pins": {},
+            "connections": {
+                "c8168f99-a1ca-4d98-bbb7-066f8cad2346/3c305ca9-14d3-40b4-a365-8938959c043e": {
+                    "net": "93b28396-9d7c-4804-a5fb-50ba35c25517"
+                },
+                "c8168f99-a1ca-4d98-bbb7-066f8cad2346/f3a0ce45-6d5e-453b-9649-33baf57cc7b7": {
+                    "net": "7e840571-0405-4ab4-9d84-16d90726dfbf"
+                }
+            },
+            "entity": "f061691a-7954-4797-9529-dba6527d8f4f",
+            "group": "00000000-0000-0000-0000-000000000000",
+            "part": "9d12d225-a11c-4d5c-9207-bb11e92b46c5",
+            "pin_names": {},
+            "refdes": "D202",
+            "tag": "16ead96e-04de-4dcc-a211-0b42f7395439",
+            "value": ""
+        },
         "0e0d53a4-e9a4-425f-9bc9-b768b9e94cea": {
             "alt_pins": {},
             "connections": {
@@ -180,6 +198,24 @@
             "pin_names": {},
             "refdes": "D129",
             "tag": "72102b46-f9c2-4e7b-8eac-23eae96e2f78",
+            "value": ""
+        },
+        "17c6205c-0b36-414b-be6a-98128af17720": {
+            "alt_pins": {},
+            "connections": {
+                "c8168f99-a1ca-4d98-bbb7-066f8cad2346/3c305ca9-14d3-40b4-a365-8938959c043e": {
+                    "net": "93b28396-9d7c-4804-a5fb-50ba35c25517"
+                },
+                "c8168f99-a1ca-4d98-bbb7-066f8cad2346/f3a0ce45-6d5e-453b-9649-33baf57cc7b7": {
+                    "net": "408ed10e-f400-4ac5-a3b7-7c42a3c0cf3e"
+                }
+            },
+            "entity": "f061691a-7954-4797-9529-dba6527d8f4f",
+            "group": "00000000-0000-0000-0000-000000000000",
+            "part": "9d12d225-a11c-4d5c-9207-bb11e92b46c5",
+            "pin_names": {},
+            "refdes": "D205",
+            "tag": "605eb346-465e-4978-a51e-6a38bcc0a697",
             "value": ""
         },
         "19026ce5-4a8d-416a-a72d-0ac31f4b36a8": {
@@ -248,6 +284,24 @@
             "tag": "44bd6196-04e9-463c-819e-7ec312002e01",
             "value": ""
         },
+        "1fecce46-17e4-4426-a1cc-697419033653": {
+            "alt_pins": {},
+            "connections": {
+                "48af78e5-730e-44eb-977a-cf188e4fcb39/6a44037c-65e2-4876-9359-42890048841d": {
+                    "net": "b2292940-a682-4e75-9813-d29776321419"
+                },
+                "48af78e5-730e-44eb-977a-cf188e4fcb39/dda0ec99-5d70-4fbe-a8db-897542e7554e": {
+                    "net": "3124c53d-4a1e-4be9-b6f3-f710eb9e971b"
+                }
+            },
+            "entity": "3ce770af-7be0-4f72-b2af-2c8010911aaf",
+            "group": "00000000-0000-0000-0000-000000000000",
+            "part": "07457f8f-1481-4dad-aa5d-e659e89c0c06",
+            "pin_names": {},
+            "refdes": "R203",
+            "tag": "595eea20-b768-403f-96af-d66ab418c77b",
+            "value": ""
+        },
         "23134745-6391-48ab-93be-39c7ff4686e6": {
             "alt_pins": {},
             "connections": {
@@ -261,6 +315,27 @@
             "pin_names": {},
             "refdes": "J107",
             "tag": "cbdb4e43-3a35-4874-ae2a-849e49be38fd",
+            "value": ""
+        },
+        "2482f90e-f8f3-481d-9ee5-7edbf20f9c37": {
+            "alt_pins": {},
+            "connections": {
+                "6dce85e8-6b70-44ac-8ae8-d17152c3707a/074c3718-08fd-4f94-88fc-2bb43174b245": {
+                    "net": "ec73448c-5560-41da-88dd-c1fab9d887f9"
+                },
+                "6dce85e8-6b70-44ac-8ae8-d17152c3707a/4887ef47-94f0-4fd1-b552-c424bd37a3e7": {
+                    "net": "93b28396-9d7c-4804-a5fb-50ba35c25517"
+                },
+                "6dce85e8-6b70-44ac-8ae8-d17152c3707a/eb63ac9a-5d7e-42e2-92ea-a140a97f47d0": {
+                    "net": "4961a928-b8c9-4c93-b292-d71ee821021e"
+                }
+            },
+            "entity": "c135130c-0663-4575-9083-3b328ac00c90",
+            "group": "00000000-0000-0000-0000-000000000000",
+            "part": "5acb58e3-d98f-4db4-bf2d-2e3d2be9fbcb",
+            "pin_names": {},
+            "refdes": "Q103",
+            "tag": "f32984d3-6e7e-4ca7-87fd-156c3a9fa977",
             "value": ""
         },
         "24c0cca9-57a4-42e3-ad1b-c29749f83e71": {
@@ -318,7 +393,7 @@
             "alt_pins": {},
             "connections": {
                 "48af78e5-730e-44eb-977a-cf188e4fcb39/6a44037c-65e2-4876-9359-42890048841d": {
-                    "net": "ba061217-d80b-4807-a4c4-4559682ca718"
+                    "net": "3124c53d-4a1e-4be9-b6f3-f710eb9e971b"
                 },
                 "48af78e5-730e-44eb-977a-cf188e4fcb39/dda0ec99-5d70-4fbe-a8db-897542e7554e": {
                     "net": "99bb9a17-6ce4-4b5c-bd35-67c9f1241703"
@@ -557,6 +632,24 @@
             "tag": "5cbd0c96-61a1-4768-aeee-3456ee265c65",
             "value": ""
         },
+        "410968aa-0b3b-42eb-8a0d-487a3fe62821": {
+            "alt_pins": {},
+            "connections": {
+                "48af78e5-730e-44eb-977a-cf188e4fcb39/6a44037c-65e2-4876-9359-42890048841d": {
+                    "net": "28fb022e-879b-48d5-bb05-36a628881824"
+                },
+                "48af78e5-730e-44eb-977a-cf188e4fcb39/dda0ec99-5d70-4fbe-a8db-897542e7554e": {
+                    "net": "ec73448c-5560-41da-88dd-c1fab9d887f9"
+                }
+            },
+            "entity": "3ce770af-7be0-4f72-b2af-2c8010911aaf",
+            "group": "00000000-0000-0000-0000-000000000000",
+            "part": "40c73736-7823-4f6d-bad9-57ad6e1d508c",
+            "pin_names": {},
+            "refdes": "R133",
+            "tag": "d6b787ed-5755-4843-92da-ed076355531b",
+            "value": ""
+        },
         "4af27a4a-89ac-4baa-bd80-578b90d0d4fb": {
             "alt_pins": {},
             "connections": {
@@ -680,6 +773,24 @@
             "tag": "01cf6b2f-d88d-4b37-a0a0-cda8ad3073f7",
             "value": ""
         },
+        "57696b57-a467-4a9c-94fd-d4bcfd301da9": {
+            "alt_pins": {},
+            "connections": {
+                "c8168f99-a1ca-4d98-bbb7-066f8cad2346/3c305ca9-14d3-40b4-a365-8938959c043e": {
+                    "net": "93b28396-9d7c-4804-a5fb-50ba35c25517"
+                },
+                "c8168f99-a1ca-4d98-bbb7-066f8cad2346/f3a0ce45-6d5e-453b-9649-33baf57cc7b7": {
+                    "net": "b2292940-a682-4e75-9813-d29776321419"
+                }
+            },
+            "entity": "f061691a-7954-4797-9529-dba6527d8f4f",
+            "group": "00000000-0000-0000-0000-000000000000",
+            "part": "9d12d225-a11c-4d5c-9207-bb11e92b46c5",
+            "pin_names": {},
+            "refdes": "D203",
+            "tag": "7ef95f62-4531-4e97-9a94-130d6dc7bfe7",
+            "value": ""
+        },
         "5b7075b5-48cf-4668-916c-e0c875646a09": {
             "alt_pins": {},
             "connections": {
@@ -687,7 +798,7 @@
                     "net": "9491bc0f-1106-4965-b609-b5abad842db6"
                 },
                 "c8168f99-a1ca-4d98-bbb7-066f8cad2346/f3a0ce45-6d5e-453b-9649-33baf57cc7b7": {
-                    "net": "ba061217-d80b-4807-a4c4-4559682ca718"
+                    "net": "3124c53d-4a1e-4be9-b6f3-f710eb9e971b"
                 }
             },
             "entity": "f061691a-7954-4797-9529-dba6527d8f4f",
@@ -765,6 +876,24 @@
             "pin_names": {},
             "refdes": "J106",
             "tag": "655e438d-f019-4b71-b962-d7068dd97e64",
+            "value": ""
+        },
+        "69ad9b8f-d127-4391-84b8-5d2fd3284df0": {
+            "alt_pins": {},
+            "connections": {
+                "48af78e5-730e-44eb-977a-cf188e4fcb39/6a44037c-65e2-4876-9359-42890048841d": {
+                    "net": "93b28396-9d7c-4804-a5fb-50ba35c25517"
+                },
+                "48af78e5-730e-44eb-977a-cf188e4fcb39/dda0ec99-5d70-4fbe-a8db-897542e7554e": {
+                    "net": "93b28396-9d7c-4804-a5fb-50ba35c25517"
+                }
+            },
+            "entity": "3ce770af-7be0-4f72-b2af-2c8010911aaf",
+            "group": "00000000-0000-0000-0000-000000000000",
+            "part": "40c73736-7823-4f6d-bad9-57ad6e1d508c",
+            "pin_names": {},
+            "refdes": "R132",
+            "tag": "0dd67f39-308f-470c-8b7f-9bb91e6c0267",
             "value": ""
         },
         "69f98f88-3742-4ed6-8481-82b39b81434d": {
@@ -846,7 +975,7 @@
                     "net": "8bb32d38-e545-4be0-907a-b485e9ae842b"
                 },
                 "c8168f99-a1ca-4d98-bbb7-066f8cad2346/f3a0ce45-6d5e-453b-9649-33baf57cc7b7": {
-                    "net": "ba061217-d80b-4807-a4c4-4559682ca718"
+                    "net": "3124c53d-4a1e-4be9-b6f3-f710eb9e971b"
                 }
             },
             "entity": "f061691a-7954-4797-9529-dba6527d8f4f",
@@ -891,6 +1020,24 @@
             "pin_names": {},
             "refdes": "C108",
             "tag": "be73d82c-e88c-44e8-b7ec-c61e66d104f0",
+            "value": ""
+        },
+        "71328baf-5440-4923-890a-bfecffa43394": {
+            "alt_pins": {},
+            "connections": {
+                "48af78e5-730e-44eb-977a-cf188e4fcb39/6a44037c-65e2-4876-9359-42890048841d": {
+                    "net": "408ed10e-f400-4ac5-a3b7-7c42a3c0cf3e"
+                },
+                "48af78e5-730e-44eb-977a-cf188e4fcb39/dda0ec99-5d70-4fbe-a8db-897542e7554e": {
+                    "net": "3124c53d-4a1e-4be9-b6f3-f710eb9e971b"
+                }
+            },
+            "entity": "3ce770af-7be0-4f72-b2af-2c8010911aaf",
+            "group": "00000000-0000-0000-0000-000000000000",
+            "part": "07457f8f-1481-4dad-aa5d-e659e89c0c06",
+            "pin_names": {},
+            "refdes": "R205",
+            "tag": "9f0a9ca6-a5a2-4d58-ae67-6b88d9287205",
             "value": ""
         },
         "74f76651-764e-421e-92c9-dc799cff0d02": {
@@ -1164,7 +1311,7 @@
                     "net": "51a6cd25-9c57-42cb-b87d-d4c8bf22334e"
                 },
                 "c8168f99-a1ca-4d98-bbb7-066f8cad2346/f3a0ce45-6d5e-453b-9649-33baf57cc7b7": {
-                    "net": "ba061217-d80b-4807-a4c4-4559682ca718"
+                    "net": "3124c53d-4a1e-4be9-b6f3-f710eb9e971b"
                 }
             },
             "entity": "f061691a-7954-4797-9529-dba6527d8f4f",
@@ -1280,6 +1427,24 @@
             "tag": "44bd6196-04e9-463c-819e-7ec312002e01",
             "value": ""
         },
+        "b25aff84-78b3-45cb-b0a2-225ae1c19cf0": {
+            "alt_pins": {},
+            "connections": {
+                "48af78e5-730e-44eb-977a-cf188e4fcb39/6a44037c-65e2-4876-9359-42890048841d": {
+                    "net": "7e840571-0405-4ab4-9d84-16d90726dfbf"
+                },
+                "48af78e5-730e-44eb-977a-cf188e4fcb39/dda0ec99-5d70-4fbe-a8db-897542e7554e": {
+                    "net": "3124c53d-4a1e-4be9-b6f3-f710eb9e971b"
+                }
+            },
+            "entity": "3ce770af-7be0-4f72-b2af-2c8010911aaf",
+            "group": "00000000-0000-0000-0000-000000000000",
+            "part": "07457f8f-1481-4dad-aa5d-e659e89c0c06",
+            "pin_names": {},
+            "refdes": "R202",
+            "tag": "4fa8c3a7-195f-4857-97a7-2c9741327512",
+            "value": ""
+        },
         "b95b0dac-cbf0-4262-ac7a-06885ee98a44": {
             "alt_pins": {},
             "connections": {
@@ -1287,7 +1452,7 @@
                     "net": "4c1acbb3-31e4-4216-99cf-e6455a1d6ed8"
                 },
                 "48af78e5-730e-44eb-977a-cf188e4fcb39/dda0ec99-5d70-4fbe-a8db-897542e7554e": {
-                    "net": "ba061217-d80b-4807-a4c4-4559682ca718"
+                    "net": "3124c53d-4a1e-4be9-b6f3-f710eb9e971b"
                 }
             },
             "entity": "3ce770af-7be0-4f72-b2af-2c8010911aaf",
@@ -1296,6 +1461,24 @@
             "pin_names": {},
             "refdes": "R128",
             "tag": "01cf6b2f-d88d-4b37-a0a0-cda8ad3073f7",
+            "value": ""
+        },
+        "ba71b460-684f-4e30-8dc1-9b4ad3239239": {
+            "alt_pins": {},
+            "connections": {
+                "48af78e5-730e-44eb-977a-cf188e4fcb39/6a44037c-65e2-4876-9359-42890048841d": {
+                    "net": "09a5f6cc-087e-47c0-b730-a6176c2d8bad"
+                },
+                "48af78e5-730e-44eb-977a-cf188e4fcb39/dda0ec99-5d70-4fbe-a8db-897542e7554e": {
+                    "net": "3124c53d-4a1e-4be9-b6f3-f710eb9e971b"
+                }
+            },
+            "entity": "3ce770af-7be0-4f72-b2af-2c8010911aaf",
+            "group": "00000000-0000-0000-0000-000000000000",
+            "part": "07457f8f-1481-4dad-aa5d-e659e89c0c06",
+            "pin_names": {},
+            "refdes": "R204",
+            "tag": "ee8ee391-7caf-446f-a134-c760f86737a5",
             "value": ""
         },
         "baca0ddb-7243-461a-91b4-730cb888f4ff": {
@@ -1314,6 +1497,24 @@
             "pin_names": {},
             "refdes": "C106",
             "tag": "be73d82c-e88c-44e8-b7ec-c61e66d104f0",
+            "value": ""
+        },
+        "befc59b6-e112-458d-8f77-dd10677477ed": {
+            "alt_pins": {},
+            "connections": {
+                "48af78e5-730e-44eb-977a-cf188e4fcb39/6a44037c-65e2-4876-9359-42890048841d": {
+                    "net": "b9d5f930-c791-4346-b97f-6f9d7f29b9c4"
+                },
+                "48af78e5-730e-44eb-977a-cf188e4fcb39/dda0ec99-5d70-4fbe-a8db-897542e7554e": {
+                    "net": "3124c53d-4a1e-4be9-b6f3-f710eb9e971b"
+                }
+            },
+            "entity": "3ce770af-7be0-4f72-b2af-2c8010911aaf",
+            "group": "00000000-0000-0000-0000-000000000000",
+            "part": "07457f8f-1481-4dad-aa5d-e659e89c0c06",
+            "pin_names": {},
+            "refdes": "R201",
+            "tag": "032a6752-0893-4c3e-8bd2-6124cd4b894f",
             "value": ""
         },
         "c00c0949-8c90-4d74-9759-6cd33f864dd4": {
@@ -1426,6 +1627,13 @@
         },
         "d19c26cd-90c7-4865-a1bd-dd33dc05dcda": {
             "alt_pins": {
+                "da464dd4-d956-4bb6-b9dd-bad0f46e6adf/015627b8-c1f6-48bb-a376-43550bbf467d": {
+                    "custom_direction": "bidirectional",
+                    "custom_name": "",
+                    "pin_names": [],
+                    "use_custom_name": false,
+                    "use_primary_name": false
+                },
                 "da464dd4-d956-4bb6-b9dd-bad0f46e6adf/12ae79b3-0b59-4e77-88bf-fc6d42d4571d": {
                     "custom_direction": "bidirectional",
                     "custom_name": "",
@@ -1512,10 +1720,21 @@
                     "use_custom_name": false,
                     "use_primary_name": false
                 },
+                "da464dd4-d956-4bb6-b9dd-bad0f46e6adf/713bc3ae-155c-4fac-800d-c994ee78dab1": {
+                    "custom_direction": "bidirectional",
+                    "custom_name": "",
+                    "pin_names": [
+                        "374d8f2b-0724-455d-b485-d138089c9241"
+                    ],
+                    "use_custom_name": false,
+                    "use_primary_name": false
+                },
                 "da464dd4-d956-4bb6-b9dd-bad0f46e6adf/79b9f33d-331d-4d87-8678-626a86720ecb": {
                     "custom_direction": "bidirectional",
                     "custom_name": "",
-                    "pin_names": [],
+                    "pin_names": [
+                        "6cf7624f-88cc-4104-900a-73aa39d5a820"
+                    ],
                     "use_custom_name": false,
                     "use_primary_name": false
                 },
@@ -1571,6 +1790,15 @@
                     "use_custom_name": false,
                     "use_primary_name": false
                 },
+                "da464dd4-d956-4bb6-b9dd-bad0f46e6adf/ad4805cf-6a7b-4246-a18f-c0664c1bd680": {
+                    "custom_direction": "bidirectional",
+                    "custom_name": "",
+                    "pin_names": [
+                        "f62a2296-c7e8-4281-9516-060e6073adda"
+                    ],
+                    "use_custom_name": false,
+                    "use_primary_name": false
+                },
                 "da464dd4-d956-4bb6-b9dd-bad0f46e6adf/c6ad0c6a-6379-43b9-8fe5-11df39fad407": {
                     "custom_direction": "bidirectional",
                     "custom_name": "",
@@ -1589,6 +1817,13 @@
                     "use_custom_name": false,
                     "use_primary_name": false
                 },
+                "da464dd4-d956-4bb6-b9dd-bad0f46e6adf/d17d9e37-8084-4b03-9e15-2565aaa4a97d": {
+                    "custom_direction": "bidirectional",
+                    "custom_name": "",
+                    "pin_names": [],
+                    "use_custom_name": false,
+                    "use_primary_name": false
+                },
                 "da464dd4-d956-4bb6-b9dd-bad0f46e6adf/e77e1083-ffd3-4876-a25b-558198d75baf": {
                     "custom_direction": "bidirectional",
                     "custom_name": "",
@@ -1604,6 +1839,13 @@
                     "pin_names": [
                         "bb6db735-3f1a-4aa6-b3bb-2c37fc0b0d35"
                     ],
+                    "use_custom_name": false,
+                    "use_primary_name": false
+                },
+                "da464dd4-d956-4bb6-b9dd-bad0f46e6adf/f6260aab-3471-4e3b-baaa-253b13ca333f": {
+                    "custom_direction": "bidirectional",
+                    "custom_name": "",
+                    "pin_names": [],
                     "use_custom_name": false,
                     "use_primary_name": false
                 }
@@ -1682,7 +1924,7 @@
                     "net": "4961a928-b8c9-4c93-b292-d71ee821021e"
                 },
                 "da464dd4-d956-4bb6-b9dd-bad0f46e6adf/ad4805cf-6a7b-4246-a18f-c0664c1bd680": {
-                    "net": null
+                    "net": "28fb022e-879b-48d5-bb05-36a628881824"
                 },
                 "da464dd4-d956-4bb6-b9dd-bad0f46e6adf/c6ad0c6a-6379-43b9-8fe5-11df39fad407": {
                     "net": "289378bb-215b-4bf8-8eea-18c13e4ab4fa"
@@ -1772,7 +2014,7 @@
                     "net": "2c79006a-0828-47ee-9302-e1f681b2a08f"
                 },
                 "c8168f99-a1ca-4d98-bbb7-066f8cad2346/f3a0ce45-6d5e-453b-9649-33baf57cc7b7": {
-                    "net": "ba061217-d80b-4807-a4c4-4559682ca718"
+                    "net": "3124c53d-4a1e-4be9-b6f3-f710eb9e971b"
                 }
             },
             "entity": "f061691a-7954-4797-9529-dba6527d8f4f",
@@ -1832,6 +2074,24 @@
             "pin_names": {},
             "refdes": "R106",
             "tag": "278045ea-945c-413a-ba81-e9227a7166ec",
+            "value": ""
+        },
+        "de575db7-ea19-41a8-af81-fef2ed9beeb6": {
+            "alt_pins": {},
+            "connections": {
+                "c8168f99-a1ca-4d98-bbb7-066f8cad2346/3c305ca9-14d3-40b4-a365-8938959c043e": {
+                    "net": "93b28396-9d7c-4804-a5fb-50ba35c25517"
+                },
+                "c8168f99-a1ca-4d98-bbb7-066f8cad2346/f3a0ce45-6d5e-453b-9649-33baf57cc7b7": {
+                    "net": "b9d5f930-c791-4346-b97f-6f9d7f29b9c4"
+                }
+            },
+            "entity": "f061691a-7954-4797-9529-dba6527d8f4f",
+            "group": "00000000-0000-0000-0000-000000000000",
+            "part": "9d12d225-a11c-4d5c-9207-bb11e92b46c5",
+            "pin_names": {},
+            "refdes": "D201",
+            "tag": "8221aca1-f454-4d0a-b850-ea27790b25f9",
             "value": ""
         },
         "dfcb3a0f-b912-4d69-8b88-82ac6a0802bf": {
@@ -1895,7 +2155,7 @@
                     "net": "4ddc6ba4-cbc2-4404-ab40-fb250ae295c9"
                 },
                 "48af78e5-730e-44eb-977a-cf188e4fcb39/dda0ec99-5d70-4fbe-a8db-897542e7554e": {
-                    "net": "ba061217-d80b-4807-a4c4-4559682ca718"
+                    "net": "3124c53d-4a1e-4be9-b6f3-f710eb9e971b"
                 }
             },
             "entity": "3ce770af-7be0-4f72-b2af-2c8010911aaf",
@@ -1939,6 +2199,42 @@
             "tag": "a719c63c-fba6-4aff-a083-f50a35d338da",
             "value": ""
         },
+        "eb4cb942-9ef0-4af2-a406-459f8233474b": {
+            "alt_pins": {},
+            "connections": {
+                "48af78e5-730e-44eb-977a-cf188e4fcb39/6a44037c-65e2-4876-9359-42890048841d": {
+                    "net": "5f14a10b-8b32-4391-a694-6b9ae62ffbf2"
+                },
+                "48af78e5-730e-44eb-977a-cf188e4fcb39/dda0ec99-5d70-4fbe-a8db-897542e7554e": {
+                    "net": "3124c53d-4a1e-4be9-b6f3-f710eb9e971b"
+                }
+            },
+            "entity": "3ce770af-7be0-4f72-b2af-2c8010911aaf",
+            "group": "00000000-0000-0000-0000-000000000000",
+            "part": "07457f8f-1481-4dad-aa5d-e659e89c0c06",
+            "pin_names": {},
+            "refdes": "R206",
+            "tag": "aa441d62-54a6-4407-adaf-63e87cceb3d2",
+            "value": ""
+        },
+        "ec1f44ef-a627-4edb-8077-5ab168d088bd": {
+            "alt_pins": {},
+            "connections": {
+                "c8168f99-a1ca-4d98-bbb7-066f8cad2346/3c305ca9-14d3-40b4-a365-8938959c043e": {
+                    "net": "93b28396-9d7c-4804-a5fb-50ba35c25517"
+                },
+                "c8168f99-a1ca-4d98-bbb7-066f8cad2346/f3a0ce45-6d5e-453b-9649-33baf57cc7b7": {
+                    "net": "09a5f6cc-087e-47c0-b730-a6176c2d8bad"
+                }
+            },
+            "entity": "f061691a-7954-4797-9529-dba6527d8f4f",
+            "group": "00000000-0000-0000-0000-000000000000",
+            "part": "9d12d225-a11c-4d5c-9207-bb11e92b46c5",
+            "pin_names": {},
+            "refdes": "D204",
+            "tag": "175cedef-bbe9-4386-a68e-735000a734bd",
+            "value": ""
+        },
         "ef83c7b3-5614-49ec-a78f-58afa83c5634": {
             "alt_pins": {},
             "connections": {
@@ -1946,7 +2242,7 @@
                     "net": "99ebc8f7-6413-4640-b262-8852a8c075e7"
                 },
                 "c8168f99-a1ca-4d98-bbb7-066f8cad2346/f3a0ce45-6d5e-453b-9649-33baf57cc7b7": {
-                    "net": "ba061217-d80b-4807-a4c4-4559682ca718"
+                    "net": "3124c53d-4a1e-4be9-b6f3-f710eb9e971b"
                 }
             },
             "entity": "f061691a-7954-4797-9529-dba6527d8f4f",
@@ -1973,6 +2269,24 @@
             "pin_names": {},
             "refdes": "R131",
             "tag": "0dd67f39-308f-470c-8b7f-9bb91e6c0267",
+            "value": ""
+        },
+        "f7686987-ffcc-47da-94fb-708412d51ca6": {
+            "alt_pins": {},
+            "connections": {
+                "c8168f99-a1ca-4d98-bbb7-066f8cad2346/3c305ca9-14d3-40b4-a365-8938959c043e": {
+                    "net": "93b28396-9d7c-4804-a5fb-50ba35c25517"
+                },
+                "c8168f99-a1ca-4d98-bbb7-066f8cad2346/f3a0ce45-6d5e-453b-9649-33baf57cc7b7": {
+                    "net": "5f14a10b-8b32-4391-a694-6b9ae62ffbf2"
+                }
+            },
+            "entity": "f061691a-7954-4797-9529-dba6527d8f4f",
+            "group": "00000000-0000-0000-0000-000000000000",
+            "part": "9d12d225-a11c-4d5c-9207-bb11e92b46c5",
+            "pin_names": {},
+            "refdes": "D206",
+            "tag": "b54a8dd5-d994-4f87-a00c-01deed240484",
             "value": ""
         },
         "faa0f4bb-1837-4f0f-85a9-45fe4ac0a819": {
@@ -2080,6 +2394,15 @@
             "power_symbol_name_visible": true,
             "power_symbol_style": "gnd"
         },
+        "09a5f6cc-087e-47c0-b730-a6176c2d8bad": {
+            "is_port": false,
+            "is_power": false,
+            "name": "",
+            "net_class": "c1edc46d-37d5-4748-a471-aa557c0b6e0f",
+            "port_direction": "bidirectional",
+            "power_symbol_name_visible": true,
+            "power_symbol_style": "gnd"
+        },
         "0a3e45d3-69ba-4e09-bd31-6777172cbbe4": {
             "is_port": false,
             "is_power": false,
@@ -2161,7 +2484,25 @@
             "power_symbol_name_visible": true,
             "power_symbol_style": "gnd"
         },
+        "28fb022e-879b-48d5-bb05-36a628881824": {
+            "is_port": false,
+            "is_power": false,
+            "name": "Red PWM",
+            "net_class": "c1edc46d-37d5-4748-a471-aa557c0b6e0f",
+            "port_direction": "bidirectional",
+            "power_symbol_name_visible": true,
+            "power_symbol_style": "gnd"
+        },
         "2c79006a-0828-47ee-9302-e1f681b2a08f": {
+            "is_port": false,
+            "is_power": false,
+            "name": "",
+            "net_class": "c1edc46d-37d5-4748-a471-aa557c0b6e0f",
+            "port_direction": "bidirectional",
+            "power_symbol_name_visible": true,
+            "power_symbol_style": "gnd"
+        },
+        "3124c53d-4a1e-4be9-b6f3-f710eb9e971b": {
             "is_port": false,
             "is_power": false,
             "name": "",
@@ -2215,6 +2556,15 @@
             "power_symbol_name_visible": true,
             "power_symbol_style": "gnd"
         },
+        "408ed10e-f400-4ac5-a3b7-7c42a3c0cf3e": {
+            "is_port": false,
+            "is_power": false,
+            "name": "",
+            "net_class": "c1edc46d-37d5-4748-a471-aa557c0b6e0f",
+            "port_direction": "bidirectional",
+            "power_symbol_name_visible": true,
+            "power_symbol_style": "gnd"
+        },
         "4961a928-b8c9-4c93-b292-d71ee821021e": {
             "is_port": false,
             "is_power": true,
@@ -2252,6 +2602,15 @@
             "power_symbol_style": "gnd"
         },
         "5e64838e-040c-433d-8802-e792023805ee": {
+            "is_port": false,
+            "is_power": false,
+            "name": "",
+            "net_class": "c1edc46d-37d5-4748-a471-aa557c0b6e0f",
+            "port_direction": "bidirectional",
+            "power_symbol_name_visible": true,
+            "power_symbol_style": "gnd"
+        },
+        "5f14a10b-8b32-4391-a694-6b9ae62ffbf2": {
             "is_port": false,
             "is_power": false,
             "name": "",
@@ -2359,6 +2718,15 @@
             "power_symbol_name_visible": true,
             "power_symbol_style": "gnd"
         },
+        "7e840571-0405-4ab4-9d84-16d90726dfbf": {
+            "is_port": false,
+            "is_power": false,
+            "name": "",
+            "net_class": "c1edc46d-37d5-4748-a471-aa557c0b6e0f",
+            "port_direction": "bidirectional",
+            "power_symbol_name_visible": true,
+            "power_symbol_style": "gnd"
+        },
         "7f77912e-564f-4f70-bb27-8870d7805329": {
             "is_port": false,
             "is_power": false,
@@ -2449,6 +2817,15 @@
             "power_symbol_name_visible": true,
             "power_symbol_style": "gnd"
         },
+        "93b28396-9d7c-4804-a5fb-50ba35c25517": {
+            "is_port": false,
+            "is_power": false,
+            "name": "Red cathode",
+            "net_class": "c1edc46d-37d5-4748-a471-aa557c0b6e0f",
+            "port_direction": "bidirectional",
+            "power_symbol_name_visible": true,
+            "power_symbol_style": "gnd"
+        },
         "9491bc0f-1106-4965-b609-b5abad842db6": {
             "is_port": false,
             "is_power": false,
@@ -2494,7 +2871,16 @@
             "power_symbol_name_visible": true,
             "power_symbol_style": "gnd"
         },
-        "ba061217-d80b-4807-a4c4-4559682ca718": {
+        "b2292940-a682-4e75-9813-d29776321419": {
+            "is_port": false,
+            "is_power": false,
+            "name": "",
+            "net_class": "c1edc46d-37d5-4748-a471-aa557c0b6e0f",
+            "port_direction": "bidirectional",
+            "power_symbol_name_visible": true,
+            "power_symbol_style": "gnd"
+        },
+        "b9d5f930-c791-4346-b97f-6f9d7f29b9c4": {
             "is_port": false,
             "is_power": false,
             "name": "",
@@ -2602,6 +2988,15 @@
             "power_symbol_name_visible": true,
             "power_symbol_style": "gnd"
         },
+        "ec73448c-5560-41da-88dd-c1fab9d887f9": {
+            "is_port": false,
+            "is_power": false,
+            "name": "",
+            "net_class": "c1edc46d-37d5-4748-a471-aa557c0b6e0f",
+            "port_direction": "bidirectional",
+            "power_symbol_name_visible": true,
+            "power_symbol_style": "gnd"
+        },
         "ef07ccfa-a863-417a-9383-30a5002ce030": {
             "is_port": false,
             "is_power": false,
@@ -2667,36 +3062,50 @@
     },
     "tag_names": {
         "01cf6b2f-d88d-4b37-a0a0-cda8ad3073f7": "17",
+        "032a6752-0893-4c3e-8bd2-6124cd4b894f": "38",
         "06c9a351-d9be-4b9d-a9c8-b835bcd520c1": "26",
         "0dd67f39-308f-470c-8b7f-9bb91e6c0267": "30",
+        "16ead96e-04de-4dcc-a211-0b42f7395439": "32",
+        "175cedef-bbe9-4386-a68e-735000a734bd": "34",
         "278045ea-945c-413a-ba81-e9227a7166ec": "Rcs",
         "27841402-1986-4ad4-96fd-b7fc4cf9a113": "27",
         "306e991d-1505-43c2-b775-51818cb20c7b": "18",
         "30b51afe-a8ba-4244-a4fb-bb3e9b3438c5": "2",
         "38e33e53-138e-4e2f-9677-88557650a0d3": "19",
         "44bd6196-04e9-463c-819e-7ec312002e01": "0",
+        "4fa8c3a7-195f-4857-97a7-2c9741327512": "39",
         "532d468a-b3fe-4795-903c-e13aa565a0e3": "Rfilt",
         "532d6995-66f1-4d7a-9f6b-70788007331a": "3",
+        "595eea20-b768-403f-96af-d66ab418c77b": "40",
         "5cbd0c96-61a1-4768-aeee-3456ee265c65": "23",
+        "605eb346-465e-4978-a51e-6a38bcc0a697": "35",
         "61745591-87d7-46cf-a276-23b807f45330": "16",
         "62b64b53-62d2-4335-897a-bb8527f7f11c": "4",
         "655e438d-f019-4b71-b962-d7068dd97e64": "10",
         "72102b46-f9c2-4e7b-8eac-23eae96e2f78": "1",
+        "7ef95f62-4531-4e97-9a94-130d6dc7bfe7": "33",
         "802e274e-3ce0-44f3-894e-4cfc3f982b64": "24",
+        "8221aca1-f454-4d0a-b850-ea27790b25f9": "31",
         "88bffd20-46c8-4541-8b37-b24cfd241983": "15",
         "90d8a674-ca72-410f-9d19-0a44ef1ebb6f": "24",
         "97a80e28-655d-421a-8db4-02789dd0096f": "28",
+        "9f0a9ca6-a5a2-4d58-ae67-6b88d9287205": "42",
         "a719c63c-fba6-4aff-a083-f50a35d338da": "21",
         "a9998e19-f067-4a9e-83dc-e7445c82c879": "25",
+        "aa441d62-54a6-4407-adaf-63e87cceb3d2": "43",
+        "b54a8dd5-d994-4f87-a00c-01deed240484": "36",
         "be73d82c-e88c-44e8-b7ec-c61e66d104f0": "Cfilt",
         "bf5dce1b-c009-446a-8e59-f9fc8ac25af4": "14",
         "cbdb4e43-3a35-4874-ae2a-849e49be38fd": "9",
         "d47696f2-3f82-429a-964c-c5e7e0672409": "24",
+        "d6b787ed-5755-4843-92da-ed076355531b": "44",
         "e0f661ef-7310-4121-91c4-f89d2c04516e": "22",
         "e1d26844-83a0-4ad2-b7eb-50413c8df999": "29",
         "eced569b-571f-4035-9ab8-c97c26ae1bb6": "Rbias",
+        "ee8ee391-7caf-446f-a134-c760f86737a5": "41",
         "eee8dd04-7a88-4981-97cc-23d7d4a5e9b1": "Q",
-        "f0c09d61-3cb7-4f4a-bcd9-fddb91e131af": "25"
+        "f0c09d61-3cb7-4f4a-bcd9-fddb91e131af": "25",
+        "f32984d3-6e7e-4ca7-87fd-156c3a9fa977": "37"
     },
     "uuid": "036763a5-fcb3-4b98-b93d-fc73d46595d5"
 }

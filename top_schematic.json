@@ -35,6 +35,12 @@
                         127500000
                     ]
                 },
+                "0570c582-cb4e-421a-adfe-ecebeb4edac3": {
+                    "position": [
+                        152500000,
+                        127500000
+                    ]
+                },
                 "09027000-95d3-44ba-a92b-570686c52ca9": {
                     "position": [
                         30000000,
@@ -47,10 +53,46 @@
                         190000000
                     ]
                 },
+                "152efecb-105c-4b61-ad5b-8f0b1fb26f53": {
+                    "position": [
+                        172500000,
+                        190000000
+                    ]
+                },
+                "29655776-7373-4b94-88fa-f66a08384b9e": {
+                    "position": [
+                        142500000,
+                        190000000
+                    ]
+                },
+                "42ef3f9d-da06-4352-98de-f5bacaebaf8c": {
+                    "position": [
+                        172500000,
+                        127500000
+                    ]
+                },
+                "4f1ce94f-76f6-41ca-9bdf-80a0c94fc7d7": {
+                    "position": [
+                        132500000,
+                        190000000
+                    ]
+                },
+                "6034a7c5-8226-4e28-829f-e1bc543447c5": {
+                    "position": [
+                        162500000,
+                        190000000
+                    ]
+                },
                 "71f67752-5916-4abc-bc45-c3e825180896": {
                     "position": [
                         50000000,
                         190000000
+                    ]
+                },
+                "723b4dc5-39b6-42ff-b301-314b3914c7c7": {
+                    "position": [
+                        182500000,
+                        127500000
                     ]
                 },
                 "76caffef-5efd-4f6c-95f0-63dedb0f2efe": {
@@ -62,6 +104,12 @@
                 "8187ea04-41ec-4381-9eb1-168f3accc773": {
                     "position": [
                         20000000,
+                        127500000
+                    ]
+                },
+                "898a5c6d-2a1e-4c39-8f9d-59cd7b06dbb4": {
+                    "position": [
+                        162500000,
                         127500000
                     ]
                 },
@@ -95,6 +143,24 @@
                         198750000
                     ]
                 },
+                "b1159576-05ad-4ca6-a6e3-68479ea2bc25": {
+                    "position": [
+                        182500000,
+                        190000000
+                    ]
+                },
+                "b4500f5d-a6c4-47cb-bbda-4f20b8333229": {
+                    "position": [
+                        132500000,
+                        127500000
+                    ]
+                },
+                "bc0b1290-430a-4e4a-b88a-ca577c36fa67": {
+                    "position": [
+                        152500000,
+                        190000000
+                    ]
+                },
                 "c77a8c81-cc04-43ff-83ec-270dc6e80242": {
                     "position": [
                         85000000,
@@ -118,11 +184,25 @@
                         50000000,
                         127500000
                     ]
+                },
+                "fd643651-e974-48b8-921e-db03af8082b7": {
+                    "position": [
+                        142500000,
+                        127500000
+                    ]
                 }
             },
             "lines": {},
             "name": "LEDs",
             "net_labels": {
+                "40ac1256-b4af-4ab5-afde-bb4995c06b1d": {
+                    "junction": "723b4dc5-39b6-42ff-b301-314b3914c7c7",
+                    "last_net": "93b28396-9d7c-4804-a5fb-50ba35c25517",
+                    "offsheet_refs": true,
+                    "orientation": "right",
+                    "show_port": false,
+                    "size": 1500000
+                },
                 "88fae20f-2c66-4a0c-a63d-d5f4cbca157f": {
                     "junction": "04ccc3e3-591f-4c65-a78a-c9e6f43fe426",
                     "last_net": "3b9e4947-a30b-4737-87b3-9aa0e8f632f7",
@@ -152,6 +232,34 @@
                         "bus_ripper": null,
                         "junc": null,
                         "pin": "bfb2349c-b52a-4025-8161-b2187c665f09/6a44037c-65e2-4876-9359-42890048841d",
+                        "port": null
+                    }
+                },
+                "0387c7ca-ca15-4e84-9fcc-342934abd545": {
+                    "from": {
+                        "bus_ripper": null,
+                        "junc": "152efecb-105c-4b61-ad5b-8f0b1fb26f53",
+                        "pin": null,
+                        "port": null
+                    },
+                    "to": {
+                        "bus_ripper": null,
+                        "junc": null,
+                        "pin": "0f855eb3-5609-4497-b10d-41a36cbf3b23/dda0ec99-5d70-4fbe-a8db-897542e7554e",
+                        "port": null
+                    }
+                },
+                "04a3bc48-e525-40d0-b966-edf2867a4ef1": {
+                    "from": {
+                        "bus_ripper": null,
+                        "junc": "42ef3f9d-da06-4352-98de-f5bacaebaf8c",
+                        "pin": null,
+                        "port": null
+                    },
+                    "to": {
+                        "bus_ripper": null,
+                        "junc": "723b4dc5-39b6-42ff-b301-314b3914c7c7",
+                        "pin": null,
                         "port": null
                     }
                 },
@@ -491,6 +599,34 @@
                         "port": null
                     }
                 },
+                "3ba8ad9e-52aa-4838-a58a-db84cb84de80": {
+                    "from": {
+                        "bus_ripper": null,
+                        "junc": "bc0b1290-430a-4e4a-b88a-ca577c36fa67",
+                        "pin": null,
+                        "port": null
+                    },
+                    "to": {
+                        "bus_ripper": null,
+                        "junc": "29655776-7373-4b94-88fa-f66a08384b9e",
+                        "pin": null,
+                        "port": null
+                    }
+                },
+                "3c0373c0-8903-4964-8801-37acfd987175": {
+                    "from": {
+                        "bus_ripper": null,
+                        "junc": "152efecb-105c-4b61-ad5b-8f0b1fb26f53",
+                        "pin": null,
+                        "port": null
+                    },
+                    "to": {
+                        "bus_ripper": null,
+                        "junc": "6034a7c5-8226-4e28-829f-e1bc543447c5",
+                        "pin": null,
+                        "port": null
+                    }
+                },
                 "3ce1880f-4476-45b1-a32f-e3db3db1876b": {
                     "from": {
                         "bus_ripper": null,
@@ -530,6 +666,20 @@
                         "bus_ripper": null,
                         "junc": null,
                         "pin": "7254d25a-5bfb-4604-87fd-b0b681673d64/dda0ec99-5d70-4fbe-a8db-897542e7554e",
+                        "port": null
+                    }
+                },
+                "40622de0-164a-4531-87a6-ffd28848f49d": {
+                    "from": {
+                        "bus_ripper": null,
+                        "junc": "4f1ce94f-76f6-41ca-9bdf-80a0c94fc7d7",
+                        "pin": null,
+                        "port": null
+                    },
+                    "to": {
+                        "bus_ripper": null,
+                        "junc": "f1a49328-1b55-4a75-994f-ffcf818ad18c",
+                        "pin": null,
                         "port": null
                     }
                 },
@@ -575,6 +725,20 @@
                         "port": null
                     }
                 },
+                "450be6e6-718d-4ce7-adc7-4a5d01861178": {
+                    "from": {
+                        "bus_ripper": null,
+                        "junc": null,
+                        "pin": "055ce670-de7c-41de-8185-e58b5ad6d010/f3a0ce45-6d5e-453b-9649-33baf57cc7b7",
+                        "port": null
+                    },
+                    "to": {
+                        "bus_ripper": null,
+                        "junc": null,
+                        "pin": "94629c83-db75-4b36-bde8-8ae5590e7df0/6a44037c-65e2-4876-9359-42890048841d",
+                        "port": null
+                    }
+                },
                 "45e229d5-d699-4fcd-9676-ba8f19b85bed": {
                     "from": {
                         "bus_ripper": null,
@@ -586,6 +750,20 @@
                         "bus_ripper": null,
                         "junc": null,
                         "pin": "b7b1db36-7b1f-4379-be41-4f6fa7eff984/f3a0ce45-6d5e-453b-9649-33baf57cc7b7",
+                        "port": null
+                    }
+                },
+                "46ba8caf-f472-4fea-b0eb-6bbb38d13d69": {
+                    "from": {
+                        "bus_ripper": null,
+                        "junc": "fd643651-e974-48b8-921e-db03af8082b7",
+                        "pin": null,
+                        "port": null
+                    },
+                    "to": {
+                        "bus_ripper": null,
+                        "junc": null,
+                        "pin": "285a2abe-f263-41bf-a62b-d2423ccf02f7/3c305ca9-14d3-40b4-a365-8938959c043e",
                         "port": null
                     }
                 },
@@ -687,6 +865,20 @@
                         "port": null
                     }
                 },
+                "5769b741-1508-45c0-9f29-dacdbd11aeb7": {
+                    "from": {
+                        "bus_ripper": null,
+                        "junc": "b1159576-05ad-4ca6-a6e3-68479ea2bc25",
+                        "pin": null,
+                        "port": null
+                    },
+                    "to": {
+                        "bus_ripper": null,
+                        "junc": "152efecb-105c-4b61-ad5b-8f0b1fb26f53",
+                        "pin": null,
+                        "port": null
+                    }
+                },
                 "59c1803f-69f9-451d-b0d9-597458c6a1ed": {
                     "from": {
                         "bus_ripper": null,
@@ -712,6 +904,20 @@
                         "bus_ripper": null,
                         "junc": null,
                         "pin": "7254d25a-5bfb-4604-87fd-b0b681673d64/6a44037c-65e2-4876-9359-42890048841d",
+                        "port": null
+                    }
+                },
+                "5cb3b625-d52e-43b6-b18c-cb03c9cccd12": {
+                    "from": {
+                        "bus_ripper": null,
+                        "junc": "29655776-7373-4b94-88fa-f66a08384b9e",
+                        "pin": null,
+                        "port": null
+                    },
+                    "to": {
+                        "bus_ripper": null,
+                        "junc": null,
+                        "pin": "cba8b271-7071-41c5-8e6a-9b7217e78746/dda0ec99-5d70-4fbe-a8db-897542e7554e",
                         "port": null
                     }
                 },
@@ -771,6 +977,34 @@
                         "port": null
                     }
                 },
+                "65b967ab-85af-45b0-9408-d4bbdba2081e": {
+                    "from": {
+                        "bus_ripper": null,
+                        "junc": "b1159576-05ad-4ca6-a6e3-68479ea2bc25",
+                        "pin": null,
+                        "port": null
+                    },
+                    "to": {
+                        "bus_ripper": null,
+                        "junc": null,
+                        "pin": "6cabf480-8068-47a4-a39b-0dd800791b86/dda0ec99-5d70-4fbe-a8db-897542e7554e",
+                        "port": null
+                    }
+                },
+                "6745e860-4784-4a9d-9623-f400e59794ec": {
+                    "from": {
+                        "bus_ripper": null,
+                        "junc": "4f1ce94f-76f6-41ca-9bdf-80a0c94fc7d7",
+                        "pin": null,
+                        "port": null
+                    },
+                    "to": {
+                        "bus_ripper": null,
+                        "junc": null,
+                        "pin": "84a539b1-b324-40ca-b27f-fb57f7733a33/dda0ec99-5d70-4fbe-a8db-897542e7554e",
+                        "port": null
+                    }
+                },
                 "684d408f-c7cd-4fda-a2dc-11cada70cfc6": {
                     "from": {
                         "bus_ripper": null,
@@ -785,6 +1019,20 @@
                         "port": null
                     }
                 },
+                "69942db4-582a-463c-835b-cb483e27ecc2": {
+                    "from": {
+                        "bus_ripper": null,
+                        "junc": null,
+                        "pin": "b5dead67-69ad-4df7-b4c2-2b5487526ab5/f3a0ce45-6d5e-453b-9649-33baf57cc7b7",
+                        "port": null
+                    },
+                    "to": {
+                        "bus_ripper": null,
+                        "junc": null,
+                        "pin": "84a539b1-b324-40ca-b27f-fb57f7733a33/6a44037c-65e2-4876-9359-42890048841d",
+                        "port": null
+                    }
+                },
                 "72072256-3281-4dd1-aea8-6632e727ae1a": {
                     "from": {
                         "bus_ripper": null,
@@ -796,6 +1044,48 @@
                         "bus_ripper": null,
                         "junc": null,
                         "pin": "4001d6e8-5bd5-4daa-8513-787174a4776d/f3a0ce45-6d5e-453b-9649-33baf57cc7b7",
+                        "port": null
+                    }
+                },
+                "737729fb-0fe2-4343-9f41-c2ce6980e3e7": {
+                    "from": {
+                        "bus_ripper": null,
+                        "junc": "0570c582-cb4e-421a-adfe-ecebeb4edac3",
+                        "pin": null,
+                        "port": null
+                    },
+                    "to": {
+                        "bus_ripper": null,
+                        "junc": null,
+                        "pin": "055ce670-de7c-41de-8185-e58b5ad6d010/3c305ca9-14d3-40b4-a365-8938959c043e",
+                        "port": null
+                    }
+                },
+                "7cff4cd4-9df2-4984-83a6-954d26843fb2": {
+                    "from": {
+                        "bus_ripper": null,
+                        "junc": null,
+                        "pin": "17c387e6-a2f3-4421-92f1-6ddb08336ea8/f3a0ce45-6d5e-453b-9649-33baf57cc7b7",
+                        "port": null
+                    },
+                    "to": {
+                        "bus_ripper": null,
+                        "junc": null,
+                        "pin": "effd88ba-819a-4683-a41b-465554fb3e8d/6a44037c-65e2-4876-9359-42890048841d",
+                        "port": null
+                    }
+                },
+                "7d00f683-6e3f-4fe5-92a9-8d803e983ce9": {
+                    "from": {
+                        "bus_ripper": null,
+                        "junc": null,
+                        "pin": "633737fb-ebdf-4336-9e86-79a152744d79/f3a0ce45-6d5e-453b-9649-33baf57cc7b7",
+                        "port": null
+                    },
+                    "to": {
+                        "bus_ripper": null,
+                        "junc": null,
+                        "pin": "6cabf480-8068-47a4-a39b-0dd800791b86/6a44037c-65e2-4876-9359-42890048841d",
                         "port": null
                     }
                 },
@@ -824,6 +1114,20 @@
                         "bus_ripper": null,
                         "junc": null,
                         "pin": "0b2b3f70-416f-4e8d-b4ac-ba3a36674601/f3a0ce45-6d5e-453b-9649-33baf57cc7b7",
+                        "port": null
+                    }
+                },
+                "865f10d0-52f3-4137-a52d-a0fe2c47021c": {
+                    "from": {
+                        "bus_ripper": null,
+                        "junc": "bc0b1290-430a-4e4a-b88a-ca577c36fa67",
+                        "pin": null,
+                        "port": null
+                    },
+                    "to": {
+                        "bus_ripper": null,
+                        "junc": null,
+                        "pin": "94629c83-db75-4b36-bde8-8ae5590e7df0/dda0ec99-5d70-4fbe-a8db-897542e7554e",
                         "port": null
                     }
                 },
@@ -883,6 +1187,34 @@
                         "port": null
                     }
                 },
+                "908dd040-7bcd-460f-a5a2-54078c1b6e32": {
+                    "from": {
+                        "bus_ripper": null,
+                        "junc": "6034a7c5-8226-4e28-829f-e1bc543447c5",
+                        "pin": null,
+                        "port": null
+                    },
+                    "to": {
+                        "bus_ripper": null,
+                        "junc": null,
+                        "pin": "effd88ba-819a-4683-a41b-465554fb3e8d/dda0ec99-5d70-4fbe-a8db-897542e7554e",
+                        "port": null
+                    }
+                },
+                "9550744c-9f37-4277-a402-20f69a03a6b4": {
+                    "from": {
+                        "bus_ripper": null,
+                        "junc": "b4500f5d-a6c4-47cb-bbda-4f20b8333229",
+                        "pin": null,
+                        "port": null
+                    },
+                    "to": {
+                        "bus_ripper": null,
+                        "junc": "fd643651-e974-48b8-921e-db03af8082b7",
+                        "pin": null,
+                        "port": null
+                    }
+                },
                 "99ec233c-a213-47ef-8515-feabed1dd504": {
                     "from": {
                         "bus_ripper": null,
@@ -894,6 +1226,34 @@
                         "bus_ripper": null,
                         "junc": null,
                         "pin": "f107e527-c34b-4be1-9cb1-9da6e50c7b74/f3a0ce45-6d5e-453b-9649-33baf57cc7b7",
+                        "port": null
+                    }
+                },
+                "9c7296be-95b4-463f-8cbf-2182f926a39e": {
+                    "from": {
+                        "bus_ripper": null,
+                        "junc": null,
+                        "pin": "229302e5-b57a-4b35-bf6f-11d3a21c09ef/f3a0ce45-6d5e-453b-9649-33baf57cc7b7",
+                        "port": null
+                    },
+                    "to": {
+                        "bus_ripper": null,
+                        "junc": null,
+                        "pin": "0f855eb3-5609-4497-b10d-41a36cbf3b23/6a44037c-65e2-4876-9359-42890048841d",
+                        "port": null
+                    }
+                },
+                "9c795a56-0df0-4626-bdaf-bb6def92aac6": {
+                    "from": {
+                        "bus_ripper": null,
+                        "junc": "fd643651-e974-48b8-921e-db03af8082b7",
+                        "pin": null,
+                        "port": null
+                    },
+                    "to": {
+                        "bus_ripper": null,
+                        "junc": "0570c582-cb4e-421a-adfe-ecebeb4edac3",
+                        "pin": null,
                         "port": null
                     }
                 },
@@ -911,6 +1271,20 @@
                         "port": null
                     }
                 },
+                "a55b29c8-601e-45b1-beb8-cbf9cf513c3e": {
+                    "from": {
+                        "bus_ripper": null,
+                        "junc": "898a5c6d-2a1e-4c39-8f9d-59cd7b06dbb4",
+                        "pin": null,
+                        "port": null
+                    },
+                    "to": {
+                        "bus_ripper": null,
+                        "junc": null,
+                        "pin": "17c387e6-a2f3-4421-92f1-6ddb08336ea8/3c305ca9-14d3-40b4-a365-8938959c043e",
+                        "port": null
+                    }
+                },
                 "a86c58cd-ee42-48f5-8224-7b5c54ed4913": {
                     "from": {
                         "bus_ripper": null,
@@ -925,6 +1299,48 @@
                         "port": null
                     }
                 },
+                "a95249ef-a37e-4bc4-897c-52eab45ebc1c": {
+                    "from": {
+                        "bus_ripper": null,
+                        "junc": "898a5c6d-2a1e-4c39-8f9d-59cd7b06dbb4",
+                        "pin": null,
+                        "port": null
+                    },
+                    "to": {
+                        "bus_ripper": null,
+                        "junc": "42ef3f9d-da06-4352-98de-f5bacaebaf8c",
+                        "pin": null,
+                        "port": null
+                    }
+                },
+                "af0ad24c-9f6a-464a-b257-bf2c4a7e3301": {
+                    "from": {
+                        "bus_ripper": null,
+                        "junc": null,
+                        "pin": "b5dead67-69ad-4df7-b4c2-2b5487526ab5/3c305ca9-14d3-40b4-a365-8938959c043e",
+                        "port": null
+                    },
+                    "to": {
+                        "bus_ripper": null,
+                        "junc": "b4500f5d-a6c4-47cb-bbda-4f20b8333229",
+                        "pin": null,
+                        "port": null
+                    }
+                },
+                "b3a3b299-f900-4046-a401-aa5bf6b5a481": {
+                    "from": {
+                        "bus_ripper": null,
+                        "junc": "723b4dc5-39b6-42ff-b301-314b3914c7c7",
+                        "pin": null,
+                        "port": null
+                    },
+                    "to": {
+                        "bus_ripper": null,
+                        "junc": null,
+                        "pin": "633737fb-ebdf-4336-9e86-79a152744d79/3c305ca9-14d3-40b4-a365-8938959c043e",
+                        "port": null
+                    }
+                },
                 "bb6cba85-bc9c-4a7c-a1b9-d9c0b98ae8d3": {
                     "from": {
                         "bus_ripper": null,
@@ -936,6 +1352,20 @@
                         "bus_ripper": null,
                         "junc": null,
                         "pin": "d03d1c10-90e3-4e8e-ae16-dd99cd9bbe8d/f3a0ce45-6d5e-453b-9649-33baf57cc7b7",
+                        "port": null
+                    }
+                },
+                "bbd6d361-68c4-4967-b812-ab40706a8d49": {
+                    "from": {
+                        "bus_ripper": null,
+                        "junc": "6034a7c5-8226-4e28-829f-e1bc543447c5",
+                        "pin": null,
+                        "port": null
+                    },
+                    "to": {
+                        "bus_ripper": null,
+                        "junc": "bc0b1290-430a-4e4a-b88a-ca577c36fa67",
+                        "pin": null,
                         "port": null
                     }
                 },
@@ -964,6 +1394,34 @@
                         "bus_ripper": null,
                         "junc": null,
                         "pin": "c02ae731-753b-4f81-be66-7ce32bd31fc1/6a44037c-65e2-4876-9359-42890048841d",
+                        "port": null
+                    }
+                },
+                "c1468394-60c5-4f9a-8b9b-d23039db34d3": {
+                    "from": {
+                        "bus_ripper": null,
+                        "junc": "42ef3f9d-da06-4352-98de-f5bacaebaf8c",
+                        "pin": null,
+                        "port": null
+                    },
+                    "to": {
+                        "bus_ripper": null,
+                        "junc": null,
+                        "pin": "229302e5-b57a-4b35-bf6f-11d3a21c09ef/3c305ca9-14d3-40b4-a365-8938959c043e",
+                        "port": null
+                    }
+                },
+                "c7fadef9-917b-499c-a28a-8ddb2ef3e338": {
+                    "from": {
+                        "bus_ripper": null,
+                        "junc": "29655776-7373-4b94-88fa-f66a08384b9e",
+                        "pin": null,
+                        "port": null
+                    },
+                    "to": {
+                        "bus_ripper": null,
+                        "junc": "4f1ce94f-76f6-41ca-9bdf-80a0c94fc7d7",
+                        "pin": null,
                         "port": null
                     }
                 },
@@ -1036,6 +1494,34 @@
                         "pin": "72eff3ad-7924-4be1-bbc7-e3c44e863c9e/f3a0ce45-6d5e-453b-9649-33baf57cc7b7",
                         "port": null
                     }
+                },
+                "f5775bff-bfe9-4a24-8846-ad79173539c9": {
+                    "from": {
+                        "bus_ripper": null,
+                        "junc": null,
+                        "pin": "285a2abe-f263-41bf-a62b-d2423ccf02f7/f3a0ce45-6d5e-453b-9649-33baf57cc7b7",
+                        "port": null
+                    },
+                    "to": {
+                        "bus_ripper": null,
+                        "junc": null,
+                        "pin": "cba8b271-7071-41c5-8e6a-9b7217e78746/6a44037c-65e2-4876-9359-42890048841d",
+                        "port": null
+                    }
+                },
+                "fad71703-e94b-471f-b8ea-3226a9f48d7b": {
+                    "from": {
+                        "bus_ripper": null,
+                        "junc": "0570c582-cb4e-421a-adfe-ecebeb4edac3",
+                        "pin": null,
+                        "port": null
+                    },
+                    "to": {
+                        "bus_ripper": null,
+                        "junc": "898a5c6d-2a1e-4c39-8f9d-59cd7b06dbb4",
+                        "pin": null,
+                        "port": null
+                    }
                 }
             },
             "power_symbols": {
@@ -1047,6 +1533,27 @@
                 }
             },
             "symbols": {
+                "055ce670-de7c-41de-8185-e58b5ad6d010": {
+                    "component": "57696b57-a467-4a9c-94fd-d4bcfd301da9",
+                    "display_all_pads": false,
+                    "display_directions": false,
+                    "expand": 0,
+                    "gate": "c8168f99-a1ca-4d98-bbb7-066f8cad2346",
+                    "pin_display_mode": "selected_only",
+                    "placement": {
+                        "angle": 16384,
+                        "mirror": false,
+                        "shift": [
+                            152500000,
+                            158750000
+                        ]
+                    },
+                    "smashed": true,
+                    "symbol": "fe02ea66-ada3-450f-af6e-4df473f26656",
+                    "texts": [
+                        "76b77a39-ece4-4eaf-bd7a-4944b185248a"
+                    ]
+                },
                 "071f80cc-58e9-49f9-9981-0e3cce827301": {
                     "component": "0e0d53a4-e9a4-425f-9bc9-b768b9e94cea",
                     "custom_value": "\"",
@@ -1106,6 +1613,27 @@
                     "symbol": "fe02ea66-ada3-450f-af6e-4df473f26656",
                     "texts": []
                 },
+                "0f855eb3-5609-4497-b10d-41a36cbf3b23": {
+                    "component": "71328baf-5440-4923-890a-bfecffa43394",
+                    "display_all_pads": false,
+                    "display_directions": false,
+                    "expand": 0,
+                    "gate": "48af78e5-730e-44eb-977a-cf188e4fcb39",
+                    "pin_display_mode": "selected_only",
+                    "placement": {
+                        "angle": 16384,
+                        "mirror": false,
+                        "shift": [
+                            172500000,
+                            175000000
+                        ]
+                    },
+                    "smashed": true,
+                    "symbol": "e2cde69b-9fa7-4332-ba8f-7e5b3ee8ad73",
+                    "texts": [
+                        "a568a669-69ee-4f9e-b75a-3d67a314fd63"
+                    ]
+                },
                 "11ede60e-eac5-4293-8a3b-bed9b1ef2ed9": {
                     "component": "e3544572-2b04-44eb-aa30-616b90e193fd",
                     "display_all_pads": false,
@@ -1124,6 +1652,27 @@
                     "smashed": false,
                     "symbol": "fe02ea66-ada3-450f-af6e-4df473f26656",
                     "texts": []
+                },
+                "17c387e6-a2f3-4421-92f1-6ddb08336ea8": {
+                    "component": "ec1f44ef-a627-4edb-8077-5ab168d088bd",
+                    "display_all_pads": false,
+                    "display_directions": false,
+                    "expand": 0,
+                    "gate": "c8168f99-a1ca-4d98-bbb7-066f8cad2346",
+                    "pin_display_mode": "selected_only",
+                    "placement": {
+                        "angle": 16384,
+                        "mirror": false,
+                        "shift": [
+                            162500000,
+                            158750000
+                        ]
+                    },
+                    "smashed": true,
+                    "symbol": "fe02ea66-ada3-450f-af6e-4df473f26656",
+                    "texts": [
+                        "342fa6bb-dc53-4a2b-b655-5e7a2cdbf951"
+                    ]
                 },
                 "1ec25f65-64b2-40d4-801a-6fa4be5c7a04": {
                     "component": "618d09fe-0697-4f74-98aa-d211374d986d",
@@ -1144,6 +1693,27 @@
                     "symbol": "fe02ea66-ada3-450f-af6e-4df473f26656",
                     "texts": []
                 },
+                "229302e5-b57a-4b35-bf6f-11d3a21c09ef": {
+                    "component": "17c6205c-0b36-414b-be6a-98128af17720",
+                    "display_all_pads": false,
+                    "display_directions": false,
+                    "expand": 0,
+                    "gate": "c8168f99-a1ca-4d98-bbb7-066f8cad2346",
+                    "pin_display_mode": "selected_only",
+                    "placement": {
+                        "angle": 16384,
+                        "mirror": false,
+                        "shift": [
+                            172500000,
+                            158750000
+                        ]
+                    },
+                    "smashed": true,
+                    "symbol": "fe02ea66-ada3-450f-af6e-4df473f26656",
+                    "texts": [
+                        "ceabd7a3-2953-4484-a52b-6765ffb030cd"
+                    ]
+                },
                 "243b4ef0-e305-4b39-b29c-f75a6218c318": {
                     "component": "5763d3d7-b8c0-4915-b0ba-de6d446d2db8",
                     "display_all_pads": false,
@@ -1162,6 +1732,27 @@
                     "smashed": false,
                     "symbol": "e2cde69b-9fa7-4332-ba8f-7e5b3ee8ad73",
                     "texts": []
+                },
+                "285a2abe-f263-41bf-a62b-d2423ccf02f7": {
+                    "component": "0af50089-bbb5-4658-a9b3-357dce0e98e7",
+                    "display_all_pads": false,
+                    "display_directions": false,
+                    "expand": 0,
+                    "gate": "c8168f99-a1ca-4d98-bbb7-066f8cad2346",
+                    "pin_display_mode": "selected_only",
+                    "placement": {
+                        "angle": 16384,
+                        "mirror": false,
+                        "shift": [
+                            142500000,
+                            158750000
+                        ]
+                    },
+                    "smashed": true,
+                    "symbol": "fe02ea66-ada3-450f-af6e-4df473f26656",
+                    "texts": [
+                        "0ef675dd-87aa-4c56-8e69-1c637bba44cb"
+                    ]
                 },
                 "2a3f9057-b5ea-4bea-a530-43e7b2383823": {
                     "component": "c5ce4cbb-e562-44dd-96c7-860b57ee7807",
@@ -1341,6 +1932,45 @@
                     "symbol": "fe02ea66-ada3-450f-af6e-4df473f26656",
                     "texts": []
                 },
+                "633737fb-ebdf-4336-9e86-79a152744d79": {
+                    "component": "f7686987-ffcc-47da-94fb-708412d51ca6",
+                    "display_all_pads": false,
+                    "display_directions": false,
+                    "expand": 0,
+                    "gate": "c8168f99-a1ca-4d98-bbb7-066f8cad2346",
+                    "pin_display_mode": "selected_only",
+                    "placement": {
+                        "angle": 16384,
+                        "mirror": false,
+                        "shift": [
+                            182500000,
+                            158750000
+                        ]
+                    },
+                    "smashed": false,
+                    "symbol": "fe02ea66-ada3-450f-af6e-4df473f26656",
+                    "texts": []
+                },
+                "6cabf480-8068-47a4-a39b-0dd800791b86": {
+                    "component": "eb4cb942-9ef0-4af2-a406-459f8233474b",
+                    "custom_value": "510 Ω\n0.5 W",
+                    "display_all_pads": false,
+                    "display_directions": false,
+                    "expand": 0,
+                    "gate": "48af78e5-730e-44eb-977a-cf188e4fcb39",
+                    "pin_display_mode": "selected_only",
+                    "placement": {
+                        "angle": 16384,
+                        "mirror": false,
+                        "shift": [
+                            182500000,
+                            175000000
+                        ]
+                    },
+                    "smashed": false,
+                    "symbol": "e2cde69b-9fa7-4332-ba8f-7e5b3ee8ad73",
+                    "texts": []
+                },
                 "7254d25a-5bfb-4604-87fd-b0b681673d64": {
                     "component": "cf2e27a5-95a1-4dcc-8463-fefeda5e31aa",
                     "display_all_pads": false,
@@ -1499,6 +2129,27 @@
                     "symbol": "e2cde69b-9fa7-4332-ba8f-7e5b3ee8ad73",
                     "texts": []
                 },
+                "84a539b1-b324-40ca-b27f-fb57f7733a33": {
+                    "component": "befc59b6-e112-458d-8f77-dd10677477ed",
+                    "display_all_pads": false,
+                    "display_directions": false,
+                    "expand": 0,
+                    "gate": "48af78e5-730e-44eb-977a-cf188e4fcb39",
+                    "pin_display_mode": "selected_only",
+                    "placement": {
+                        "angle": 16384,
+                        "mirror": false,
+                        "shift": [
+                            132500000,
+                            175000000
+                        ]
+                    },
+                    "smashed": true,
+                    "symbol": "e2cde69b-9fa7-4332-ba8f-7e5b3ee8ad73",
+                    "texts": [
+                        "8d494c73-a033-4ca1-b45b-478ef5fea29e"
+                    ]
+                },
                 "8e276edd-cbf0-4492-9dd0-972cae1863c1": {
                     "component": "926807da-09bf-4a81-a1f7-6fd1ff1a6623",
                     "display_all_pads": false,
@@ -1536,6 +2187,27 @@
                     "smashed": false,
                     "symbol": "e2cde69b-9fa7-4332-ba8f-7e5b3ee8ad73",
                     "texts": []
+                },
+                "94629c83-db75-4b36-bde8-8ae5590e7df0": {
+                    "component": "1fecce46-17e4-4426-a1cc-697419033653",
+                    "display_all_pads": false,
+                    "display_directions": false,
+                    "expand": 0,
+                    "gate": "48af78e5-730e-44eb-977a-cf188e4fcb39",
+                    "pin_display_mode": "selected_only",
+                    "placement": {
+                        "angle": 16384,
+                        "mirror": false,
+                        "shift": [
+                            152500000,
+                            175000000
+                        ]
+                    },
+                    "smashed": true,
+                    "symbol": "e2cde69b-9fa7-4332-ba8f-7e5b3ee8ad73",
+                    "texts": [
+                        "c5fa4ea8-3491-4651-b284-4c03e13f59b6"
+                    ]
                 },
                 "9a7f2e95-9fa3-4430-8f51-e976c7fadc0f": {
                     "component": "81cb28ab-8e2b-4624-bf6d-1ebc056bd7b0",
@@ -1633,6 +2305,27 @@
                     "smashed": false,
                     "symbol": "fe02ea66-ada3-450f-af6e-4df473f26656",
                     "texts": []
+                },
+                "b5dead67-69ad-4df7-b4c2-2b5487526ab5": {
+                    "component": "de575db7-ea19-41a8-af81-fef2ed9beeb6",
+                    "display_all_pads": false,
+                    "display_directions": false,
+                    "expand": 0,
+                    "gate": "c8168f99-a1ca-4d98-bbb7-066f8cad2346",
+                    "pin_display_mode": "selected_only",
+                    "placement": {
+                        "angle": 16384,
+                        "mirror": false,
+                        "shift": [
+                            132500000,
+                            158750000
+                        ]
+                    },
+                    "smashed": true,
+                    "symbol": "fe02ea66-ada3-450f-af6e-4df473f26656",
+                    "texts": [
+                        "514f1c1a-32d7-4e49-bac0-19fed491321a"
+                    ]
                 },
                 "b7b1db36-7b1f-4379-be41-4f6fa7eff984": {
                     "component": "26a55a11-03a9-46d5-b4d1-6ab923e5a4f8",
@@ -1791,6 +2484,27 @@
                     "symbol": "fe02ea66-ada3-450f-af6e-4df473f26656",
                     "texts": []
                 },
+                "cba8b271-7071-41c5-8e6a-9b7217e78746": {
+                    "component": "b25aff84-78b3-45cb-b0a2-225ae1c19cf0",
+                    "display_all_pads": false,
+                    "display_directions": false,
+                    "expand": 0,
+                    "gate": "48af78e5-730e-44eb-977a-cf188e4fcb39",
+                    "pin_display_mode": "selected_only",
+                    "placement": {
+                        "angle": 16384,
+                        "mirror": false,
+                        "shift": [
+                            142500000,
+                            175000000
+                        ]
+                    },
+                    "smashed": true,
+                    "symbol": "e2cde69b-9fa7-4332-ba8f-7e5b3ee8ad73",
+                    "texts": [
+                        "ce60b84d-3ea3-416a-bdfd-20b3404aab80"
+                    ]
+                },
                 "d03d1c10-90e3-4e8e-ae16-dd99cd9bbe8d": {
                     "component": "7e70d84e-decc-43c4-966c-89a7b09d698a",
                     "display_all_pads": false,
@@ -1848,6 +2562,27 @@
                     "smashed": false,
                     "symbol": "fe02ea66-ada3-450f-af6e-4df473f26656",
                     "texts": []
+                },
+                "effd88ba-819a-4683-a41b-465554fb3e8d": {
+                    "component": "ba71b460-684f-4e30-8dc1-9b4ad3239239",
+                    "display_all_pads": false,
+                    "display_directions": false,
+                    "expand": 0,
+                    "gate": "48af78e5-730e-44eb-977a-cf188e4fcb39",
+                    "pin_display_mode": "selected_only",
+                    "placement": {
+                        "angle": 16384,
+                        "mirror": false,
+                        "shift": [
+                            162500000,
+                            175000000
+                        ]
+                    },
+                    "smashed": true,
+                    "symbol": "e2cde69b-9fa7-4332-ba8f-7e5b3ee8ad73",
+                    "texts": [
+                        "0db1dfa4-d428-496b-83b5-3ae8d7462434"
+                    ]
                 },
                 "f107e527-c34b-4be1-9cb1-9da6e50c7b74": {
                     "component": "4c858796-599d-421c-8c76-699c51d67a2b",
@@ -1929,7 +2664,178 @@
                 }
             },
             "tables": {},
-            "texts": {},
+            "texts": {
+                "0db1dfa4-d428-496b-83b5-3ae8d7462434": {
+                    "font": "simplex",
+                    "from_smash": true,
+                    "layer": 0,
+                    "origin": "center",
+                    "placement": {
+                        "angle": 0,
+                        "mirror": false,
+                        "shift": [
+                            165000000,
+                            176250000
+                        ]
+                    },
+                    "size": 1500000,
+                    "text": "$REFDES",
+                    "width": 0
+                },
+                "0ef675dd-87aa-4c56-8e69-1c637bba44cb": {
+                    "font": "simplex",
+                    "from_smash": true,
+                    "layer": 0,
+                    "origin": "center",
+                    "placement": {
+                        "angle": 0,
+                        "mirror": false,
+                        "shift": [
+                            145000000,
+                            160000000
+                        ]
+                    },
+                    "size": 1500000,
+                    "text": "$REFDES",
+                    "width": 0
+                },
+                "342fa6bb-dc53-4a2b-b655-5e7a2cdbf951": {
+                    "font": "simplex",
+                    "from_smash": true,
+                    "layer": 0,
+                    "origin": "center",
+                    "placement": {
+                        "angle": 0,
+                        "mirror": false,
+                        "shift": [
+                            165000000,
+                            160000000
+                        ]
+                    },
+                    "size": 1500000,
+                    "text": "$REFDES",
+                    "width": 0
+                },
+                "514f1c1a-32d7-4e49-bac0-19fed491321a": {
+                    "font": "simplex",
+                    "from_smash": true,
+                    "layer": 0,
+                    "origin": "center",
+                    "placement": {
+                        "angle": 0,
+                        "mirror": false,
+                        "shift": [
+                            135000000,
+                            160000000
+                        ]
+                    },
+                    "size": 1500000,
+                    "text": "$REFDES",
+                    "width": 0
+                },
+                "76b77a39-ece4-4eaf-bd7a-4944b185248a": {
+                    "font": "simplex",
+                    "from_smash": true,
+                    "layer": 0,
+                    "origin": "center",
+                    "placement": {
+                        "angle": 0,
+                        "mirror": false,
+                        "shift": [
+                            155000000,
+                            160000000
+                        ]
+                    },
+                    "size": 1500000,
+                    "text": "$REFDES",
+                    "width": 0
+                },
+                "8d494c73-a033-4ca1-b45b-478ef5fea29e": {
+                    "font": "simplex",
+                    "from_smash": true,
+                    "layer": 0,
+                    "origin": "center",
+                    "placement": {
+                        "angle": 0,
+                        "mirror": false,
+                        "shift": [
+                            135000000,
+                            176250000
+                        ]
+                    },
+                    "size": 1500000,
+                    "text": "$REFDES",
+                    "width": 0
+                },
+                "a568a669-69ee-4f9e-b75a-3d67a314fd63": {
+                    "font": "simplex",
+                    "from_smash": true,
+                    "layer": 0,
+                    "origin": "center",
+                    "placement": {
+                        "angle": 0,
+                        "mirror": false,
+                        "shift": [
+                            175000000,
+                            176250000
+                        ]
+                    },
+                    "size": 1500000,
+                    "text": "$REFDES",
+                    "width": 0
+                },
+                "c5fa4ea8-3491-4651-b284-4c03e13f59b6": {
+                    "font": "simplex",
+                    "from_smash": true,
+                    "layer": 0,
+                    "origin": "center",
+                    "placement": {
+                        "angle": 0,
+                        "mirror": false,
+                        "shift": [
+                            155000000,
+                            176250000
+                        ]
+                    },
+                    "size": 1500000,
+                    "text": "$REFDES",
+                    "width": 0
+                },
+                "ce60b84d-3ea3-416a-bdfd-20b3404aab80": {
+                    "font": "simplex",
+                    "from_smash": true,
+                    "layer": 0,
+                    "origin": "center",
+                    "placement": {
+                        "angle": 0,
+                        "mirror": false,
+                        "shift": [
+                            145000000,
+                            176250000
+                        ]
+                    },
+                    "size": 1500000,
+                    "text": "$REFDES",
+                    "width": 0
+                },
+                "ceabd7a3-2953-4484-a52b-6765ffb030cd": {
+                    "font": "simplex",
+                    "from_smash": true,
+                    "layer": 0,
+                    "origin": "center",
+                    "placement": {
+                        "angle": 0,
+                        "mirror": false,
+                        "shift": [
+                            175000000,
+                            160000000
+                        ]
+                    },
+                    "size": 1500000,
+                    "text": "$REFDES",
+                    "width": 0
+                }
+            },
             "title_block_values": {}
         },
         "3ecf483d-e868-45cf-acfb-3cb1b2545f72": {
@@ -1942,7 +2848,7 @@
             "junctions": {
                 "00660289-57b2-42af-9117-db7073e9ad9c": {
                     "position": [
-                        171250000,
+                        172500000,
                         170000000
                     ]
                 },
@@ -1970,6 +2876,12 @@
                         116250000
                     ]
                 },
+                "098a3398-cff4-4b98-aad3-a973e47f9afa": {
+                    "position": [
+                        121250000,
+                        130000000
+                    ]
+                },
                 "0ea9e8a3-d90b-4e51-baa9-5992d683386c": {
                     "position": [
                         20000000,
@@ -1978,8 +2890,8 @@
                 },
                 "10ab1d14-7b82-45ec-8275-03a0bfad9cc7": {
                     "position": [
-                        200000000,
-                        178750000
+                        201250000,
+                        176250000
                     ]
                 },
                 "10f4296b-9480-46b6-8e22-f3dad28ab9f5": {
@@ -2020,7 +2932,7 @@
                 },
                 "20b8990c-1c76-4cfd-a9b8-268a5446b661": {
                     "position": [
-                        162500000,
+                        163750000,
                         183750000
                     ]
                 },
@@ -2044,8 +2956,14 @@
                 },
                 "25cb7c3d-d998-4231-b674-c22bdfd26ef8": {
                     "position": [
-                        130000000,
+                        131250000,
                         151250000
+                    ]
+                },
+                "26bff2ac-ce6b-402c-96a2-245f001c67e5": {
+                    "position": [
+                        170000000,
+                        130000000
                     ]
                 },
                 "27a849d0-e7d7-41da-826e-06100211b2f4": {
@@ -2074,8 +2992,8 @@
                 },
                 "32f8c43d-f0ca-4025-b1ed-3a5e28e814c3": {
                     "position": [
-                        187500000,
-                        188750000
+                        188750000,
+                        186250000
                     ]
                 },
                 "3441f0b7-daf5-471f-bb83-c074fd70ecb0": {
@@ -2086,19 +3004,19 @@
                 },
                 "35219072-464d-45e4-9a4b-f5312ad2bd90": {
                     "position": [
-                        162500000,
+                        163750000,
                         163750000
                     ]
                 },
                 "389dddbc-4bdf-4279-b3f9-6cb8403d83ca": {
                     "position": [
-                        162500000,
+                        163750000,
                         171250000
                     ]
                 },
                 "3997ac6e-7eab-4ba1-8281-170868c10042": {
                     "position": [
-                        162500000,
+                        163750000,
                         158750000
                     ]
                 },
@@ -2152,8 +3070,8 @@
                 },
                 "4203c790-25a2-4f80-ae9e-5f090be11670": {
                     "position": [
-                        187500000,
-                        168750000
+                        188750000,
+                        166250000
                     ]
                 },
                 "43851031-2a74-41f0-8776-0f07cdbb0129": {
@@ -2164,8 +3082,8 @@
                 },
                 "4501623a-4358-4006-9c58-cf77eba10219": {
                     "position": [
-                        212500000,
-                        178750000
+                        213750000,
+                        176250000
                     ]
                 },
                 "46968aff-434a-403b-b8b8-ce74e878f710": {
@@ -2188,13 +3106,13 @@
                 },
                 "4ac7f0ee-d5d7-4442-955d-9e48a7e2b3b6": {
                     "position": [
-                        130000000,
+                        131250000,
                         148750000
                     ]
                 },
                 "4b494aaa-4c4d-45c8-a3ce-f1c19ca791b1": {
                     "position": [
-                        142500000,
+                        143750000,
                         192500000
                     ]
                 },
@@ -2206,8 +3124,8 @@
                 },
                 "507fce5d-feb5-4357-b902-23e474713f9e": {
                     "position": [
-                        212500000,
-                        188750000
+                        213750000,
+                        186250000
                     ]
                 },
                 "52efec34-232f-4eec-b1cc-1a344b536fa5": {
@@ -2236,13 +3154,13 @@
                 },
                 "58524278-b7ed-4e57-9bae-6952e4e8f00e": {
                     "position": [
-                        162500000,
+                        163750000,
                         153750000
                     ]
                 },
                 "58a64b02-2dae-4061-ac66-62503e6008f1": {
                     "position": [
-                        201250000,
+                        202500000,
                         147500000
                     ]
                 },
@@ -2254,7 +3172,7 @@
                 },
                 "5dd6326c-d817-4830-a88e-96c530fdaf89": {
                     "position": [
-                        162500000,
+                        163750000,
                         156250000
                     ]
                 },
@@ -2266,7 +3184,7 @@
                 },
                 "5fe50ab8-6508-4e27-a074-e1d056699ba1": {
                     "position": [
-                        171250000,
+                        172500000,
                         168750000
                     ]
                 },
@@ -2290,13 +3208,13 @@
                 },
                 "669c1b3f-7b39-42c5-9d7b-2d1879cc34d9": {
                     "position": [
-                        173750000,
+                        175000000,
                         151250000
                     ]
                 },
                 "6d0d9a45-67df-4e56-a325-f3639fd76ba8": {
                     "position": [
-                        201250000,
+                        202500000,
                         137500000
                     ]
                 },
@@ -2308,7 +3226,7 @@
                 },
                 "6e1373e5-74de-46e5-8c56-775939b760de": {
                     "position": [
-                        162500000,
+                        163750000,
                         161250000
                     ]
                 },
@@ -2344,7 +3262,7 @@
                 },
                 "794c29ab-33dd-4f2e-a198-0053b6f08aeb": {
                     "position": [
-                        162500000,
+                        163750000,
                         173750000
                     ]
                 },
@@ -2356,8 +3274,8 @@
                 },
                 "7ed6f46d-e073-4eab-9c41-d1c179908158": {
                     "position": [
-                        187500000,
-                        178750000
+                        188750000,
+                        176250000
                     ]
                 },
                 "7f3b2421-4e15-4352-9ec4-cba944f405fc": {
@@ -2370,6 +3288,12 @@
                     "position": [
                         63750000,
                         108125000
+                    ]
+                },
+                "848627fc-4e9f-4291-9e63-0d7184f7f1b7": {
+                    "position": [
+                        255000000,
+                        177500000
                     ]
                 },
                 "84b52758-45fd-40eb-bca0-d3fe3fd27e68": {
@@ -2392,7 +3316,7 @@
                 },
                 "88691cc7-7023-4c21-ab4b-3618aea2e053": {
                     "position": [
-                        173750000,
+                        175000000,
                         180000000
                     ]
                 },
@@ -2416,7 +3340,7 @@
                 },
                 "8a629ad3-f539-4be8-8c40-d0dd4ff553ac": {
                     "position": [
-                        130000000,
+                        131250000,
                         145000000
                     ]
                 },
@@ -2452,7 +3376,7 @@
                 },
                 "97b3d469-ed89-4e24-b21c-b6c433c8c6de": {
                     "position": [
-                        187500000,
+                        188750000,
                         137500000
                     ]
                 },
@@ -2464,8 +3388,8 @@
                 },
                 "99752fcf-983b-4153-98cb-d95eab79ab78": {
                     "position": [
-                        212500000,
-                        168750000
+                        213750000,
+                        166250000
                     ]
                 },
                 "99c8837a-1368-4643-bc45-2b970c5e195f": {
@@ -2516,21 +3440,27 @@
                         105000000
                     ]
                 },
+                "a0ec3428-617b-4d4a-a2b7-69b7e349c818": {
+                    "position": [
+                        121250000,
+                        90000000
+                    ]
+                },
                 "a3fe7701-b208-4d1d-af27-0ac4c3156e58": {
                     "position": [
                         118750000,
-                        171250000
+                        170000000
                     ]
                 },
                 "a5e3e50e-d7ea-4f1d-8a53-88a7e4027113": {
                     "position": [
-                        115000000,
+                        116250000,
                         151250000
                     ]
                 },
                 "a6f0800a-362c-4d37-9951-de9d178ecdcd": {
                     "position": [
-                        130000000,
+                        131250000,
                         153750000
                     ]
                 },
@@ -2540,9 +3470,15 @@
                         140000000
                     ]
                 },
+                "aba45b8c-5b34-4b29-8b33-a75e25229857": {
+                    "position": [
+                        170000000,
+                        90000000
+                    ]
+                },
                 "b09a596e-b454-4ab2-852e-2587356b656f": {
                     "position": [
-                        173750000,
+                        175000000,
                         181250000
                     ]
                 },
@@ -2558,10 +3494,16 @@
                         112500000
                     ]
                 },
+                "b650be96-f7b1-405e-9d3e-d5314b1990c8": {
+                    "position": [
+                        131250000,
+                        178750000
+                    ]
+                },
                 "b734490c-fad2-41cd-b362-1e81f7516da3": {
                     "position": [
-                        200000000,
-                        188750000
+                        201250000,
+                        186250000
                     ]
                 },
                 "b74036c7-b15f-40c7-8dc2-2f0fb60899a2": {
@@ -2626,7 +3568,7 @@
                 },
                 "c5475119-bab6-4a09-994b-9b421160812c": {
                     "position": [
-                        127500000,
+                        130000000,
                         145000000
                     ]
                 },
@@ -2634,6 +3576,12 @@
                     "position": [
                         63750000,
                         55625000
+                    ]
+                },
+                "ca93a278-d430-469e-94a1-69328d473d74": {
+                    "position": [
+                        151250000,
+                        108750000
                     ]
                 },
                 "caa933a4-0f5b-4d96-8c9b-60ccd7ab7754": {
@@ -2644,14 +3592,14 @@
                 },
                 "cba4f2b8-9998-4191-8c1e-072a2c5b25df": {
                     "position": [
-                        171250000,
+                        172500000,
                         165000000
                     ]
                 },
                 "cc78e588-e780-4ac4-b7ff-5c795b7b1a1a": {
                     "position": [
-                        200000000,
-                        168750000
+                        201250000,
+                        166250000
                     ]
                 },
                 "cd93da8a-8237-44a6-8b3d-ff2676f5dd26": {
@@ -2672,6 +3620,12 @@
                         132500000
                     ]
                 },
+                "d27a8b67-4250-4823-980a-cbbff5346418": {
+                    "position": [
+                        151250000,
+                        96250000
+                    ]
+                },
                 "d439eead-c1f4-4655-836a-0f424498be08": {
                     "position": [
                         64375000,
@@ -2686,13 +3640,13 @@
                 },
                 "d513a714-5032-4c2a-ac9f-bf27572f902d": {
                     "position": [
-                        150000000,
+                        151250000,
                         192500000
                     ]
                 },
                 "d756bd70-4c33-41a5-96d8-097a1eb78907": {
                     "position": [
-                        187500000,
+                        188750000,
                         147500000
                     ]
                 },
@@ -2704,7 +3658,7 @@
                 },
                 "db1bbb36-8687-49a8-a22e-1c647b1fd177": {
                     "position": [
-                        162500000,
+                        163750000,
                         148750000
                     ]
                 },
@@ -2722,19 +3676,25 @@
                 },
                 "e047f70c-7d06-480b-9cab-433a8648a7ad": {
                     "position": [
-                        162500000,
+                        163750000,
                         176250000
+                    ]
+                },
+                "e057ddd7-c43e-4d66-ac82-18e56a31dafe": {
+                    "position": [
+                        265000000,
+                        177500000
                     ]
                 },
                 "e0f329b6-e5d3-4194-8852-858232b3a736": {
                     "position": [
-                        146250000,
+                        147500000,
                         141250000
                     ]
                 },
                 "e12b74e5-8306-4ee5-90b7-fcfb1631941d": {
                     "position": [
-                        162500000,
+                        163750000,
                         178750000
                     ]
                 },
@@ -2776,7 +3736,7 @@
                 },
                 "f1c7bc53-3e5e-418a-b5e4-40750ca2367f": {
                     "position": [
-                        171250000,
+                        172500000,
                         166250000
                     ]
                 },
@@ -2790,6 +3750,12 @@
                     "position": [
                         64375000,
                         107500000
+                    ]
+                },
+                "f69119c2-b6e6-467a-ad01-b8aa95ecf97d": {
+                    "position": [
+                        135000000,
+                        101250000
                     ]
                 },
                 "f9ca30f4-89f7-44a2-a941-da9f5f414f6e": {
@@ -2816,6 +3782,12 @@
                     "from": "bdf7947d-ed08-4e85-a80c-2dc86fa4a648",
                     "layer": 0,
                     "to": "c672b08b-a172-4d6f-abdd-058b143f8582",
+                    "width": 0
+                },
+                "2578b4e0-caee-4b1e-a49a-efa8b3f27ab6": {
+                    "from": "098a3398-cff4-4b98-aad3-a973e47f9afa",
+                    "layer": 0,
+                    "to": "26bff2ac-ce6b-402c-96a2-245f001c67e5",
                     "width": 0
                 },
                 "285cdcb5-fa31-4a91-aed7-f4f4528d5504": {
@@ -2866,6 +3838,18 @@
                     "to": "77d53869-90be-47da-9513-fc5e62e74a04",
                     "width": 0
                 },
+                "5be480d5-3c85-4b6c-a405-5b0afad80876": {
+                    "from": "aba45b8c-5b34-4b29-8b33-a75e25229857",
+                    "layer": 0,
+                    "to": "a0ec3428-617b-4d4a-a2b7-69b7e349c818",
+                    "width": 0
+                },
+                "6540300a-1966-4345-984e-c0c7698fc819": {
+                    "from": "26bff2ac-ce6b-402c-96a2-245f001c67e5",
+                    "layer": 0,
+                    "to": "aba45b8c-5b34-4b29-8b33-a75e25229857",
+                    "width": 0
+                },
                 "65bbc321-762a-4dcd-94d5-9fa665888cbe": {
                     "from": "6dba88be-a60e-491d-b29d-d5c421d021d9",
                     "layer": 0,
@@ -2876,6 +3860,12 @@
                     "from": "3b50b449-3861-445d-92a3-69afeb912437",
                     "layer": 0,
                     "to": "ba379b3a-84f4-4e24-9beb-b941b98291e6",
+                    "width": 0
+                },
+                "7958870a-e132-4e02-87c3-2c3979ca666b": {
+                    "from": "a0ec3428-617b-4d4a-a2b7-69b7e349c818",
+                    "layer": 0,
+                    "to": "098a3398-cff4-4b98-aad3-a973e47f9afa",
                     "width": 0
                 },
                 "8424ce61-4202-4318-8793-27e406d0ccee": {
@@ -3045,6 +4035,14 @@
                     "show_port": false,
                     "size": 1000000
                 },
+                "29ae9bd1-56e4-4753-9f8f-f71401a102e6": {
+                    "junction": "f69119c2-b6e6-467a-ad01-b8aa95ecf97d",
+                    "last_net": "28fb022e-879b-48d5-bb05-36a628881824",
+                    "offsheet_refs": true,
+                    "orientation": "left",
+                    "show_port": false,
+                    "size": 1500000
+                },
                 "2b5b90bd-0aea-43f9-b08f-7ebcf2fd0dbd": {
                     "junction": "20b8990c-1c76-4cfd-a9b8-268a5446b661",
                     "last_net": "81d5ce87-8b06-47a3-b400-332ca389dc03",
@@ -3052,6 +4050,14 @@
                     "orientation": "right",
                     "show_port": false,
                     "size": 1000000
+                },
+                "2e536586-06f0-4eca-a3a1-0f9a4b83c99b": {
+                    "junction": "e057ddd7-c43e-4d66-ac82-18e56a31dafe",
+                    "last_net": "93b28396-9d7c-4804-a5fb-50ba35c25517",
+                    "offsheet_refs": true,
+                    "orientation": "right",
+                    "show_port": false,
+                    "size": 1500000
                 },
                 "313fcd14-e758-4e9b-a7f9-02944b662279": {
                     "junction": "3997ac6e-7eab-4ba1-8281-170868c10042",
@@ -3173,6 +4179,14 @@
                     "show_port": false,
                     "size": 1000000
                 },
+                "a207aaa4-4b27-441c-a5dc-da5cdfa6f76c": {
+                    "junction": "ca93a278-d430-469e-94a1-69328d473d74",
+                    "last_net": "93b28396-9d7c-4804-a5fb-50ba35c25517",
+                    "offsheet_refs": true,
+                    "orientation": "up",
+                    "show_port": false,
+                    "size": 1500000
+                },
                 "a4fe70d5-9b5b-4c91-b0cd-f2e54db53c68": {
                     "junction": "35219072-464d-45e4-9a4b-f5312ad2bd90",
                     "last_net": "90d2a237-f29c-4e8b-b1b9-9a24d6ae9338",
@@ -3237,6 +4251,14 @@
                     "show_port": false,
                     "size": 1000000
                 },
+                "e1b8a728-2c9f-4475-8556-d4f32e3f142d": {
+                    "junction": "b650be96-f7b1-405e-9d3e-d5314b1990c8",
+                    "last_net": "28fb022e-879b-48d5-bb05-36a628881824",
+                    "offsheet_refs": true,
+                    "orientation": "left",
+                    "show_port": false,
+                    "size": 1500000
+                },
                 "e85df8dd-5ba2-42f2-b0e1-52a4e25be9c8": {
                     "junction": "c2924159-bbfc-4e58-802b-0965aa7d16b0",
                     "last_net": "8ecdba8b-b35e-4067-bd1c-e751e2ddaa09",
@@ -3244,6 +4266,14 @@
                     "orientation": "right",
                     "show_port": false,
                     "size": 1000000
+                },
+                "ed1ea2aa-8355-417b-a3f6-7775c833890d": {
+                    "junction": "848627fc-4e9f-4291-9e63-0d7184f7f1b7",
+                    "last_net": "93b28396-9d7c-4804-a5fb-50ba35c25517",
+                    "offsheet_refs": true,
+                    "orientation": "left",
+                    "show_port": false,
+                    "size": 1500000
                 },
                 "ee30aead-43c4-4359-8cf2-7424fae02f71": {
                     "junction": "b23490e9-4b77-4c82-a0cc-498b0f8f8906",
@@ -3307,6 +4337,20 @@
                         "port": null
                     }
                 },
+                "02a6021e-64c5-4cea-b6d1-f6c2c5c16b4d": {
+                    "from": {
+                        "bus_ripper": null,
+                        "junc": null,
+                        "pin": "f19e4e71-75c5-461f-b265-f03ecfbb7dee/6a44037c-65e2-4876-9359-42890048841d",
+                        "port": null
+                    },
+                    "to": {
+                        "bus_ripper": null,
+                        "junc": "848627fc-4e9f-4291-9e63-0d7184f7f1b7",
+                        "pin": null,
+                        "port": null
+                    }
+                },
                 "080464bc-a2f6-4c4c-b028-55ebb2fdd98f": {
                     "from": {
                         "bus_ripper": null,
@@ -3345,6 +4389,20 @@
                     "to": {
                         "bus_ripper": null,
                         "junc": "e12b74e5-8306-4ee5-90b7-fcfb1631941d",
+                        "pin": null,
+                        "port": null
+                    }
+                },
+                "0f10dfd7-221e-4b23-8807-c41777270884": {
+                    "from": {
+                        "bus_ripper": null,
+                        "junc": null,
+                        "pin": "f19e4e71-75c5-461f-b265-f03ecfbb7dee/dda0ec99-5d70-4fbe-a8db-897542e7554e",
+                        "port": null
+                    },
+                    "to": {
+                        "bus_ripper": null,
+                        "junc": "e057ddd7-c43e-4d66-ac82-18e56a31dafe",
                         "pin": null,
                         "port": null
                     }
@@ -3429,6 +4487,20 @@
                     "to": {
                         "bus_ripper": null,
                         "junc": "1bdbaf9a-29ec-450f-ac10-14b85c2b95f0",
+                        "pin": null,
+                        "port": null
+                    }
+                },
+                "1b096d35-bb5b-43c0-a091-5e81ac2949cb": {
+                    "from": {
+                        "bus_ripper": null,
+                        "junc": null,
+                        "pin": "c7863b5f-5b4f-46cf-a942-d42c730cd9b2/eb63ac9a-5d7e-42e2-92ea-a140a97f47d0",
+                        "port": null
+                    },
+                    "to": {
+                        "bus_ripper": null,
+                        "junc": "d27a8b67-4250-4823-980a-cbbff5346418",
                         "pin": null,
                         "port": null
                     }
@@ -4133,6 +5205,20 @@
                         "port": null
                     }
                 },
+                "76597f70-392a-4cbd-991c-bba6a5ee1b4c": {
+                    "from": {
+                        "bus_ripper": null,
+                        "junc": null,
+                        "pin": "e0a694f5-50a6-485d-a2c8-57901c6a116f/dda0ec99-5d70-4fbe-a8db-897542e7554e",
+                        "port": null
+                    },
+                    "to": {
+                        "bus_ripper": null,
+                        "junc": null,
+                        "pin": "c7863b5f-5b4f-46cf-a942-d42c730cd9b2/074c3718-08fd-4f94-88fc-2bb43174b245",
+                        "port": null
+                    }
+                },
                 "786df283-6591-4c1e-9daf-a2e1feaf8842": {
                     "from": {
                         "bus_ripper": null,
@@ -4749,6 +5835,20 @@
                         "port": null
                     }
                 },
+                "bf7d2e78-04a3-4ee4-af6b-d5da4c2dee8b": {
+                    "from": {
+                        "bus_ripper": null,
+                        "junc": null,
+                        "pin": "5cd44956-605e-483c-b416-4029cc864e4d/ad4805cf-6a7b-4246-a18f-c0664c1bd680",
+                        "port": null
+                    },
+                    "to": {
+                        "bus_ripper": null,
+                        "junc": "b650be96-f7b1-405e-9d3e-d5314b1990c8",
+                        "pin": null,
+                        "port": null
+                    }
+                },
                 "c2728ff2-8457-43e0-be59-d4213686bc06": {
                     "from": {
                         "bus_ripper": null,
@@ -4819,6 +5919,20 @@
                         "port": null
                     }
                 },
+                "ce2ae045-144b-4678-bf33-916450d7e868": {
+                    "from": {
+                        "bus_ripper": null,
+                        "junc": null,
+                        "pin": "c7863b5f-5b4f-46cf-a942-d42c730cd9b2/4887ef47-94f0-4fd1-b552-c424bd37a3e7",
+                        "port": null
+                    },
+                    "to": {
+                        "bus_ripper": null,
+                        "junc": "ca93a278-d430-469e-94a1-69328d473d74",
+                        "pin": null,
+                        "port": null
+                    }
+                },
                 "d04265ea-0418-4f20-ae77-97dd0a554510": {
                     "from": {
                         "bus_ripper": null,
@@ -4857,6 +5971,20 @@
                     "to": {
                         "bus_ripper": null,
                         "junc": "6e1373e5-74de-46e5-8c56-775939b760de",
+                        "pin": null,
+                        "port": null
+                    }
+                },
+                "d4ce4ee9-01be-4bda-9bf8-f026164b1d12": {
+                    "from": {
+                        "bus_ripper": null,
+                        "junc": null,
+                        "pin": "e0a694f5-50a6-485d-a2c8-57901c6a116f/6a44037c-65e2-4876-9359-42890048841d",
+                        "port": null
+                    },
+                    "to": {
+                        "bus_ripper": null,
+                        "junc": "f69119c2-b6e6-467a-ad01-b8aa95ecf97d",
                         "pin": null,
                         "port": null
                     }
@@ -5453,6 +6581,12 @@
                     "net": "99bb9a17-6ce4-4b5c-bd35-67c9f1241703",
                     "orientation": "up"
                 },
+                "e0bf005f-da26-471b-bde7-7023f43567b4": {
+                    "junction": "d27a8b67-4250-4823-980a-cbbff5346418",
+                    "mirror": false,
+                    "net": "4961a928-b8c9-4c93-b292-d71ee821021e",
+                    "orientation": "down"
+                },
                 "e2f77c26-64b1-49b0-afef-f50acd4406b3": {
                     "junction": "88691cc7-7023-4c21-ab4b-3618aea2e053",
                     "mirror": false,
@@ -5602,7 +6736,7 @@
                         "angle": 16384,
                         "mirror": false,
                         "shift": [
-                            130000000,
+                            131250000,
                             156250000
                         ]
                     },
@@ -5776,7 +6910,7 @@
                         "angle": 0,
                         "mirror": false,
                         "shift": [
-                            146250000,
+                            147500000,
                             166250000
                         ]
                     },
@@ -5836,7 +6970,7 @@
                         "angle": 49152,
                         "mirror": false,
                         "shift": [
-                            172500000,
+                            173750000,
                             170000000
                         ]
                     },
@@ -5856,7 +6990,7 @@
                         "angle": 16384,
                         "mirror": false,
                         "shift": [
-                            130000000,
+                            131250000,
                             158750000
                         ]
                     },
@@ -5913,8 +7047,8 @@
                         "angle": 49152,
                         "mirror": true,
                         "shift": [
-                            212500000,
-                            183750000
+                            213750000,
+                            181250000
                         ]
                     },
                     "smashed": false,
@@ -6049,8 +7183,8 @@
                         "angle": 49152,
                         "mirror": true,
                         "shift": [
-                            187500000,
-                            183750000
+                            188750000,
+                            181250000
                         ]
                     },
                     "smashed": false,
@@ -6068,8 +7202,8 @@
                         "angle": 49152,
                         "mirror": true,
                         "shift": [
-                            212500000,
-                            173750000
+                            213750000,
+                            171250000
                         ]
                     },
                     "smashed": false,
@@ -6107,7 +7241,7 @@
                         "angle": 49152,
                         "mirror": false,
                         "shift": [
-                            172500000,
+                            173750000,
                             165000000
                         ]
                     },
@@ -6126,8 +7260,8 @@
                         "angle": 49152,
                         "mirror": true,
                         "shift": [
-                            187500000,
-                            173750000
+                            188750000,
+                            171250000
                         ]
                     },
                     "smashed": false,
@@ -6164,8 +7298,8 @@
                         "angle": 49152,
                         "mirror": true,
                         "shift": [
-                            200000000,
-                            173750000
+                            201250000,
+                            171250000
                         ]
                     },
                     "smashed": false,
@@ -6222,7 +7356,7 @@
                         "angle": 0,
                         "mirror": false,
                         "shift": [
-                            187500000,
+                            188750000,
                             142500000
                         ]
                     },
@@ -6325,6 +7459,26 @@
                     "symbol": "e2cde69b-9fa7-4332-ba8f-7e5b3ee8ad73",
                     "texts": []
                 },
+                "c7863b5f-5b4f-46cf-a942-d42c730cd9b2": {
+                    "component": "2482f90e-f8f3-481d-9ee5-7edbf20f9c37",
+                    "custom_value": "Vds > 50 V\nIc > 200 mA",
+                    "display_all_pads": false,
+                    "display_directions": false,
+                    "expand": 0,
+                    "gate": "6dce85e8-6b70-44ac-8ae8-d17152c3707a",
+                    "pin_display_mode": "selected_only",
+                    "placement": {
+                        "angle": 0,
+                        "mirror": false,
+                        "shift": [
+                            148750000,
+                            102500000
+                        ]
+                    },
+                    "smashed": false,
+                    "symbol": "a6243e2e-19b4-4398-aff8-d80b32e3c122",
+                    "texts": []
+                },
                 "c9263a1f-8854-41f0-9e0c-552823a600c9": {
                     "component": "6715cede-92f9-4e5d-bfe0-0e164edf4957",
                     "display_all_pads": false,
@@ -6355,8 +7509,8 @@
                         "angle": 49152,
                         "mirror": true,
                         "shift": [
-                            200000000,
-                            183750000
+                            201250000,
+                            181250000
                         ]
                     },
                     "smashed": false,
@@ -6394,7 +7548,7 @@
                         "mirror": true,
                         "shift": [
                             118750000,
-                            176250000
+                            175000000
                         ]
                     },
                     "smashed": false,
@@ -6412,12 +7566,31 @@
                         "angle": 0,
                         "mirror": false,
                         "shift": [
-                            201250000,
+                            202500000,
                             142500000
                         ]
                     },
                     "smashed": false,
                     "symbol": "1f176305-dbe6-4349-a3c0-fe0927faaec4",
+                    "texts": []
+                },
+                "e0a694f5-50a6-485d-a2c8-57901c6a116f": {
+                    "component": "410968aa-0b3b-42eb-8a0d-487a3fe62821",
+                    "display_all_pads": false,
+                    "display_directions": false,
+                    "expand": 0,
+                    "gate": "48af78e5-730e-44eb-977a-cf188e4fcb39",
+                    "pin_display_mode": "selected_only",
+                    "placement": {
+                        "angle": 0,
+                        "mirror": false,
+                        "shift": [
+                            140000000,
+                            101250000
+                        ]
+                    },
+                    "smashed": false,
+                    "symbol": "e2cde69b-9fa7-4332-ba8f-7e5b3ee8ad73",
                     "texts": []
                 },
                 "e351356b-8ad8-4a88-a8a9-d3d577b523cd": {
@@ -6431,7 +7604,7 @@
                         "angle": 32768,
                         "mirror": false,
                         "shift": [
-                            121250000,
+                            122500000,
                             151250000
                         ]
                     },
@@ -6491,6 +7664,25 @@
                         "shift": [
                             90000000,
                             110000000
+                        ]
+                    },
+                    "smashed": false,
+                    "symbol": "e2cde69b-9fa7-4332-ba8f-7e5b3ee8ad73",
+                    "texts": []
+                },
+                "f19e4e71-75c5-461f-b265-f03ecfbb7dee": {
+                    "component": "69ad9b8f-d127-4391-84b8-5d2fd3284df0",
+                    "display_all_pads": false,
+                    "display_directions": false,
+                    "expand": 0,
+                    "gate": "48af78e5-730e-44eb-977a-cf188e4fcb39",
+                    "pin_display_mode": "selected_only",
+                    "placement": {
+                        "angle": 0,
+                        "mirror": false,
+                        "shift": [
+                            260000000,
+                            177500000
                         ]
                     },
                     "smashed": false,
@@ -6570,6 +7762,23 @@
                     },
                     "size": 1500000,
                     "text": "R121 || R127 = 10.7 kΩ for filter impedance\nR127 and R121 form a resistor divider to 500mV",
+                    "width": 0
+                },
+                "6de1b40d-a027-4117-a92c-7e05eb31ebdf": {
+                    "font": "simplex",
+                    "from_smash": false,
+                    "layer": 0,
+                    "origin": "center",
+                    "placement": {
+                        "angle": 0,
+                        "mirror": false,
+                        "shift": [
+                            122500000,
+                            127500000
+                        ]
+                    },
+                    "size": 1500000,
+                    "text": "PWM Control",
                     "width": 0
                 },
                 "72d41804-352f-44f5-9c8b-3e76336cb4e1": {

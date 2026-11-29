@@ -1,0 +1,35 @@
+{
+    "MPN": [
+        false,
+        "SG73P1JTTD5100F"
+    ],
+    "base": "cbeda48c-7fb0-4cfb-a4de-d9672e8cc190",
+    "datasheet": [
+        false,
+        ""
+    ],
+    "description": [
+        false,
+        ""
+    ],
+    "inherit_model": true,
+    "inherit_tags": true,
+    "manufacturer": [
+        false,
+        "Koa Speer"
+    ],
+    "model": "96c366ee-a963-41a0-9cc8-54c646979695",
+    "parametric": {
+        "pmax": "0.5",
+        "table": "resistors",
+        "tolerance": "1",
+        "value": "510"
+    },
+    "tags": [],
+    "type": "part",
+    "uuid": "07457f8f-1481-4dad-aa5d-e659e89c0c06",
+    "value": [
+        false,
+        "510 Ω"
+    ]
+}
