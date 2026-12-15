@@ -291,7 +291,7 @@
                     "net": "b2292940-a682-4e75-9813-d29776321419"
                 },
                 "48af78e5-730e-44eb-977a-cf188e4fcb39/dda0ec99-5d70-4fbe-a8db-897542e7554e": {
-                    "net": "7ae267cb-cb14-4524-ba95-feb47a4e85b9"
+                    "net": "99bb9a17-6ce4-4b5c-bd35-67c9f1241703"
                 }
             },
             "entity": "3ce770af-7be0-4f72-b2af-2c8010911aaf",
@@ -360,7 +360,7 @@
                     "net": "a0994c12-7905-4ed7-a421-cd52d55e98fa"
                 },
                 "48af78e5-730e-44eb-977a-cf188e4fcb39/dda0ec99-5d70-4fbe-a8db-897542e7554e": {
-                    "net": "7ae267cb-cb14-4524-ba95-feb47a4e85b9"
+                    "net": "99bb9a17-6ce4-4b5c-bd35-67c9f1241703"
                 }
             },
             "entity": "3ce770af-7be0-4f72-b2af-2c8010911aaf",
@@ -411,7 +411,7 @@
             "alt_pins": {},
             "connections": {
                 "48af78e5-730e-44eb-977a-cf188e4fcb39/6a44037c-65e2-4876-9359-42890048841d": {
-                    "net": "7ae267cb-cb14-4524-ba95-feb47a4e85b9"
+                    "net": "99bb9a17-6ce4-4b5c-bd35-67c9f1241703"
                 },
                 "48af78e5-730e-44eb-977a-cf188e4fcb39/dda0ec99-5d70-4fbe-a8db-897542e7554e": {
                     "net": "99bb9a17-6ce4-4b5c-bd35-67c9f1241703"
@@ -816,7 +816,7 @@
                     "net": "9491bc0f-1106-4965-b609-b5abad842db6"
                 },
                 "c8168f99-a1ca-4d98-bbb7-066f8cad2346/f3a0ce45-6d5e-453b-9649-33baf57cc7b7": {
-                    "net": "7ae267cb-cb14-4524-ba95-feb47a4e85b9"
+                    "net": "99bb9a17-6ce4-4b5c-bd35-67c9f1241703"
                 }
             },
             "entity": "f061691a-7954-4797-9529-dba6527d8f4f",
@@ -993,7 +993,7 @@
                     "net": "8bb32d38-e545-4be0-907a-b485e9ae842b"
                 },
                 "c8168f99-a1ca-4d98-bbb7-066f8cad2346/f3a0ce45-6d5e-453b-9649-33baf57cc7b7": {
-                    "net": "7ae267cb-cb14-4524-ba95-feb47a4e85b9"
+                    "net": "99bb9a17-6ce4-4b5c-bd35-67c9f1241703"
                 }
             },
             "entity": "f061691a-7954-4797-9529-dba6527d8f4f",
@@ -1047,7 +1047,7 @@
                     "net": "408ed10e-f400-4ac5-a3b7-7c42a3c0cf3e"
                 },
                 "48af78e5-730e-44eb-977a-cf188e4fcb39/dda0ec99-5d70-4fbe-a8db-897542e7554e": {
-                    "net": "7ae267cb-cb14-4524-ba95-feb47a4e85b9"
+                    "net": "99bb9a17-6ce4-4b5c-bd35-67c9f1241703"
                 }
             },
             "entity": "3ce770af-7be0-4f72-b2af-2c8010911aaf",
@@ -1227,7 +1227,7 @@
                     "net": "a9d2b601-fcb0-485b-bde6-810e85815b6f"
                 },
                 "48af78e5-730e-44eb-977a-cf188e4fcb39/dda0ec99-5d70-4fbe-a8db-897542e7554e": {
-                    "net": "7ae267cb-cb14-4524-ba95-feb47a4e85b9"
+                    "net": "99bb9a17-6ce4-4b5c-bd35-67c9f1241703"
                 }
             },
             "entity": "3ce770af-7be0-4f72-b2af-2c8010911aaf",
@@ -1314,7 +1314,7 @@
                     "net": "c051ec38-655a-4aac-aaa0-43a0994abe05"
                 },
                 "48af78e5-730e-44eb-977a-cf188e4fcb39/dda0ec99-5d70-4fbe-a8db-897542e7554e": {
-                    "net": "7ae267cb-cb14-4524-ba95-feb47a4e85b9"
+                    "net": "99bb9a17-6ce4-4b5c-bd35-67c9f1241703"
                 }
             },
             "entity": "3ce770af-7be0-4f72-b2af-2c8010911aaf",
@@ -1365,7 +1365,7 @@
                     "net": "51a6cd25-9c57-42cb-b87d-d4c8bf22334e"
                 },
                 "c8168f99-a1ca-4d98-bbb7-066f8cad2346/f3a0ce45-6d5e-453b-9649-33baf57cc7b7": {
-                    "net": "7ae267cb-cb14-4524-ba95-feb47a4e85b9"
+                    "net": "99bb9a17-6ce4-4b5c-bd35-67c9f1241703"
                 }
             },
             "entity": "f061691a-7954-4797-9529-dba6527d8f4f",
@@ -1452,7 +1452,7 @@
                     "net": "a0aaf1b0-f83e-4159-b089-237b2043fd7b"
                 },
                 "48af78e5-730e-44eb-977a-cf188e4fcb39/dda0ec99-5d70-4fbe-a8db-897542e7554e": {
-                    "net": "7ae267cb-cb14-4524-ba95-feb47a4e85b9"
+                    "net": "99bb9a17-6ce4-4b5c-bd35-67c9f1241703"
                 }
             },
             "entity": "3ce770af-7be0-4f72-b2af-2c8010911aaf",
@@ -1578,7 +1578,7 @@
                     "net": "7e840571-0405-4ab4-9d84-16d90726dfbf"
                 },
                 "48af78e5-730e-44eb-977a-cf188e4fcb39/dda0ec99-5d70-4fbe-a8db-897542e7554e": {
-                    "net": "7ae267cb-cb14-4524-ba95-feb47a4e85b9"
+                    "net": "99bb9a17-6ce4-4b5c-bd35-67c9f1241703"
                 }
             },
             "entity": "3ce770af-7be0-4f72-b2af-2c8010911aaf",
@@ -1596,7 +1596,7 @@
                     "net": "4c1acbb3-31e4-4216-99cf-e6455a1d6ed8"
                 },
                 "48af78e5-730e-44eb-977a-cf188e4fcb39/dda0ec99-5d70-4fbe-a8db-897542e7554e": {
-                    "net": "7ae267cb-cb14-4524-ba95-feb47a4e85b9"
+                    "net": "99bb9a17-6ce4-4b5c-bd35-67c9f1241703"
                 }
             },
             "entity": "3ce770af-7be0-4f72-b2af-2c8010911aaf",
@@ -1614,7 +1614,7 @@
                     "net": "09a5f6cc-087e-47c0-b730-a6176c2d8bad"
                 },
                 "48af78e5-730e-44eb-977a-cf188e4fcb39/dda0ec99-5d70-4fbe-a8db-897542e7554e": {
-                    "net": "7ae267cb-cb14-4524-ba95-feb47a4e85b9"
+                    "net": "99bb9a17-6ce4-4b5c-bd35-67c9f1241703"
                 }
             },
             "entity": "3ce770af-7be0-4f72-b2af-2c8010911aaf",
@@ -1650,7 +1650,7 @@
                     "net": "b9d5f930-c791-4346-b97f-6f9d7f29b9c4"
                 },
                 "48af78e5-730e-44eb-977a-cf188e4fcb39/dda0ec99-5d70-4fbe-a8db-897542e7554e": {
-                    "net": "7ae267cb-cb14-4524-ba95-feb47a4e85b9"
+                    "net": "99bb9a17-6ce4-4b5c-bd35-67c9f1241703"
                 }
             },
             "entity": "3ce770af-7be0-4f72-b2af-2c8010911aaf",
@@ -2176,7 +2176,7 @@
                     "net": "2c79006a-0828-47ee-9302-e1f681b2a08f"
                 },
                 "c8168f99-a1ca-4d98-bbb7-066f8cad2346/f3a0ce45-6d5e-453b-9649-33baf57cc7b7": {
-                    "net": "7ae267cb-cb14-4524-ba95-feb47a4e85b9"
+                    "net": "99bb9a17-6ce4-4b5c-bd35-67c9f1241703"
                 }
             },
             "entity": "f061691a-7954-4797-9529-dba6527d8f4f",
@@ -2317,7 +2317,7 @@
                     "net": "4ddc6ba4-cbc2-4404-ab40-fb250ae295c9"
                 },
                 "48af78e5-730e-44eb-977a-cf188e4fcb39/dda0ec99-5d70-4fbe-a8db-897542e7554e": {
-                    "net": "7ae267cb-cb14-4524-ba95-feb47a4e85b9"
+                    "net": "99bb9a17-6ce4-4b5c-bd35-67c9f1241703"
                 }
             },
             "entity": "3ce770af-7be0-4f72-b2af-2c8010911aaf",
@@ -2353,7 +2353,7 @@
                     "net": "70c9420b-5456-45f7-87b0-cd6205bdc0e4"
                 },
                 "48af78e5-730e-44eb-977a-cf188e4fcb39/dda0ec99-5d70-4fbe-a8db-897542e7554e": {
-                    "net": "7ae267cb-cb14-4524-ba95-feb47a4e85b9"
+                    "net": "99bb9a17-6ce4-4b5c-bd35-67c9f1241703"
                 }
             },
             "entity": "3ce770af-7be0-4f72-b2af-2c8010911aaf",
@@ -2386,7 +2386,7 @@
                     "net": "5f14a10b-8b32-4391-a694-6b9ae62ffbf2"
                 },
                 "48af78e5-730e-44eb-977a-cf188e4fcb39/dda0ec99-5d70-4fbe-a8db-897542e7554e": {
-                    "net": "7ae267cb-cb14-4524-ba95-feb47a4e85b9"
+                    "net": "99bb9a17-6ce4-4b5c-bd35-67c9f1241703"
                 }
             },
             "entity": "3ce770af-7be0-4f72-b2af-2c8010911aaf",
@@ -2422,7 +2422,7 @@
                     "net": "99ebc8f7-6413-4640-b262-8852a8c075e7"
                 },
                 "c8168f99-a1ca-4d98-bbb7-066f8cad2346/f3a0ce45-6d5e-453b-9649-33baf57cc7b7": {
-                    "net": "7ae267cb-cb14-4524-ba95-feb47a4e85b9"
+                    "net": "99bb9a17-6ce4-4b5c-bd35-67c9f1241703"
                 }
             },
             "entity": "f061691a-7954-4797-9529-dba6527d8f4f",
@@ -2545,7 +2545,7 @@
                     "net": "ddb4a871-e0f8-4c16-bf35-e921b5325c75"
                 },
                 "48af78e5-730e-44eb-977a-cf188e4fcb39/dda0ec99-5d70-4fbe-a8db-897542e7554e": {
-                    "net": "7ae267cb-cb14-4524-ba95-feb47a4e85b9"
+                    "net": "99bb9a17-6ce4-4b5c-bd35-67c9f1241703"
                 }
             },
             "entity": "3ce770af-7be0-4f72-b2af-2c8010911aaf",
@@ -2929,15 +2929,6 @@
             "is_port": false,
             "is_power": false,
             "name": "MSP VCORE",
-            "net_class": "c1edc46d-37d5-4748-a471-aa557c0b6e0f",
-            "port_direction": "bidirectional",
-            "power_symbol_name_visible": true,
-            "power_symbol_style": "gnd"
-        },
-        "7ae267cb-cb14-4524-ba95-feb47a4e85b9": {
-            "is_port": false,
-            "is_power": false,
-            "name": "",
             "net_class": "c1edc46d-37d5-4748-a471-aa557c0b6e0f",
             "port_direction": "bidirectional",
             "power_symbol_name_visible": true,
