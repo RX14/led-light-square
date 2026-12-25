@@ -1,0 +1,36 @@
+{
+    "MPN": [
+        false,
+        "RC1206 base"
+    ],
+    "base": "69d9d487-801a-40ab-a821-5a7a6ee8c623",
+    "datasheet": [
+        false,
+        "https://www.yageo.com/upload/media/product/productsearch/datasheet/rchip/PYu-RC_Group_51_RoHS_L_11.pdf"
+    ],
+    "description": [
+        false,
+        "Standard Thick Film Chip Resistor, 0805"
+    ],
+    "flags": {
+        "base_part": "set",
+        "exclude_bom": "clear",
+        "exclude_pnp": "clear"
+    },
+    "inherit_model": true,
+    "inherit_tags": true,
+    "manufacturer": [
+        false,
+        "Yageo"
+    ],
+    "model": "96c366ee-a963-41a0-9cc8-54c646979695",
+    "parametric": {},
+    "tags": [],
+    "type": "part",
+    "uuid": "0b56a21a-3a9e-4c10-a41f-d3ddedc05f36",
+    "value": [
+        true,
+        "base 0603 resistor"
+    ],
+    "version": 1
+}
