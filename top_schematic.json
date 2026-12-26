@@ -5670,7 +5670,7 @@
                 },
                 "26bff2ac-ce6b-402c-96a2-245f001c67e5": {
                     "position": [
-                        267500000,
+                        280000000,
                         130000000
                     ]
                 },
@@ -6222,7 +6222,7 @@
                 },
                 "aba45b8c-5b34-4b29-8b33-a75e25229857": {
                     "position": [
-                        267500000,
+                        280000000,
                         90000000
                     ]
                 },
@@ -9670,7 +9670,7 @@
                 },
                 "0ca94656-85d3-4a19-baa6-dcc08c8e9188": {
                     "component": "510e1d3b-2ccb-4078-8423-4836d8d552cc",
-                    "custom_value": "Vds > 50 V\nI > 300 mA",
+                    "custom_value": "Vds > 50 V\nI > 300 mA\nRds(on) @ 3.3 V < 3 Ω",
                     "display_all_pads": false,
                     "display_directions": false,
                     "expand": 0,
@@ -10423,7 +10423,7 @@
                 },
                 "be613388-1531-49e0-899f-54b9ea274205": {
                     "component": "51aa2ed6-fc28-423e-a9f1-6ca73d6ae3fe",
-                    "custom_value": "Vds > 50 V\nI > 300 mA",
+                    "custom_value": "Vds > 50 V\nI > 300 mA\nRds(on) @ 3.3 V < 3 Ω",
                     "display_all_pads": false,
                     "display_directions": false,
                     "expand": 0,
@@ -10462,7 +10462,7 @@
                 },
                 "c7863b5f-5b4f-46cf-a942-d42c730cd9b2": {
                     "component": "2482f90e-f8f3-481d-9ee5-7edbf20f9c37",
-                    "custom_value": "Vds > 50 V\nI > 300 mA",
+                    "custom_value": "Vds > 50 V\nI > 300 mA\nRds(on) @ 3.3 V < 3 Ω",
                     "display_all_pads": false,
                     "display_directions": false,
                     "expand": 0,
