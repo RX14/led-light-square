@@ -10857,23 +10857,6 @@
                     "text": "1mA ->\nbias sense > 1mV\nfor low-end accuracy\navoid Vos issues",
                     "width": 0
                 },
-                "8445728e-df35-419a-a662-ac6e93a36b40": {
-                    "font": "simplex",
-                    "from_smash": false,
-                    "layer": 0,
-                    "origin": "center",
-                    "placement": {
-                        "angle": 0,
-                        "mirror": false,
-                        "shift": [
-                            58750000,
-                            141250000
-                        ]
-                    },
-                    "size": 1500000,
-                    "text": "TODO: check which capacitors I have\nand which I want to use here",
-                    "width": 0
-                },
                 "941be1d4-d21e-4335-bff4-a64b6ee136d1": {
                     "font": "simplex",
                     "from_smash": false,
