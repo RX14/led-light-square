@@ -758,7 +758,7 @@
         },
         "2442afe9-e6e3-489a-9e57-17e00f1588e6": {
             "position": [
-                33250020,
+                33450020,
                 -38950020
             ]
         },
@@ -848,7 +848,7 @@
         },
         "2896cadb-94d0-4b48-b21f-ff46234cb482": {
             "position": [
-                23648001,
+                24048001,
                 -37451999
             ]
         },
@@ -890,7 +890,7 @@
         },
         "2b637a6c-fb80-4b8a-8527-3a89330f746c": {
             "position": [
-                33000031,
+                33200031,
                 -39300031
             ]
         },
@@ -1076,7 +1076,7 @@
         },
         "34f30d2f-d715-44f3-a9ef-85654085f5cb": {
             "position": [
-                32500000,
+                32700000,
                 -38200000
             ]
         },
@@ -1736,7 +1736,7 @@
         },
         "60fac047-fd77-4376-8da8-4f7d0bde73ae": {
             "position": [
-                25846002,
+                26246002,
                 -39650000
             ]
         },
@@ -2108,7 +2108,7 @@
         },
         "7bf9ad33-3e54-4216-a573-2f66311c8cf5": {
             "position": [
-                22249980,
+                21249980,
                 -36849980
             ]
         },
@@ -2654,7 +2654,7 @@
         },
         "9fbe11b8-1e47-4623-bba2-7ab879f08aee": {
             "position": [
-                23329172,
+                23529172,
                 -38229172
             ]
         },
@@ -2708,7 +2708,7 @@
         },
         "a485f3ee-9125-412d-88d8-8cb5fb2968d8": {
             "position": [
-                32300000,
+                32500000,
                 -38600000
             ]
         },
@@ -2804,7 +2804,7 @@
         },
         "ac4a8b4e-66c8-4f6c-a2d5-9aebf1815908": {
             "position": [
-                22851999,
+                21851999,
                 -37451999
             ]
         },
@@ -3758,7 +3758,7 @@
         },
         "ed3fe7cf-8ff1-4286-9982-7df9a72203ba": {
             "position": [
-                26000000,
+                26200000,
                 -40900000
             ]
         },
@@ -7045,6 +7045,27 @@
                 "thermal_spoke_width": 200000
             }
         },
+        "14a5bd68-00de-4c8f-9abc-8f0495fa5f2a": {
+            "from_rules": true,
+            "net": "93b28396-9d7c-4804-a5fb-50ba35c25517",
+            "polygon": "2953ccb1-efe1-48e3-886d-b253eb41fc0d",
+            "priority": 0,
+            "settings": {
+                "angle": 0,
+                "connect_style": "solid",
+                "fill_style": "solid",
+                "hatch_border_width": 500000,
+                "hatch_line_spacing": 500000,
+                "hatch_line_width": 200000,
+                "keep_orphans": false,
+                "min_width": 200000,
+                "n_spokes": 4,
+                "style": "round",
+                "text_style": "expand",
+                "thermal_gap_width": 200000,
+                "thermal_spoke_width": 200000
+            }
+        },
         "14de2c6b-5fbd-4314-a47e-ccde8f2ceb93": {
             "from_rules": true,
             "net": "530809a7-9487-4c89-a47a-4c7a5b164f85",
@@ -7239,6 +7260,27 @@
             "net": "99bb9a17-6ce4-4b5c-bd35-67c9f1241703",
             "polygon": "21c96e76-2b29-4ee6-bf68-d02c1f81e1c0",
             "priority": 2,
+            "settings": {
+                "angle": 0,
+                "connect_style": "solid",
+                "fill_style": "solid",
+                "hatch_border_width": 500000,
+                "hatch_line_spacing": 500000,
+                "hatch_line_width": 200000,
+                "keep_orphans": false,
+                "min_width": 200000,
+                "n_spokes": 4,
+                "style": "round",
+                "text_style": "expand",
+                "thermal_gap_width": 200000,
+                "thermal_spoke_width": 200000
+            }
+        },
+        "2f095aaf-6b5b-4924-8b63-62a1214b682f": {
+            "from_rules": true,
+            "net": "a1c835e3-52db-41d4-8d77-8e500774114d",
+            "polygon": "730b8b18-9020-4490-8e0a-c1d402242673",
+            "priority": 3,
             "settings": {
                 "angle": 0,
                 "connect_style": "solid",
@@ -8394,6 +8436,27 @@
             "net": "17a2201b-7828-4251-a94a-759b16a0f6b5",
             "polygon": "4cceec97-494e-42af-ab6d-9b17007568a9",
             "priority": 10,
+            "settings": {
+                "angle": 0,
+                "connect_style": "solid",
+                "fill_style": "solid",
+                "hatch_border_width": 500000,
+                "hatch_line_spacing": 500000,
+                "hatch_line_width": 200000,
+                "keep_orphans": false,
+                "min_width": 200000,
+                "n_spokes": 4,
+                "style": "round",
+                "text_style": "expand",
+                "thermal_gap_width": 200000,
+                "thermal_spoke_width": 200000
+            }
+        },
+        "94049567-78f2-4aaf-b53f-8f6063eedb2f": {
+            "from_rules": true,
+            "net": "68f68dad-bc6d-48f0-98a6-ec1262f09d9a",
+            "polygon": "bce5c7a8-7868-4473-9134-3de91fd4f3f7",
+            "priority": 3,
             "settings": {
                 "angle": 0,
                 "connect_style": "solid",
@@ -10637,6 +10700,60 @@
                 }
             ]
         },
+        "2953ccb1-efe1-48e3-886d-b253eb41fc0d": {
+            "layer": 0,
+            "parameter_class": "",
+            "vertices": [
+                {
+                    "arc_center": [
+                        0,
+                        0
+                    ],
+                    "arc_reverse": false,
+                    "position": [
+                        19800000,
+                        -37700000
+                    ],
+                    "type": "line"
+                },
+                {
+                    "arc_center": [
+                        0,
+                        0
+                    ],
+                    "arc_reverse": false,
+                    "position": [
+                        19800000,
+                        -35600000
+                    ],
+                    "type": "line"
+                },
+                {
+                    "arc_center": [
+                        0,
+                        0
+                    ],
+                    "arc_reverse": false,
+                    "position": [
+                        25000000,
+                        -35600000
+                    ],
+                    "type": "line"
+                },
+                {
+                    "arc_center": [
+                        0,
+                        0
+                    ],
+                    "arc_reverse": false,
+                    "position": [
+                        25000000,
+                        -37700000
+                    ],
+                    "type": "line"
+                }
+            ]
+        },
         "2ba2e396-1a9e-433a-954e-746b55b04f28": {
             "layer": 0,
             "parameter_class": "",
@@ -12366,6 +12483,60 @@
                     "position": [
                         -15500000,
                         -35100000
+                    ],
+                    "type": "line"
+                }
+            ]
+        },
+        "730b8b18-9020-4490-8e0a-c1d402242673": {
+            "layer": 0,
+            "parameter_class": "",
+            "vertices": [
+                {
+                    "arc_center": [
+                        0,
+                        0
+                    ],
+                    "arc_reverse": false,
+                    "position": [
+                        29800000,
+                        -40100000
+                    ],
+                    "type": "line"
+                },
+                {
+                    "arc_center": [
+                        0,
+                        0
+                    ],
+                    "arc_reverse": false,
+                    "position": [
+                        29800000,
+                        -38000000
+                    ],
+                    "type": "line"
+                },
+                {
+                    "arc_center": [
+                        0,
+                        0
+                    ],
+                    "arc_reverse": false,
+                    "position": [
+                        33400000,
+                        -38000000
+                    ],
+                    "type": "line"
+                },
+                {
+                    "arc_center": [
+                        0,
+                        0
+                    ],
+                    "arc_reverse": false,
+                    "position": [
+                        33400000,
+                        -40100000
                     ],
                     "type": "line"
                 }
@@ -14256,6 +14427,60 @@
                     "position": [
                         5450000,
                         7500000
+                    ],
+                    "type": "line"
+                }
+            ]
+        },
+        "bce5c7a8-7868-4473-9134-3de91fd4f3f7": {
+            "layer": 0,
+            "parameter_class": "",
+            "vertices": [
+                {
+                    "arc_center": [
+                        0,
+                        0
+                    ],
+                    "arc_reverse": false,
+                    "position": [
+                        33926923,
+                        -41000000
+                    ],
+                    "type": "line"
+                },
+                {
+                    "arc_center": [
+                        0,
+                        0
+                    ],
+                    "arc_reverse": false,
+                    "position": [
+                        36003847,
+                        -39000000
+                    ],
+                    "type": "line"
+                },
+                {
+                    "arc_center": [
+                        0,
+                        0
+                    ],
+                    "arc_reverse": false,
+                    "position": [
+                        36900000,
+                        -39000000
+                    ],
+                    "type": "line"
+                },
+                {
+                    "arc_center": [
+                        0,
+                        0
+                    ],
+                    "arc_reverse": false,
+                    "position": [
+                        36900000,
+                        -41000000
                     ],
                     "type": "line"
                 }
@@ -17291,7 +17516,6 @@
                         "1fecce46-17e4-4426-a1cc-697419033653",
                         "23134745-6391-48ab-93be-39c7ff4686e6",
                         "23f834c8-57b4-4af8-9f29-149b4a4eefec",
-                        "2482f90e-f8f3-481d-9ee5-7edbf20f9c37",
                         "24c0cca9-57a4-42e3-ad1b-c29749f83e71",
                         "2631591f-9e66-4211-9360-0a21d42348b4",
                         "277ae950-a641-49d1-8199-a26f2a8ecc21",
@@ -17308,7 +17532,6 @@
                         "3d7faaf1-17d3-4b3e-aa01-030570940dc0",
                         "49c4a071-d0b9-4a8d-a4be-e8605a2cf3ac",
                         "4c088e40-9b78-4e5b-ab0b-49b026136cab",
-                        "510e1d3b-2ccb-4078-8423-4836d8d552cc",
                         "553a68c4-31d1-4f2b-8367-d63053f60ded",
                         "574e3ffe-13e7-498f-ba25-c108fbb84477",
                         "5763d3d7-b8c0-4915-b0ba-de6d446d2db8",
