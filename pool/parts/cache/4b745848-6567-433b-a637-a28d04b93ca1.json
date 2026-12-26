@@ -1,0 +1,55 @@
+{
+    "MPN": [
+        false,
+        "TSM900N06CW"
+    ],
+    "datasheet": [
+        false,
+        "https://www.taiwansemi.com/assets/datasheet/pdf.php?pn=TSM900N06CW"
+    ],
+    "description": [
+        false,
+        "60 V, 6A, 90 mΩ N-channel MOSFET"
+    ],
+    "entity": "c135130c-0663-4575-9083-3b328ac00c90",
+    "inherit_model": true,
+    "inherit_tags": false,
+    "manufacturer": [
+        false,
+        "Taiwan Semiconductor"
+    ],
+    "model": "1c4377f2-2789-4b2c-b94b-c08645583d2e",
+    "orderable_MPNs": {
+        "d5acf6bd-9735-430a-8e20-f33cb3e21fdd": "TSM900N06CW RPG"
+    },
+    "package": "ca5d9f54-a411-4cee-abbb-7cc278bc91c8",
+    "pad_map": {
+        "054f29e1-f03d-4150-926a-789da437d5bd": {
+            "gate": "6dce85e8-6b70-44ac-8ae8-d17152c3707a",
+            "pin": "eb63ac9a-5d7e-42e2-92ea-a140a97f47d0"
+        },
+        "41454731-8468-4e57-be99-a40cff48376c": {
+            "gate": "6dce85e8-6b70-44ac-8ae8-d17152c3707a",
+            "pin": "4887ef47-94f0-4fd1-b552-c424bd37a3e7"
+        },
+        "aab39acd-7b1b-4524-a679-931ff77c0e4b": {
+            "gate": "6dce85e8-6b70-44ac-8ae8-d17152c3707a",
+            "pin": "074c3718-08fd-4f94-88fc-2bb43174b245"
+        },
+        "bd48c805-e32c-4720-a532-f40c01052ca6": {
+            "gate": "6dce85e8-6b70-44ac-8ae8-d17152c3707a",
+            "pin": "4887ef47-94f0-4fd1-b552-c424bd37a3e7"
+        }
+    },
+    "parametric": {},
+    "tags": [
+        "mosfet",
+        "n-channel"
+    ],
+    "type": "part",
+    "uuid": "4b745848-6567-433b-a637-a28d04b93ca1",
+    "value": [
+        false,
+        ""
+    ]
+}

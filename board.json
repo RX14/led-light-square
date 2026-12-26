@@ -273,7 +273,7 @@
         "041557a0-aacb-42ce-a542-18e67a9d1d69": {
             "position": [
                 48049980,
-                -29221436
+                -29321436
             ]
         },
         "043e9adf-4d05-43c9-8a3c-c3c8f23eeab6": {
@@ -436,6 +436,12 @@
             "position": [
                 42775000,
                 10100000
+            ]
+        },
+        "0e7e10a9-e73a-4832-b2f1-4fe588965a17": {
+            "position": [
+                29700000,
+                -3270000
             ]
         },
         "0eb9d222-893a-484f-a430-dc4a2cc45118": {
@@ -2718,6 +2724,12 @@
                 -37500000
             ]
         },
+        "a6b46262-bc89-49f4-ae61-92c7b44669c3": {
+            "position": [
+                39000000,
+                -33400000
+            ]
+        },
         "a6f866ee-fb41-407c-b9c0-8021569f7aee": {
             "position": [
                 -8600000,
@@ -4105,6 +4117,22 @@
             "smashed": true,
             "texts": []
         },
+        "04877eaa-0ab6-4375-b2fe-26c23e6a2eb2": {
+            "component": "771c803e-6281-481e-9066-ac1032052273",
+            "fixed": false,
+            "flip": false,
+            "omit_silkscreen": false,
+            "placement": {
+                "angle": 16384,
+                "mirror": false,
+                "shift": [
+                    32000000,
+                    0
+                ]
+            },
+            "smashed": true,
+            "texts": []
+        },
         "064a1446-328b-4951-96c1-2e42fea286b1": {
             "component": "17c6205c-0b36-414b-be6a-98128af17720",
             "fixed": false,
@@ -5301,22 +5329,6 @@
             "smashed": true,
             "texts": []
         },
-        "6c1aa108-c1b0-4501-a350-7945489f8d6d": {
-            "component": "02ae514c-9467-459a-89ed-cafa7d6656f7",
-            "fixed": false,
-            "flip": false,
-            "omit_silkscreen": false,
-            "placement": {
-                "angle": 16384,
-                "mirror": false,
-                "shift": [
-                    32000000,
-                    0
-                ]
-            },
-            "smashed": true,
-            "texts": []
-        },
         "6f2bfa9c-3911-47c2-8498-4cfe401f7ac3": {
             "component": "00c14d21-7141-4b45-95a6-6e9765b04535",
             "fixed": false,
@@ -6228,24 +6240,6 @@
             "smashed": false,
             "texts": []
         },
-        "c48e80c5-73f0-46e0-b831-d36d889f38ad": {
-            "component": "74f76651-764e-421e-92c9-dc799cff0d02",
-            "fixed": false,
-            "flip": false,
-            "omit_silkscreen": false,
-            "placement": {
-                "angle": 16384,
-                "mirror": false,
-                "shift": [
-                    41300000,
-                    -30100000
-                ]
-            },
-            "smashed": true,
-            "texts": [
-                "5d04284f-9774-4a37-865d-770500c1c651"
-            ]
-        },
         "c54d9800-bab2-4281-aeeb-93a6ec2769f1": {
             "component": "e8a53506-e29c-4942-b2a5-152b0c259c18",
             "fixed": false,
@@ -6431,6 +6425,22 @@
             "texts": [
                 "ca0c1833-0a64-4361-9f06-f4a1b3d9581c"
             ]
+        },
+        "d88beced-079c-40ee-a5a7-0128b9281908": {
+            "component": "7ea4bed6-9857-41d6-8439-c21a16cf24bd",
+            "fixed": false,
+            "flip": false,
+            "omit_silkscreen": false,
+            "placement": {
+                "angle": 16384,
+                "mirror": false,
+                "shift": [
+                    41300000,
+                    -30100000
+                ]
+            },
+            "smashed": true,
+            "texts": []
         },
         "db3c76ca-1c0e-450d-a021-7e95e910ca10": {
             "component": "38dde02a-4163-48d3-9618-bb6bb11d4691",
@@ -17234,7 +17244,7 @@
                 "match_component": {
                     "component": "00000000-0000-0000-0000-000000000000",
                     "mode": "part",
-                    "part": "af8d3992-bfb1-408b-a7f6-fbf414a77b7d"
+                    "part": "4b745848-6567-433b-a637-a28d04b93ca1"
                 },
                 "order": 2
             },
@@ -17528,23 +17538,6 @@
                 "shift": [
                     8000000,
                     -1800000
-                ]
-            },
-            "size": 1000000,
-            "text": "$RD",
-            "width": 150000
-        },
-        "5d04284f-9774-4a37-865d-770500c1c651": {
-            "font": "simplex",
-            "from_smash": true,
-            "layer": 20,
-            "origin": "center",
-            "placement": {
-                "angle": 0,
-                "mirror": false,
-                "shift": [
-                    39500000,
-                    -25100000
                 ]
             },
             "size": 1000000,
@@ -18860,20 +18853,6 @@
             "width": 200000,
             "width_from_net_class": false
         },
-        "13522a23-eb0b-4e2e-bff4-2e3a6c754302": {
-            "from": {
-                "junc": null,
-                "pad": "c48e80c5-73f0-46e0-b831-d36d889f38ad/bd48c805-e32c-4720-a532-f40c01052ca6"
-            },
-            "layer": 0,
-            "locked": false,
-            "to": {
-                "junc": "72125011-7104-4a42-b0ab-f67d67c2d381",
-                "pad": null
-            },
-            "width": 400000,
-            "width_from_net_class": true
-        },
         "135f5d3c-1e1d-4268-bf64-be0e832f069e": {
             "from": {
                 "junc": "3eee0984-c8e4-407e-9c4d-661d5c322fc3",
@@ -19014,6 +18993,20 @@
             "width": 400000,
             "width_from_net_class": true
         },
+        "15a7563d-12da-4059-9003-5e7d20d0f33a": {
+            "from": {
+                "junc": "cdafdc44-4638-4ee2-9a72-aa9e34ef1880",
+                "pad": null
+            },
+            "layer": 0,
+            "locked": false,
+            "to": {
+                "junc": null,
+                "pad": "d88beced-079c-40ee-a5a7-0128b9281908/054f29e1-f03d-4150-926a-789da437d5bd"
+            },
+            "width": 400000,
+            "width_from_net_class": true
+        },
         "1603708a-dfd7-4039-a348-32d0fe9fea42": {
             "from": {
                 "junc": "6ebad071-52d8-4613-a183-a52ac2b201c7",
@@ -19027,6 +19020,20 @@
             },
             "width": 200000,
             "width_from_net_class": false
+        },
+        "16799c60-d700-4c20-a301-1e61b8facc9e": {
+            "from": {
+                "junc": "72125011-7104-4a42-b0ab-f67d67c2d381",
+                "pad": null
+            },
+            "layer": 0,
+            "locked": false,
+            "to": {
+                "junc": null,
+                "pad": "d88beced-079c-40ee-a5a7-0128b9281908/bd48c805-e32c-4720-a532-f40c01052ca6"
+            },
+            "width": 400000,
+            "width_from_net_class": true
         },
         "16c34259-a7f8-4d98-8aa7-06c9608adb48": {
             "from": {
@@ -19319,7 +19326,7 @@
                 "junc": "8253a0fd-9624-4177-ad43-7e4102888ef9",
                 "pad": null
             },
-            "width": 200000,
+            "width": 400000,
             "width_from_net_class": true
         },
         "20c4f819-740e-4e63-9567-cdbee77b9792": {
@@ -21292,20 +21299,6 @@
             "width": 200000,
             "width_from_net_class": false
         },
-        "4bc518ac-6559-486a-b724-0d7debfeb7be": {
-            "from": {
-                "junc": null,
-                "pad": "c48e80c5-73f0-46e0-b831-d36d889f38ad/054f29e1-f03d-4150-926a-789da437d5bd"
-            },
-            "layer": 0,
-            "locked": false,
-            "to": {
-                "junc": "f6b4e391-a1b0-4e88-ba2d-20fa5dc9beca",
-                "pad": null
-            },
-            "width": 200000,
-            "width_from_net_class": false
-        },
         "4bd9b488-2fb2-4a87-9991-b9feea945e50": {
             "from": {
                 "junc": "7fe8d9cd-439b-4b49-904c-9d5d826f3436",
@@ -22524,6 +22517,20 @@
             "width": 200000,
             "width_from_net_class": true
         },
+        "65b0e16b-5678-4af7-9834-7721e9940502": {
+            "from": {
+                "junc": "087087ad-1d47-4f64-b25d-9ecf8c53d381",
+                "pad": null
+            },
+            "layer": 0,
+            "locked": false,
+            "to": {
+                "junc": null,
+                "pad": "04877eaa-0ab6-4375-b2fe-26c23e6a2eb2/054f29e1-f03d-4150-926a-789da437d5bd"
+            },
+            "width": 400000,
+            "width_from_net_class": false
+        },
         "65bdda7b-6358-405f-834c-4a2b64b7bde1": {
             "from": {
                 "junc": "20f83412-ed71-4a2f-8b9b-74d6840d21ca",
@@ -22719,6 +22726,20 @@
             "locked": false,
             "to": {
                 "junc": "e8af1e5b-52a4-4d50-82e4-c5ef89405296",
+                "pad": null
+            },
+            "width": 200000,
+            "width_from_net_class": false
+        },
+        "6a17e7b7-3f15-42af-9519-9336c41775e6": {
+            "from": {
+                "junc": null,
+                "pad": "d88beced-079c-40ee-a5a7-0128b9281908/054f29e1-f03d-4150-926a-789da437d5bd"
+            },
+            "layer": 0,
+            "locked": false,
+            "to": {
+                "junc": "f6b4e391-a1b0-4e88-ba2d-20fa5dc9beca",
                 "pad": null
             },
             "width": 200000,
@@ -22957,6 +22978,20 @@
             },
             "width": 200000,
             "width_from_net_class": false
+        },
+        "6f7a692f-0f42-4757-aff4-73d7c1de42fe": {
+            "from": {
+                "junc": null,
+                "pad": "d88beced-079c-40ee-a5a7-0128b9281908/aab39acd-7b1b-4524-a679-931ff77c0e4b"
+            },
+            "layer": 0,
+            "locked": false,
+            "to": {
+                "junc": "a6b46262-bc89-49f4-ae61-92c7b44669c3",
+                "pad": null
+            },
+            "width": 200000,
+            "width_from_net_class": true
         },
         "701024c7-68cb-43a7-9665-1ad0efcc705f": {
             "from": {
@@ -25656,20 +25691,6 @@
             "width": 200000,
             "width_from_net_class": false
         },
-        "ad42b6b7-a7ae-426f-bd01-350f1bf663c2": {
-            "from": {
-                "junc": "2b1a07c6-c90e-4948-bc69-bd7ff18366b1",
-                "pad": null
-            },
-            "layer": 0,
-            "locked": false,
-            "to": {
-                "junc": null,
-                "pad": "6c1aa108-c1b0-4501-a350-7945489f8d6d/aab39acd-7b1b-4524-a679-931ff77c0e4b"
-            },
-            "width": 200000,
-            "width_from_net_class": false
-        },
         "adb354bd-977c-4ec1-a841-e75b97f513f8": {
             "from": {
                 "junc": "cc593e1e-260e-409e-9ecf-1fcb22775b7b",
@@ -25683,6 +25704,20 @@
             },
             "width": 200000,
             "width_from_net_class": false
+        },
+        "adf9b53d-d3aa-44a7-b3d3-e745749c131f": {
+            "from": {
+                "junc": "0e7e10a9-e73a-4832-b2f1-4fe588965a17",
+                "pad": null
+            },
+            "layer": 0,
+            "locked": false,
+            "to": {
+                "junc": "27ee4a68-a83e-4c16-9429-109706983ae0",
+                "pad": null
+            },
+            "width": 200000,
+            "width_from_net_class": true
         },
         "ae1f9bbe-7989-41c8-a8d6-93954d86b5e7": {
             "from": {
@@ -25982,20 +26017,6 @@
             "width": 200000,
             "width_from_net_class": false
         },
-        "b47beca1-35b8-4f2f-beb5-352d7988741e": {
-            "from": {
-                "junc": null,
-                "pad": "c48e80c5-73f0-46e0-b831-d36d889f38ad/aab39acd-7b1b-4524-a679-931ff77c0e4b"
-            },
-            "layer": 0,
-            "locked": false,
-            "to": {
-                "junc": "dc0189ee-d2f8-4ae9-a796-aa438dae5727",
-                "pad": null
-            },
-            "width": 200000,
-            "width_from_net_class": false
-        },
         "b49a7ff1-d1ef-48d8-8c09-8ddd7669fea3": {
             "from": {
                 "junc": null,
@@ -26280,6 +26301,20 @@
             "width": 200000,
             "width_from_net_class": false
         },
+        "bd5b3849-2fef-4190-a8dc-2bc2a2593dbb": {
+            "from": {
+                "junc": null,
+                "pad": "04877eaa-0ab6-4375-b2fe-26c23e6a2eb2/aab39acd-7b1b-4524-a679-931ff77c0e4b"
+            },
+            "layer": 0,
+            "locked": false,
+            "to": {
+                "junc": "0e7e10a9-e73a-4832-b2f1-4fe588965a17",
+                "pad": null
+            },
+            "width": 200000,
+            "width_from_net_class": true
+        },
         "bda75b41-e7d9-4439-b789-79a1d14bc6f0": {
             "from": {
                 "junc": "24e76186-ff9f-43c8-9bb3-1f16e099af03",
@@ -26377,20 +26412,6 @@
             },
             "width": 200000,
             "width_from_net_class": true
-        },
-        "c133527a-1152-42bf-99af-c799165fdc62": {
-            "from": {
-                "junc": null,
-                "pad": "6c1aa108-c1b0-4501-a350-7945489f8d6d/054f29e1-f03d-4150-926a-789da437d5bd"
-            },
-            "layer": 0,
-            "locked": false,
-            "to": {
-                "junc": "087087ad-1d47-4f64-b25d-9ecf8c53d381",
-                "pad": null
-            },
-            "width": 400000,
-            "width_from_net_class": false
         },
         "c145d270-f31c-4133-96f7-5e9fa77cea93": {
             "from": {
@@ -28396,20 +28417,6 @@
             "width": 200000,
             "width_from_net_class": false
         },
-        "e98d1fbd-0e9c-40b9-9d02-9a1d95eab4c5": {
-            "from": {
-                "junc": null,
-                "pad": "c48e80c5-73f0-46e0-b831-d36d889f38ad/054f29e1-f03d-4150-926a-789da437d5bd"
-            },
-            "layer": 0,
-            "locked": false,
-            "to": {
-                "junc": "cdafdc44-4638-4ee2-9a72-aa9e34ef1880",
-                "pad": null
-            },
-            "width": 400000,
-            "width_from_net_class": true
-        },
         "e98fa840-3fde-48db-946a-428fa3b4d18b": {
             "from": {
                 "junc": "1eeecf16-c65d-4dff-abad-a78fc8de783b",
@@ -28855,6 +28862,20 @@
             },
             "width": 200000,
             "width_from_net_class": false
+        },
+        "f6da115c-840a-4afc-87bd-30cd4cadfd5d": {
+            "from": {
+                "junc": "a6b46262-bc89-49f4-ae61-92c7b44669c3",
+                "pad": null
+            },
+            "layer": 0,
+            "locked": false,
+            "to": {
+                "junc": "94885c61-8e01-4cdc-a86e-8a3d6c25f9ab",
+                "pad": null
+            },
+            "width": 200000,
+            "width_from_net_class": true
         },
         "f6fd0dca-a7e8-4304-8263-1810327522bb": {
             "from": {

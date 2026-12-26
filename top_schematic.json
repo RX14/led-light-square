@@ -5998,6 +5998,12 @@
                         57500000
                     ]
                 },
+                "7892dd30-218b-4c1e-b69b-9d4c9c68f419": {
+                    "position": [
+                        95000000,
+                        57500000
+                    ]
+                },
                 "794c29ab-33dd-4f2e-a198-0053b6f08aeb": {
                     "position": [
                         163750000,
@@ -6248,6 +6254,12 @@
                     "position": [
                         65000000,
                         112500000
+                    ]
+                },
+                "b3d0e27f-e29e-48d1-af42-ea5169e7ec84": {
+                    "position": [
+                        95000000,
+                        110000000
                     ]
                 },
                 "b734490c-fad2-41cd-b362-1e81f7516da3": {
@@ -7183,6 +7195,20 @@
                         "port": null
                     }
                 },
+                "0b66e3f8-2d28-49b2-876f-94d084f76ee3": {
+                    "from": {
+                        "bus_ripper": null,
+                        "junc": "7892dd30-218b-4c1e-b69b-9d4c9c68f419",
+                        "pin": null,
+                        "port": null
+                    },
+                    "to": {
+                        "bus_ripper": null,
+                        "junc": null,
+                        "pin": "5f5c7ec2-f194-4d91-b397-4dc08e02c6e9/074c3718-08fd-4f94-88fc-2bb43174b245",
+                        "port": null
+                    }
+                },
                 "0f10dfd7-221e-4b23-8807-c41777270884": {
                     "from": {
                         "bus_ripper": null,
@@ -7208,6 +7234,20 @@
                         "bus_ripper": null,
                         "junc": "72ca05f7-7b20-46b7-a40a-135a0f322bbd",
                         "pin": null,
+                        "port": null
+                    }
+                },
+                "1005d1da-339a-40cc-a8b8-6c20cfc6e81b": {
+                    "from": {
+                        "bus_ripper": null,
+                        "junc": "b3d0e27f-e29e-48d1-af42-ea5169e7ec84",
+                        "pin": null,
+                        "port": null
+                    },
+                    "to": {
+                        "bus_ripper": null,
+                        "junc": null,
+                        "pin": "e7502eb5-bb5a-4d21-8006-b5befc3a620b/074c3718-08fd-4f94-88fc-2bb43174b245",
                         "port": null
                     }
                 },
@@ -7886,8 +7926,8 @@
                 "5f7c852c-b100-4102-91a3-b996d0379562": {
                     "from": {
                         "bus_ripper": null,
-                        "junc": null,
-                        "pin": "638221cd-e4b0-4aaa-8a0c-a4bb67ed87ab/074c3718-08fd-4f94-88fc-2bb43174b245",
+                        "junc": "b3d0e27f-e29e-48d1-af42-ea5169e7ec84",
+                        "pin": null,
                         "port": null
                     },
                     "to": {
@@ -8503,7 +8543,7 @@
                     "from": {
                         "bus_ripper": null,
                         "junc": null,
-                        "pin": "4ed9c812-ae1f-45aa-8c79-c5295497b7b0/eb63ac9a-5d7e-42e2-92ea-a140a97f47d0",
+                        "pin": "5f5c7ec2-f194-4d91-b397-4dc08e02c6e9/eb63ac9a-5d7e-42e2-92ea-a140a97f47d0",
                         "port": null
                     },
                     "to": {
@@ -8671,7 +8711,7 @@
                     "from": {
                         "bus_ripper": null,
                         "junc": null,
-                        "pin": "638221cd-e4b0-4aaa-8a0c-a4bb67ed87ab/eb63ac9a-5d7e-42e2-92ea-a140a97f47d0",
+                        "pin": "e7502eb5-bb5a-4d21-8006-b5befc3a620b/eb63ac9a-5d7e-42e2-92ea-a140a97f47d0",
                         "port": null
                     },
                     "to": {
@@ -8867,7 +8907,7 @@
                     "from": {
                         "bus_ripper": null,
                         "junc": null,
-                        "pin": "4ed9c812-ae1f-45aa-8c79-c5295497b7b0/4887ef47-94f0-4fd1-b552-c424bd37a3e7",
+                        "pin": "5f5c7ec2-f194-4d91-b397-4dc08e02c6e9/4887ef47-94f0-4fd1-b552-c424bd37a3e7",
                         "port": null
                     },
                     "to": {
@@ -8922,8 +8962,8 @@
                 "d7788685-0af7-4052-b1de-5eb837d424e3": {
                     "from": {
                         "bus_ripper": null,
-                        "junc": null,
-                        "pin": "4ed9c812-ae1f-45aa-8c79-c5295497b7b0/074c3718-08fd-4f94-88fc-2bb43174b245",
+                        "junc": "7892dd30-218b-4c1e-b69b-9d4c9c68f419",
+                        "pin": null,
                         "port": null
                     },
                     "to": {
@@ -9063,7 +9103,7 @@
                     "from": {
                         "bus_ripper": null,
                         "junc": null,
-                        "pin": "638221cd-e4b0-4aaa-8a0c-a4bb67ed87ab/4887ef47-94f0-4fd1-b552-c424bd37a3e7",
+                        "pin": "e7502eb5-bb5a-4d21-8006-b5befc3a620b/4887ef47-94f0-4fd1-b552-c424bd37a3e7",
                         "port": null
                     },
                     "to": {
@@ -9802,26 +9842,6 @@
                     "symbol": "1f176305-dbe6-4349-a3c0-fe0927faaec4",
                     "texts": []
                 },
-                "4ed9c812-ae1f-45aa-8c79-c5295497b7b0": {
-                    "component": "02ae514c-9467-459a-89ed-cafa7d6656f7",
-                    "custom_value": "Vce > 50 V\nIc > 750 mA\nPd > 1.5 W",
-                    "display_all_pads": false,
-                    "display_directions": false,
-                    "expand": 0,
-                    "gate": "6dce85e8-6b70-44ac-8ae8-d17152c3707a",
-                    "pin_display_mode": "selected_only",
-                    "placement": {
-                        "angle": 0,
-                        "mirror": false,
-                        "shift": [
-                            98750000,
-                            57500000
-                        ]
-                    },
-                    "smashed": false,
-                    "symbol": "be932754-dab6-441d-95b7-7bfa8a047d3b",
-                    "texts": []
-                },
                 "5228f7a4-270b-4cb1-adc2-ed0132332f93": {
                     "component": "faa0f4bb-1837-4f0f-85a9-45fe4ac0a819",
                     "display_all_pads": false,
@@ -9880,9 +9900,9 @@
                     "symbol": "89baf944-3def-4d66-8318-d9eb6f23c96c",
                     "texts": []
                 },
-                "638221cd-e4b0-4aaa-8a0c-a4bb67ed87ab": {
-                    "component": "74f76651-764e-421e-92c9-dc799cff0d02",
-                    "custom_value": "Vce > 50 V\nIc > 750 mA\nPd > 1.5 W",
+                "5f5c7ec2-f194-4d91-b397-4dc08e02c6e9": {
+                    "component": "771c803e-6281-481e-9066-ac1032052273",
+                    "custom_value": "Vds > 50 V\nId > 750 mA\nPd > 1.5 W",
                     "display_all_pads": false,
                     "display_directions": false,
                     "expand": 0,
@@ -9893,11 +9913,11 @@
                         "mirror": false,
                         "shift": [
                             98750000,
-                            110000000
+                            57500000
                         ]
                     },
                     "smashed": false,
-                    "symbol": "be932754-dab6-441d-95b7-7bfa8a047d3b",
+                    "symbol": "a6243e2e-19b4-4398-aff8-d80b32e3c122",
                     "texts": []
                 },
                 "6bb1d172-5b60-4e92-b622-b25ec6c08ca2": {
@@ -10649,6 +10669,26 @@
                     },
                     "smashed": false,
                     "symbol": "e2cde69b-9fa7-4332-ba8f-7e5b3ee8ad73",
+                    "texts": []
+                },
+                "e7502eb5-bb5a-4d21-8006-b5befc3a620b": {
+                    "component": "7ea4bed6-9857-41d6-8439-c21a16cf24bd",
+                    "custom_value": "Vds > 50 V\nId > 750 mA\nPd > 1.5 W",
+                    "display_all_pads": false,
+                    "display_directions": false,
+                    "expand": 0,
+                    "gate": "6dce85e8-6b70-44ac-8ae8-d17152c3707a",
+                    "pin_display_mode": "selected_only",
+                    "placement": {
+                        "angle": 0,
+                        "mirror": false,
+                        "shift": [
+                            98750000,
+                            110000000
+                        ]
+                    },
+                    "smashed": false,
+                    "symbol": "a6243e2e-19b4-4398-aff8-d80b32e3c122",
                     "texts": []
                 },
                 "ea0aefd8-bfd9-4440-804d-de01b331f64f": {
