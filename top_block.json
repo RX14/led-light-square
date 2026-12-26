@@ -2362,7 +2362,9 @@
                 "da464dd4-d956-4bb6-b9dd-bad0f46e6adf/015627b8-c1f6-48bb-a376-43550bbf467d": {
                     "custom_direction": "bidirectional",
                     "custom_name": "",
-                    "pin_names": [],
+                    "pin_names": [
+                        "fe71ffa6-f10c-4d4d-b7c4-59fd4eacb650"
+                    ],
                     "use_custom_name": false,
                     "use_primary_name": false
                 },
@@ -2403,7 +2405,9 @@
                 "da464dd4-d956-4bb6-b9dd-bad0f46e6adf/32af1ec7-8c92-4c83-9fd2-0510209a734d": {
                     "custom_direction": "bidirectional",
                     "custom_name": "",
-                    "pin_names": [],
+                    "pin_names": [
+                        "8e0c2c66-b444-4404-ba08-844cb998235e"
+                    ],
                     "use_custom_name": false,
                     "use_primary_name": false
                 },
@@ -2519,9 +2523,7 @@
                 "da464dd4-d956-4bb6-b9dd-bad0f46e6adf/ad4805cf-6a7b-4246-a18f-c0664c1bd680": {
                     "custom_direction": "bidirectional",
                     "custom_name": "",
-                    "pin_names": [
-                        "f62a2296-c7e8-4281-9516-060e6073adda"
-                    ],
+                    "pin_names": [],
                     "use_custom_name": false,
                     "use_primary_name": false
                 },
@@ -2571,16 +2573,14 @@
                 "da464dd4-d956-4bb6-b9dd-bad0f46e6adf/f6260aab-3471-4e3b-baaa-253b13ca333f": {
                     "custom_direction": "bidirectional",
                     "custom_name": "",
-                    "pin_names": [
-                        "2d854e13-3484-47b4-9885-6bc89925a331"
-                    ],
+                    "pin_names": [],
                     "use_custom_name": false,
                     "use_primary_name": false
                 }
             },
             "connections": {
                 "da464dd4-d956-4bb6-b9dd-bad0f46e6adf/015627b8-c1f6-48bb-a376-43550bbf467d": {
-                    "net": null
+                    "net": "a1ad5a00-13c9-4b77-9cbe-acfaf796a6a4"
                 },
                 "da464dd4-d956-4bb6-b9dd-bad0f46e6adf/040b2756-ffee-403e-a60a-2ad466f9f47b": {
                     "net": null
@@ -2601,7 +2601,7 @@
                     "net": "872cbd68-4cb2-4421-88d7-6569d5897b47"
                 },
                 "da464dd4-d956-4bb6-b9dd-bad0f46e6adf/32af1ec7-8c92-4c83-9fd2-0510209a734d": {
-                    "net": null
+                    "net": "28fb022e-879b-48d5-bb05-36a628881824"
                 },
                 "da464dd4-d956-4bb6-b9dd-bad0f46e6adf/34e94dd8-9b7d-402b-a80a-fbb9720da7bd": {
                     "net": "786483a8-7888-4e7c-9f35-773e0c8271e9"
@@ -2652,7 +2652,7 @@
                     "net": "4961a928-b8c9-4c93-b292-d71ee821021e"
                 },
                 "da464dd4-d956-4bb6-b9dd-bad0f46e6adf/ad4805cf-6a7b-4246-a18f-c0664c1bd680": {
-                    "net": "28fb022e-879b-48d5-bb05-36a628881824"
+                    "net": null
                 },
                 "da464dd4-d956-4bb6-b9dd-bad0f46e6adf/c6ad0c6a-6379-43b9-8fe5-11df39fad407": {
                     "net": "4961a928-b8c9-4c93-b292-d71ee821021e"
@@ -2664,7 +2664,7 @@
                     "net": "69eca952-c2ad-403a-b3d5-b237e8b361a9"
                 },
                 "da464dd4-d956-4bb6-b9dd-bad0f46e6adf/d17d9e37-8084-4b03-9e15-2565aaa4a97d": {
-                    "net": "a1ad5a00-13c9-4b77-9cbe-acfaf796a6a4"
+                    "net": "0de59db2-9e0e-475b-b5db-86fa8408a8e0"
                 },
                 "da464dd4-d956-4bb6-b9dd-bad0f46e6adf/d60b5805-d22c-4ab1-a826-909a1a107d02": {
                     "net": "d9e264e4-4b71-45aa-b96e-7e1da72d0364"
@@ -2676,7 +2676,7 @@
                     "net": "f9029780-29c3-4391-b35b-e2b68e25139f"
                 },
                 "da464dd4-d956-4bb6-b9dd-bad0f46e6adf/f6260aab-3471-4e3b-baaa-253b13ca333f": {
-                    "net": "0de59db2-9e0e-475b-b5db-86fa8408a8e0"
+                    "net": null
                 }
             },
             "entity": "dcb81ee9-fd3c-4810-b64e-09cb75c6c39f",
