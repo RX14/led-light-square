@@ -5664,13 +5664,13 @@
                 },
                 "25fc910c-8102-49b5-a887-db4cbc0d1876": {
                     "position": [
-                        196250000,
+                        205000000,
                         108750000
                     ]
                 },
                 "26bff2ac-ce6b-402c-96a2-245f001c67e5": {
                     "position": [
-                        257500000,
+                        267500000,
                         130000000
                     ]
                 },
@@ -5706,7 +5706,7 @@
                 },
                 "33ecae04-4e3d-4ae4-8cd3-0d7c52ea4b9d": {
                     "position": [
-                        180000000,
+                        188750000,
                         101250000
                     ]
                 },
@@ -5850,7 +5850,7 @@
                 },
                 "519365b6-2112-4100-ba11-78157f4b13be": {
                     "position": [
-                        196250000,
+                        205000000,
                         96250000
                     ]
                 },
@@ -5892,7 +5892,7 @@
                 },
                 "599178e2-ed3f-4959-9794-24572ca5850c": {
                     "position": [
-                        225000000,
+                        235000000,
                         101250000
                     ]
                 },
@@ -5946,7 +5946,7 @@
                 },
                 "6833c689-c1b7-499a-9d7f-213c2fff8446": {
                     "position": [
-                        241250000,
+                        251250000,
                         108750000
                     ]
                 },
@@ -6150,7 +6150,7 @@
                 },
                 "9b0008e6-f894-4ef1-b8d4-d7d6bed7d084": {
                     "position": [
-                        241250000,
+                        251250000,
                         96250000
                     ]
                 },
@@ -6216,7 +6216,7 @@
                 },
                 "aba45b8c-5b34-4b29-8b33-a75e25229857": {
                     "position": [
-                        257500000,
+                        267500000,
                         90000000
                     ]
                 },
@@ -6330,7 +6330,7 @@
                 },
                 "ca93a278-d430-469e-94a1-69328d473d74": {
                     "position": [
-                        151250000,
+                        160000000,
                         108750000
                     ]
                 },
@@ -6372,7 +6372,7 @@
                 },
                 "d27a8b67-4250-4823-980a-cbbff5346418": {
                     "position": [
-                        151250000,
+                        160000000,
                         96250000
                     ]
                 },
@@ -7841,6 +7841,20 @@
                         "port": null
                     }
                 },
+                "5a8f9e62-a207-4b86-93f3-004cd982545b": {
+                    "from": {
+                        "bus_ripper": null,
+                        "junc": null,
+                        "pin": "e0a694f5-50a6-485d-a2c8-57901c6a116f/dda0ec99-5d70-4fbe-a8db-897542e7554e",
+                        "port": null
+                    },
+                    "to": {
+                        "bus_ripper": null,
+                        "junc": null,
+                        "pin": "ea0aefd8-bfd9-4440-804d-de01b331f64f/6a44037c-65e2-4876-9359-42890048841d",
+                        "port": null
+                    }
+                },
                 "5bf8fc3f-3d0e-4bcc-96bd-ee58eb2553b6": {
                     "from": {
                         "bus_ripper": null,
@@ -8062,20 +8076,6 @@
                         "bus_ripper": null,
                         "junc": "3c378efe-e7e9-4d2d-a6cb-1c8421104a50",
                         "pin": null,
-                        "port": null
-                    }
-                },
-                "76597f70-392a-4cbd-991c-bba6a5ee1b4c": {
-                    "from": {
-                        "bus_ripper": null,
-                        "junc": null,
-                        "pin": "e0a694f5-50a6-485d-a2c8-57901c6a116f/dda0ec99-5d70-4fbe-a8db-897542e7554e",
-                        "port": null
-                    },
-                    "to": {
-                        "bus_ripper": null,
-                        "junc": null,
-                        "pin": "c7863b5f-5b4f-46cf-a942-d42c730cd9b2/074c3718-08fd-4f94-88fc-2bb43174b245",
                         "port": null
                     }
                 },
@@ -8328,6 +8328,20 @@
                         "bus_ripper": null,
                         "junc": "9cfc9b85-c891-4307-85a4-5758145a2faa",
                         "pin": null,
+                        "port": null
+                    }
+                },
+                "8f3c895c-e89e-4fbf-8a7b-88c75f3dbab3": {
+                    "from": {
+                        "bus_ripper": null,
+                        "junc": null,
+                        "pin": "c7863b5f-5b4f-46cf-a942-d42c730cd9b2/074c3718-08fd-4f94-88fc-2bb43174b245",
+                        "port": null
+                    },
+                    "to": {
+                        "bus_ripper": null,
+                        "junc": null,
+                        "pin": "ea0aefd8-bfd9-4440-804d-de01b331f64f/dda0ec99-5d70-4fbe-a8db-897542e7554e",
                         "port": null
                     }
                 },
@@ -9626,7 +9640,7 @@
                         "angle": 0,
                         "mirror": false,
                         "shift": [
-                            193750000,
+                            202500000,
                             102500000
                         ]
                     },
@@ -10341,7 +10355,7 @@
                         "angle": 0,
                         "mirror": false,
                         "shift": [
-                            185000000,
+                            193750000,
                             101250000
                         ]
                     },
@@ -10399,7 +10413,7 @@
                         "angle": 0,
                         "mirror": false,
                         "shift": [
-                            238750000,
+                            248750000,
                             102500000
                         ]
                     },
@@ -10438,7 +10452,7 @@
                         "angle": 0,
                         "mirror": false,
                         "shift": [
-                            148750000,
+                            157500000,
                             102500000
                         ]
                     },
@@ -10637,6 +10651,25 @@
                     "symbol": "e2cde69b-9fa7-4332-ba8f-7e5b3ee8ad73",
                     "texts": []
                 },
+                "ea0aefd8-bfd9-4440-804d-de01b331f64f": {
+                    "component": "42daa28a-01a4-4c9c-adb8-4e361c609d4d",
+                    "display_all_pads": false,
+                    "display_directions": false,
+                    "expand": 0,
+                    "gate": "48af78e5-730e-44eb-977a-cf188e4fcb39",
+                    "pin_display_mode": "selected_only",
+                    "placement": {
+                        "angle": 0,
+                        "mirror": false,
+                        "shift": [
+                            148750000,
+                            101250000
+                        ]
+                    },
+                    "smashed": false,
+                    "symbol": "e2cde69b-9fa7-4332-ba8f-7e5b3ee8ad73",
+                    "texts": []
+                },
                 "f19e4e71-75c5-461f-b265-f03ecfbb7dee": {
                     "component": "69ad9b8f-d127-4391-84b8-5d2fd3284df0",
                     "display_all_pads": false,
@@ -10686,7 +10719,7 @@
                         "angle": 0,
                         "mirror": false,
                         "shift": [
-                            230000000,
+                            240000000,
                             101250000
                         ]
                     },

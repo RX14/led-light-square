@@ -432,7 +432,7 @@
             "alt_pins": {},
             "connections": {
                 "6dce85e8-6b70-44ac-8ae8-d17152c3707a/074c3718-08fd-4f94-88fc-2bb43174b245": {
-                    "net": "ec73448c-5560-41da-88dd-c1fab9d887f9"
+                    "net": "e12ed8dd-be7c-46b6-a374-9102fb46607a"
                 },
                 "6dce85e8-6b70-44ac-8ae8-d17152c3707a/4887ef47-94f0-4fd1-b552-c424bd37a3e7": {
                     "net": "93b28396-9d7c-4804-a5fb-50ba35c25517"
@@ -831,6 +831,24 @@
             "pin_names": {},
             "refdes": "D224",
             "tag": "adc2c6c1-a888-497e-9f3c-dac6584681d3",
+            "value": ""
+        },
+        "42daa28a-01a4-4c9c-adb8-4e361c609d4d": {
+            "alt_pins": {},
+            "connections": {
+                "48af78e5-730e-44eb-977a-cf188e4fcb39/6a44037c-65e2-4876-9359-42890048841d": {
+                    "net": "ec73448c-5560-41da-88dd-c1fab9d887f9"
+                },
+                "48af78e5-730e-44eb-977a-cf188e4fcb39/dda0ec99-5d70-4fbe-a8db-897542e7554e": {
+                    "net": "e12ed8dd-be7c-46b6-a374-9102fb46607a"
+                }
+            },
+            "entity": "3ce770af-7be0-4f72-b2af-2c8010911aaf",
+            "group": "00000000-0000-0000-0000-000000000000",
+            "part": "40c73736-7823-4f6d-bad9-57ad6e1d508c",
+            "pin_names": {},
+            "refdes": "R136",
+            "tag": "d6b787ed-5755-4843-92da-ed076355531b",
             "value": ""
         },
         "49c4a071-d0b9-4a8d-a4be-e8605a2cf3ac": {
@@ -4194,6 +4212,15 @@
             "power_symbol_style": "gnd"
         },
         "e11d22ac-f9b9-4217-adc2-2c3bd6bd5cb4": {
+            "is_port": false,
+            "is_power": false,
+            "name": "",
+            "net_class": "c1edc46d-37d5-4748-a471-aa557c0b6e0f",
+            "port_direction": "bidirectional",
+            "power_symbol_name_visible": true,
+            "power_symbol_style": "gnd"
+        },
+        "e12ed8dd-be7c-46b6-a374-9102fb46607a": {
             "is_port": false,
             "is_power": false,
             "name": "",
