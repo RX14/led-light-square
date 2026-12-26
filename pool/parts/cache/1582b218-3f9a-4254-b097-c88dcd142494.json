@@ -1,12 +1,12 @@
 {
     "MPN": [
         false,
-        "2N7002"
+        "DMN62D0UW"
     ],
     "base": "bc4a2e05-f398-41ec-bf5b-112248834174",
     "datasheet": [
         false,
-        "https://api.shikues.com/pdf/2N7002.pdf"
+        "https://www.diodes.com/datasheet/download/DMN62D0UW.pdf"
     ],
     "description": [
         false,
@@ -16,13 +16,17 @@
     "inherit_tags": false,
     "manufacturer": [
         false,
-        "Shikues"
+        "Diodes Incorporated"
     ],
-    "model": "00000000-0000-0000-0000-000000000000",
+    "model": "1ebac498-5423-42dc-90a6-7ad333585f6a",
+    "orderable_MPNs": {
+        "53cc0d51-7cf8-4be1-86db-f49e3f514aff": "DMN62D0UW-7",
+        "f49dfd9d-ecd7-49e3-9790-2a4db2886180": "DMN62D0UW-13"
+    },
     "parametric": {},
     "tags": [],
     "type": "part",
-    "uuid": "5acb58e3-d98f-4db4-bf2d-2e3d2be9fbcb",
+    "uuid": "1582b218-3f9a-4254-b097-c88dcd142494",
     "value": [
         true,
         "base SOT-23 N-channel MOSFET"

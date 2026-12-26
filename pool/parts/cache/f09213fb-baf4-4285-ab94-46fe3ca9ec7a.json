@@ -1,7 +1,7 @@
 {
     "MPN": [
         false,
-        "RC0603"
+        "RC0603 base"
     ],
     "base": "cbeda48c-7fb0-4cfb-a4de-d9672e8cc190",
     "datasheet": [
@@ -10,15 +10,20 @@
     ],
     "description": [
         false,
-        "General Purpose Chip resistor"
+        "Standard Thick Film Chip Resistor, 0603"
     ],
+    "flags": {
+        "base_part": "set",
+        "exclude_bom": "clear",
+        "exclude_pnp": "clear"
+    },
     "inherit_model": true,
     "inherit_tags": true,
     "manufacturer": [
         false,
         "Yageo"
     ],
-    "model": "f8970bd0-16a6-4a76-a33d-29e3cf90086a",
+    "model": "96c366ee-a963-41a0-9cc8-54c646979695",
     "parametric": {},
     "tags": [],
     "type": "part",
@@ -26,5 +31,6 @@
     "value": [
         true,
         "base 0603 resistor"
-    ]
+    ],
+    "version": 1
 }
