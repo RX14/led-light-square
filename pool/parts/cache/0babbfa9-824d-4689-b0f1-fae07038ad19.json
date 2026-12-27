@@ -23,11 +23,11 @@
     "pad_map": {
         "5464b95d-8b39-4a64-a57e-7888bb411d05": {
             "gate": "c8168f99-a1ca-4d98-bbb7-066f8cad2346",
-            "pin": "3c305ca9-14d3-40b4-a365-8938959c043e"
+            "pin": "f3a0ce45-6d5e-453b-9649-33baf57cc7b7"
         },
         "b7a6aa48-4042-4238-92e1-29792ac8c7ae": {
             "gate": "c8168f99-a1ca-4d98-bbb7-066f8cad2346",
-            "pin": "f3a0ce45-6d5e-453b-9649-33baf57cc7b7"
+            "pin": "3c305ca9-14d3-40b4-a365-8938959c043e"
         }
     },
     "parametric": {},
