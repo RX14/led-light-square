@@ -1,0 +1,30 @@
+{
+    "MPN": [
+        false,
+        "SK16"
+    ],
+    "base": "e6aa2020-1559-4b66-aa74-f029c90de4bd",
+    "datasheet": [
+        false,
+        "https://diotec.com/request/datasheet/sk12.pdf"
+    ],
+    "description": [
+        false,
+        "Schottky Diode 1A, 60 Vrrm, 48Vdc, 0.7 Vf"
+    ],
+    "inherit_model": true,
+    "inherit_tags": true,
+    "manufacturer": [
+        false,
+        "Diotec"
+    ],
+    "model": "9191c081-b934-4c52-be70-c15d3f276956",
+    "parametric": {},
+    "tags": [],
+    "type": "part",
+    "uuid": "1b6429f7-3350-4310-a7f9-256677ffc0d7",
+    "value": [
+        true,
+        "base SMA schottky diode"
+    ]
+}

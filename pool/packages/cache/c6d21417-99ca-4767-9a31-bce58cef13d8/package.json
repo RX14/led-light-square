@@ -1,0 +1,449 @@
+{
+    "arcs": {},
+    "default_model": "00000000-0000-0000-0000-000000000000",
+    "dimensions": {},
+    "grid_settings": {
+        "current": {
+            "mode": "square",
+            "name": "",
+            "origin": [
+                0,
+                0
+            ],
+            "spacing_rect": [
+                1000000,
+                1000000
+            ],
+            "spacing_square": 100000
+        },
+        "grids": {}
+    },
+    "junctions": {
+        "10e18978-9142-47ef-bb24-aafaa106873e": {
+            "position": [
+                -5425000,
+                -4263909
+            ]
+        },
+        "32c75fb7-d3e3-497a-ac00-053e6ab0a4fa": {
+            "position": [
+                5425000,
+                5425000
+            ]
+        },
+        "3c291f7f-78aa-48f6-9286-da42fb0abb46": {
+            "position": [
+                5425000,
+                5425000
+            ]
+        },
+        "5a29ddc7-ecc8-41cb-8ae9-c27e764db45e": {
+            "position": [
+                -5425000,
+                1325001
+            ]
+        },
+        "68880d3d-05fa-4ff7-bec1-c32b690f2d5f": {
+            "position": [
+                5425000,
+                -1325001
+            ]
+        },
+        "6b751e30-408c-4ac2-83a5-e843e8a5883f": {
+            "position": [
+                -5425000,
+                4263909
+            ]
+        },
+        "837dbe9a-2c3e-455d-a3a9-418768c8dc53": {
+            "position": [
+                5425000,
+                -5425000
+            ]
+        },
+        "927013ea-7c03-4bb6-a3e9-e19105cd744d": {
+            "position": [
+                -4263909,
+                5425000
+            ]
+        },
+        "a01d4faf-3d98-4358-b011-997fd6d997dc": {
+            "position": [
+                -5425000,
+                -1325001
+            ]
+        },
+        "e45e198d-9580-4cfe-a751-e1c6cd55d770": {
+            "position": [
+                5425000,
+                1325001
+            ]
+        },
+        "e46eac7d-f110-4202-bf58-7aaa3615a249": {
+            "position": [
+                -4263909,
+                -5425000
+            ]
+        }
+    },
+    "keepouts": {},
+    "lines": {
+        "0127129f-8684-4bab-b24c-c408b2737a68": {
+            "from": "837dbe9a-2c3e-455d-a3a9-418768c8dc53",
+            "layer": 20,
+            "to": "68880d3d-05fa-4ff7-bec1-c32b690f2d5f",
+            "width": 150000
+        },
+        "1ad67997-2ec6-4b48-be85-18e98eccf538": {
+            "from": "3c291f7f-78aa-48f6-9286-da42fb0abb46",
+            "layer": 20,
+            "to": "927013ea-7c03-4bb6-a3e9-e19105cd744d",
+            "width": 150000
+        },
+        "1f948bbe-6eb2-4180-96fc-3957c394b2c0": {
+            "from": "e46eac7d-f110-4202-bf58-7aaa3615a249",
+            "layer": 20,
+            "to": "837dbe9a-2c3e-455d-a3a9-418768c8dc53",
+            "width": 150000
+        },
+        "89122dfd-76ff-46e8-95ca-4270dcfb394c": {
+            "from": "e45e198d-9580-4cfe-a751-e1c6cd55d770",
+            "layer": 20,
+            "to": "32c75fb7-d3e3-497a-ac00-053e6ab0a4fa",
+            "width": 150000
+        },
+        "a71d8a19-1a3a-4a24-bb00-b6782de95139": {
+            "from": "10e18978-9142-47ef-bb24-aafaa106873e",
+            "layer": 20,
+            "to": "e46eac7d-f110-4202-bf58-7aaa3615a249",
+            "width": 150000
+        },
+        "b5e3c906-9824-4b67-b63e-a5f38f8519d6": {
+            "from": "6b751e30-408c-4ac2-83a5-e843e8a5883f",
+            "layer": 20,
+            "to": "5a29ddc7-ecc8-41cb-8ae9-c27e764db45e",
+            "width": 150000
+        },
+        "b922ceb8-86c8-4ea1-801e-6c3b2f6a94ec": {
+            "from": "927013ea-7c03-4bb6-a3e9-e19105cd744d",
+            "layer": 20,
+            "to": "6b751e30-408c-4ac2-83a5-e843e8a5883f",
+            "width": 150000
+        },
+        "cb1a53c1-ac14-4935-ab8d-f7d0d2b33879": {
+            "from": "a01d4faf-3d98-4358-b011-997fd6d997dc",
+            "layer": 20,
+            "to": "10e18978-9142-47ef-bb24-aafaa106873e",
+            "width": 150000
+        }
+    },
+    "manufacturer": "",
+    "models": {},
+    "name": "Capacitor, SMT Canister, 10x10.2 mm",
+    "pads": {
+        "9ce29178-a953-44d4-aefe-58c7a16a4c64": {
+            "name": "2",
+            "padstack": "8e762581-e1b1-4fb4-81d3-7f8a1cabb97f",
+            "parameter_set": {
+                "corner_radius": 250000,
+                "pad_height": 2100000,
+                "pad_width": 4600000
+            },
+            "placement": {
+                "angle": 0,
+                "mirror": false,
+                "shift": [
+                    4400000,
+                    0
+                ]
+            }
+        },
+        "bf007a85-cc3c-4d61-acdb-77a54aa7d188": {
+            "name": "1",
+            "padstack": "8e762581-e1b1-4fb4-81d3-7f8a1cabb97f",
+            "parameter_set": {
+                "corner_radius": 250000,
+                "pad_height": 2100000,
+                "pad_width": 4600000
+            },
+            "placement": {
+                "angle": 0,
+                "mirror": false,
+                "shift": [
+                    -4400000,
+                    0
+                ]
+            }
+        }
+    },
+    "parameter_program": "13.400mm 10.300mm\nget-parameter [ courtyard_expansion ]\n2 * +xy\nset-polygon [ courtyard rectangle 0.000mm 0.000mm ]",
+    "parameter_set": {
+        "courtyard_expansion": 250000
+    },
+    "polygons": {
+        "153dc67a-f6d2-423d-96bc-ea88c045ee6a": {
+            "layer": 40,
+            "parameter_class": "",
+            "vertices": [
+                {
+                    "arc_center": [
+                        0,
+                        0
+                    ],
+                    "arc_reverse": false,
+                    "position": [
+                        -5150000,
+                        4150000
+                    ],
+                    "type": "line"
+                },
+                {
+                    "arc_center": [
+                        0,
+                        0
+                    ],
+                    "arc_reverse": false,
+                    "position": [
+                        -4150000,
+                        5150000
+                    ],
+                    "type": "line"
+                },
+                {
+                    "arc_center": [
+                        0,
+                        0
+                    ],
+                    "arc_reverse": false,
+                    "position": [
+                        5150000,
+                        5150000
+                    ],
+                    "type": "line"
+                },
+                {
+                    "arc_center": [
+                        0,
+                        0
+                    ],
+                    "arc_reverse": false,
+                    "position": [
+                        5150000,
+                        -5150000
+                    ],
+                    "type": "line"
+                },
+                {
+                    "arc_center": [
+                        0,
+                        0
+                    ],
+                    "arc_reverse": false,
+                    "position": [
+                        -4150000,
+                        -5150000
+                    ],
+                    "type": "line"
+                },
+                {
+                    "arc_center": [
+                        0,
+                        0
+                    ],
+                    "arc_reverse": false,
+                    "position": [
+                        -5150000,
+                        -4150000
+                    ],
+                    "type": "line"
+                }
+            ]
+        },
+        "c9f530d5-1fbe-4682-b7e8-c8bb8c8470bd": {
+            "layer": 50,
+            "parameter_class": "",
+            "vertices": [
+                {
+                    "arc_center": [
+                        0,
+                        0
+                    ],
+                    "arc_reverse": false,
+                    "position": [
+                        -5150000,
+                        4150000
+                    ],
+                    "type": "line"
+                },
+                {
+                    "arc_center": [
+                        0,
+                        0
+                    ],
+                    "arc_reverse": false,
+                    "position": [
+                        -4150000,
+                        5150000
+                    ],
+                    "type": "line"
+                },
+                {
+                    "arc_center": [
+                        0,
+                        0
+                    ],
+                    "arc_reverse": false,
+                    "position": [
+                        5150000,
+                        5150000
+                    ],
+                    "type": "line"
+                },
+                {
+                    "arc_center": [
+                        0,
+                        0
+                    ],
+                    "arc_reverse": false,
+                    "position": [
+                        5150000,
+                        -5150000
+                    ],
+                    "type": "line"
+                },
+                {
+                    "arc_center": [
+                        0,
+                        0
+                    ],
+                    "arc_reverse": false,
+                    "position": [
+                        -4150000,
+                        -5150000
+                    ],
+                    "type": "line"
+                },
+                {
+                    "arc_center": [
+                        0,
+                        0
+                    ],
+                    "arc_reverse": false,
+                    "position": [
+                        -5150000,
+                        -4150000
+                    ],
+                    "type": "line"
+                }
+            ]
+        },
+        "e7e223fc-9ab1-4a10-a164-5a827e2c3ef1": {
+            "layer": 60,
+            "parameter_class": "courtyard",
+            "vertices": [
+                {
+                    "arc_center": [
+                        0,
+                        0
+                    ],
+                    "arc_reverse": false,
+                    "position": [
+                        -6950000,
+                        -5400000
+                    ],
+                    "type": "line"
+                },
+                {
+                    "arc_center": [
+                        0,
+                        0
+                    ],
+                    "arc_reverse": false,
+                    "position": [
+                        -6950000,
+                        5400000
+                    ],
+                    "type": "line"
+                },
+                {
+                    "arc_center": [
+                        0,
+                        0
+                    ],
+                    "arc_reverse": false,
+                    "position": [
+                        6950000,
+                        5400000
+                    ],
+                    "type": "line"
+                },
+                {
+                    "arc_center": [
+                        0,
+                        0
+                    ],
+                    "arc_reverse": false,
+                    "position": [
+                        6950000,
+                        -5400000
+                    ],
+                    "type": "line"
+                }
+            ]
+        }
+    },
+    "rules": {
+        "clearance_package": {
+            "clearance_silkscreen_cu": 200000,
+            "clearance_silkscreen_pkg": 200000,
+            "enabled": true,
+            "order": -1
+        },
+        "package_checks": {
+            "enabled": true,
+            "order": -1
+        }
+    },
+    "tags": [
+        "capacitor",
+        "electrolytic"
+    ],
+    "texts": {
+        "b1adc2ce-a314-40bb-8561-6f6082ce5b0b": {
+            "font": "simplex",
+            "from_smash": false,
+            "layer": 20,
+            "origin": "center",
+            "placement": {
+                "angle": 0,
+                "mirror": true,
+                "shift": [
+                    5100000,
+                    6400000
+                ]
+            },
+            "size": 1000000,
+            "text": "$RD",
+            "width": 150000
+        },
+        "ef2c304d-ad63-47d9-ba93-7a6a43692100": {
+            "font": "simplex",
+            "from_smash": false,
+            "layer": 50,
+            "origin": "center",
+            "placement": {
+                "angle": 0,
+                "mirror": false,
+                "shift": [
+                    -4900000,
+                    0
+                ]
+            },
+            "size": 2000000,
+            "text": "$RD",
+            "width": 0
+        }
+    },
+    "type": "package",
+    "uuid": "c6d21417-99ca-4767-9a31-bce58cef13d8"
+}
