@@ -5574,13 +5574,13 @@
                 },
                 "0393b941-8be5-4f7b-ad5e-59121c2f405d": {
                     "position": [
-                        101250000,
+                        112500000,
                         116250000
                     ]
                 },
                 "098a3398-cff4-4b98-aad3-a973e47f9afa": {
                     "position": [
-                        121250000,
+                        132500000,
                         130000000
                     ]
                 },
@@ -5664,13 +5664,13 @@
                 },
                 "25fc910c-8102-49b5-a887-db4cbc0d1876": {
                     "position": [
-                        205000000,
+                        216250000,
                         108750000
                     ]
                 },
                 "26bff2ac-ce6b-402c-96a2-245f001c67e5": {
                     "position": [
-                        280000000,
+                        291250000,
                         130000000
                     ]
                 },
@@ -5706,7 +5706,7 @@
                 },
                 "33ecae04-4e3d-4ae4-8cd3-0d7c52ea4b9d": {
                     "position": [
-                        188750000,
+                        200000000,
                         101250000
                     ]
                 },
@@ -5748,13 +5748,13 @@
                 },
                 "3c06f38c-a815-4bc2-b503-a44e010faaad": {
                     "position": [
-                        101250000,
+                        112500000,
                         30000000
                     ]
                 },
                 "3c378efe-e7e9-4d2d-a6cb-1c8421104a50": {
                     "position": [
-                        101250000,
+                        112500000,
                         82500000
                     ]
                 },
@@ -5768,6 +5768,12 @@
                     "position": [
                         20000000,
                         160000000
+                    ]
+                },
+                "3c8da397-9788-4658-a534-0efae9c25035": {
+                    "position": [
+                        85000000,
+                        57500000
                     ]
                 },
                 "3cf4c485-3e3f-4261-9ffb-6740cc40f228": {
@@ -5844,7 +5850,7 @@
                 },
                 "519365b6-2112-4100-ba11-78157f4b13be": {
                     "position": [
-                        205000000,
+                        216250000,
                         96250000
                     ]
                 },
@@ -5862,7 +5868,7 @@
                 },
                 "5643e799-8052-4e3c-b606-93a0c462ffc6": {
                     "position": [
-                        83750000,
+                        101250000,
                         95000000
                     ]
                 },
@@ -5886,13 +5892,13 @@
                 },
                 "599178e2-ed3f-4959-9794-24572ca5850c": {
                     "position": [
-                        235000000,
+                        246250000,
                         101250000
                     ]
                 },
                 "5b2099f9-50a8-4d58-ac86-a87462ec9b0f": {
                     "position": [
-                        83750000,
+                        101250000,
                         42500000
                     ]
                 },
@@ -5940,7 +5946,7 @@
                 },
                 "6833c689-c1b7-499a-9d7f-213c2fff8446": {
                     "position": [
-                        251250000,
+                        262500000,
                         108750000
                     ]
                 },
@@ -5970,7 +5976,7 @@
                 },
                 "708eed5e-bbdd-4b59-98aa-5cd1411e7d35": {
                     "position": [
-                        83750000,
+                        101250000,
                         52500000
                     ]
                 },
@@ -6000,7 +6006,7 @@
                 },
                 "7892dd30-218b-4c1e-b69b-9d4c9c68f419": {
                     "position": [
-                        95000000,
+                        106250000,
                         57500000
                     ]
                 },
@@ -6042,7 +6048,7 @@
                 },
                 "84b52758-45fd-40eb-bca0-d3fe3fd27e68": {
                     "position": [
-                        118750000,
+                        130000000,
                         130000000
                     ]
                 },
@@ -6088,9 +6094,15 @@
                         145000000
                     ]
                 },
+                "8bda4a34-6f57-484d-9226-04f8250cffb8": {
+                    "position": [
+                        85000000,
+                        110000000
+                    ]
+                },
                 "8f596a91-4812-49d3-a31b-ff5258c8e8eb": {
                     "position": [
-                        118750000,
+                        130000000,
                         25000000
                     ]
                 },
@@ -6156,7 +6168,7 @@
                 },
                 "9b0008e6-f894-4ef1-b8d4-d7d6bed7d084": {
                     "position": [
-                        251250000,
+                        262500000,
                         96250000
                     ]
                 },
@@ -6186,13 +6198,13 @@
                 },
                 "9fee3657-deb0-4c83-be93-d719f658f856": {
                     "position": [
-                        83750000,
+                        101250000,
                         105000000
                     ]
                 },
                 "a0ec3428-617b-4d4a-a2b7-69b7e349c818": {
                     "position": [
-                        121250000,
+                        132500000,
                         90000000
                     ]
                 },
@@ -6220,9 +6232,15 @@
                         140000000
                     ]
                 },
+                "ab97aa3a-51a2-4388-98d4-50a51b3e8bf7": {
+                    "position": [
+                        85000000,
+                        45000000
+                    ]
+                },
                 "aba45b8c-5b34-4b29-8b33-a75e25229857": {
                     "position": [
-                        280000000,
+                        291250000,
                         90000000
                     ]
                 },
@@ -6258,7 +6276,7 @@
                 },
                 "b3d0e27f-e29e-48d1-af42-ea5169e7ec84": {
                     "position": [
-                        95000000,
+                        106250000,
                         110000000
                     ]
                 },
@@ -6318,8 +6336,14 @@
                 },
                 "c2924159-bbfc-4e58-802b-0965aa7d16b0": {
                     "position": [
-                        101250000,
+                        112500000,
                         95000000
+                    ]
+                },
+                "c43fe95d-12b4-4e4c-9e27-3e84cd69d9af": {
+                    "position": [
+                        85000000,
+                        97500000
                     ]
                 },
                 "c47f17f3-e2cf-4eb1-ab12-7a0664d82327": {
@@ -6342,7 +6366,7 @@
                 },
                 "ca93a278-d430-469e-94a1-69328d473d74": {
                     "position": [
-                        160000000,
+                        171250000,
                         108750000
                     ]
                 },
@@ -6384,7 +6408,7 @@
                 },
                 "d27a8b67-4250-4823-980a-cbbff5346418": {
                     "position": [
-                        160000000,
+                        171250000,
                         96250000
                     ]
                 },
@@ -6414,7 +6438,7 @@
                 },
                 "dadaa13e-0c15-46c2-8770-affeb8fcba50": {
                     "position": [
-                        101250000,
+                        112500000,
                         63750000
                     ]
                 },
@@ -6474,7 +6498,7 @@
                 },
                 "e9dada57-141c-4eaa-b78a-56573259b42b": {
                     "position": [
-                        101250000,
+                        112500000,
                         42500000
                     ]
                 },
@@ -6522,7 +6546,7 @@
                 },
                 "f69119c2-b6e6-467a-ad01-b8aa95ecf97d": {
                     "position": [
-                        135000000,
+                        146250000,
                         101250000
                     ]
                 },
@@ -7209,6 +7233,20 @@
                         "port": null
                     }
                 },
+                "0de09636-2474-4b85-8db2-a1a7b6a53519": {
+                    "from": {
+                        "bus_ripper": null,
+                        "junc": null,
+                        "pin": "c53fdba5-70cc-40f6-98eb-eb9ff3cd1ced/6a44037c-65e2-4876-9359-42890048841d",
+                        "port": null
+                    },
+                    "to": {
+                        "bus_ripper": null,
+                        "junc": "3c8da397-9788-4658-a534-0efae9c25035",
+                        "pin": null,
+                        "port": null
+                    }
+                },
                 "0f10dfd7-221e-4b23-8807-c41777270884": {
                     "from": {
                         "bus_ripper": null,
@@ -7430,6 +7468,20 @@
                         "bus_ripper": null,
                         "junc": "4501623a-4358-4006-9c58-cf77eba10219",
                         "pin": null,
+                        "port": null
+                    }
+                },
+                "2586aeb3-9953-4c8a-bdc8-a14f659ef328": {
+                    "from": {
+                        "bus_ripper": null,
+                        "junc": "ab97aa3a-51a2-4388-98d4-50a51b3e8bf7",
+                        "pin": null,
+                        "port": null
+                    },
+                    "to": {
+                        "bus_ripper": null,
+                        "junc": null,
+                        "pin": "c53fdba5-70cc-40f6-98eb-eb9ff3cd1ced/dda0ec99-5d70-4fbe-a8db-897542e7554e",
                         "port": null
                     }
                 },
@@ -7727,6 +7779,20 @@
                         "port": null
                     }
                 },
+                "44cdc1f8-1761-4c26-9e75-f367ed73c3ea": {
+                    "from": {
+                        "bus_ripper": null,
+                        "junc": null,
+                        "pin": "a6cdf47b-80a9-4e32-b5f6-b6d16f311108/6a44037c-65e2-4876-9359-42890048841d",
+                        "port": null
+                    },
+                    "to": {
+                        "bus_ripper": null,
+                        "junc": "8bda4a34-6f57-484d-9226-04f8250cffb8",
+                        "pin": null,
+                        "port": null
+                    }
+                },
                 "49538aaa-1172-4fbe-b704-cdd0b44f6925": {
                     "from": {
                         "bus_ripper": null,
@@ -7932,8 +7998,8 @@
                     },
                     "to": {
                         "bus_ripper": null,
-                        "junc": null,
-                        "pin": "e59f59e0-cf32-42bd-a761-0609039cc432/dda0ec99-5d70-4fbe-a8db-897542e7554e",
+                        "junc": "8bda4a34-6f57-484d-9226-04f8250cffb8",
+                        "pin": null,
                         "port": null
                     }
                 },
@@ -7990,6 +8056,20 @@
                         "bus_ripper": null,
                         "junc": null,
                         "pin": "7df71272-dcf0-4839-bb2e-2af4a8648b9d/dda0ec99-5d70-4fbe-a8db-897542e7554e",
+                        "port": null
+                    }
+                },
+                "6bab9167-5cf6-47dd-b862-99ea6b6e8275": {
+                    "from": {
+                        "bus_ripper": null,
+                        "junc": "3c8da397-9788-4658-a534-0efae9c25035",
+                        "pin": null,
+                        "port": null
+                    },
+                    "to": {
+                        "bus_ripper": null,
+                        "junc": null,
+                        "pin": "f1c4a728-159b-4941-a48a-7cc7681eba5b/dda0ec99-5d70-4fbe-a8db-897542e7554e",
                         "port": null
                     }
                 },
@@ -8315,6 +8395,20 @@
                         "port": null
                     }
                 },
+                "852b578a-ee77-4d6a-809b-a6aeae92d398": {
+                    "from": {
+                        "bus_ripper": null,
+                        "junc": "8bda4a34-6f57-484d-9226-04f8250cffb8",
+                        "pin": null,
+                        "port": null
+                    },
+                    "to": {
+                        "bus_ripper": null,
+                        "junc": null,
+                        "pin": "e59f59e0-cf32-42bd-a761-0609039cc432/dda0ec99-5d70-4fbe-a8db-897542e7554e",
+                        "port": null
+                    }
+                },
                 "88d30711-eec3-4b77-8198-6eaa2593f02b": {
                     "from": {
                         "bus_ripper": null,
@@ -8437,6 +8531,20 @@
                     "to": {
                         "bus_ripper": null,
                         "junc": "35219072-464d-45e4-9a4b-f5312ad2bd90",
+                        "pin": null,
+                        "port": null
+                    }
+                },
+                "93ff480a-b17b-4d01-a4bc-9086af9f77f8": {
+                    "from": {
+                        "bus_ripper": null,
+                        "junc": null,
+                        "pin": "a6cdf47b-80a9-4e32-b5f6-b6d16f311108/dda0ec99-5d70-4fbe-a8db-897542e7554e",
+                        "port": null
+                    },
+                    "to": {
+                        "bus_ripper": null,
+                        "junc": "c43fe95d-12b4-4e4c-9e27-3e84cd69d9af",
                         "pin": null,
                         "port": null
                     }
@@ -8968,8 +9076,8 @@
                     },
                     "to": {
                         "bus_ripper": null,
-                        "junc": null,
-                        "pin": "f1c4a728-159b-4941-a48a-7cc7681eba5b/dda0ec99-5d70-4fbe-a8db-897542e7554e",
+                        "junc": "3c8da397-9788-4658-a534-0efae9c25035",
+                        "pin": null,
                         "port": null
                     }
                 },
@@ -9325,6 +9433,12 @@
                 }
             },
             "power_symbols": {
+                "0210030a-b1b7-487d-8b15-0b749a5a141b": {
+                    "junction": "ab97aa3a-51a2-4388-98d4-50a51b3e8bf7",
+                    "mirror": true,
+                    "net": "4961a928-b8c9-4c93-b292-d71ee821021e",
+                    "orientation": "down"
+                },
                 "05e46d14-e182-4460-964a-28f463dda66f": {
                     "junction": "9a60bccd-616f-46df-8795-9d088bda362f",
                     "mirror": false,
@@ -9372,6 +9486,12 @@
                     "mirror": false,
                     "net": "0e6927ca-348b-46ac-8e65-974ad689aee8",
                     "orientation": "up"
+                },
+                "368e3599-f4ec-49d8-9b11-be383c25ab1b": {
+                    "junction": "c43fe95d-12b4-4e4c-9e27-3e84cd69d9af",
+                    "mirror": true,
+                    "net": "4961a928-b8c9-4c93-b292-d71ee821021e",
+                    "orientation": "down"
                 },
                 "3c846387-d1d7-4235-ab68-538f10c8a11b": {
                     "junction": "4203c790-25a2-4f80-ae9e-5f090be11670",
@@ -9680,7 +9800,7 @@
                         "angle": 0,
                         "mirror": false,
                         "shift": [
-                            202500000,
+                            213750000,
                             102500000
                         ]
                     },
@@ -9912,7 +10032,7 @@
                         "angle": 0,
                         "mirror": false,
                         "shift": [
-                            98750000,
+                            110000000,
                             57500000
                         ]
                     },
@@ -10049,7 +10169,7 @@
                         "angle": 16384,
                         "mirror": true,
                         "shift": [
-                            83750000,
+                            101250000,
                             47500000
                         ]
                     },
@@ -10107,7 +10227,7 @@
                         "angle": 16384,
                         "mirror": true,
                         "shift": [
-                            83750000,
+                            101250000,
                             100000000
                         ]
                     },
@@ -10249,6 +10369,26 @@
                     "symbol": "d128f534-1a9a-4174-9a59-d97eeb66a95e",
                     "texts": []
                 },
+                "a6cdf47b-80a9-4e32-b5f6-b6d16f311108": {
+                    "component": "99f6ed2f-aaac-4e67-923f-a906af0f5709",
+                    "custom_value": "12.7 kΩ",
+                    "display_all_pads": false,
+                    "display_directions": false,
+                    "expand": 0,
+                    "gate": "48af78e5-730e-44eb-977a-cf188e4fcb39",
+                    "pin_display_mode": "selected_only",
+                    "placement": {
+                        "angle": 49152,
+                        "mirror": false,
+                        "shift": [
+                            85000000,
+                            102500000
+                        ]
+                    },
+                    "smashed": false,
+                    "symbol": "e2cde69b-9fa7-4332-ba8f-7e5b3ee8ad73",
+                    "texts": []
+                },
                 "a769e821-4b6b-4bcc-ab7c-5605977de261": {
                     "component": "4c088e40-9b78-4e5b-ab0b-49b026136cab",
                     "display_all_pads": false,
@@ -10280,7 +10420,7 @@
                         "angle": 49152,
                         "mirror": true,
                         "shift": [
-                            101250000,
+                            112500000,
                             37500000
                         ]
                     },
@@ -10375,7 +10515,7 @@
                         "angle": 0,
                         "mirror": false,
                         "shift": [
-                            193750000,
+                            205000000,
                             101250000
                         ]
                     },
@@ -10433,7 +10573,7 @@
                         "angle": 0,
                         "mirror": false,
                         "shift": [
-                            248750000,
+                            260000000,
                             102500000
                         ]
                     },
@@ -10460,6 +10600,26 @@
                     "symbol": "e2cde69b-9fa7-4332-ba8f-7e5b3ee8ad73",
                     "texts": []
                 },
+                "c53fdba5-70cc-40f6-98eb-eb9ff3cd1ced": {
+                    "component": "f8699381-f4d4-4cc7-85a5-4afd24626b84",
+                    "custom_value": "12.7 kΩ",
+                    "display_all_pads": false,
+                    "display_directions": false,
+                    "expand": 0,
+                    "gate": "48af78e5-730e-44eb-977a-cf188e4fcb39",
+                    "pin_display_mode": "selected_only",
+                    "placement": {
+                        "angle": 49152,
+                        "mirror": false,
+                        "shift": [
+                            85000000,
+                            50000000
+                        ]
+                    },
+                    "smashed": false,
+                    "symbol": "e2cde69b-9fa7-4332-ba8f-7e5b3ee8ad73",
+                    "texts": []
+                },
                 "c7863b5f-5b4f-46cf-a942-d42c730cd9b2": {
                     "component": "2482f90e-f8f3-481d-9ee5-7edbf20f9c37",
                     "custom_value": "Vds > 50 V\nI > 300 mA\nRds(on) @ 3.3 V < 3 Ω",
@@ -10472,7 +10632,7 @@
                         "angle": 0,
                         "mirror": false,
                         "shift": [
-                            157500000,
+                            168750000,
                             102500000
                         ]
                     },
@@ -10586,7 +10746,7 @@
                         "angle": 0,
                         "mirror": false,
                         "shift": [
-                            140000000,
+                            151250000,
                             101250000
                         ]
                     },
@@ -10625,7 +10785,7 @@
                         "angle": 49152,
                         "mirror": true,
                         "shift": [
-                            101250000,
+                            112500000,
                             90000000
                         ]
                     },
@@ -10663,7 +10823,7 @@
                         "angle": 0,
                         "mirror": false,
                         "shift": [
-                            90000000,
+                            77500000,
                             110000000
                         ]
                     },
@@ -10683,7 +10843,7 @@
                         "angle": 0,
                         "mirror": false,
                         "shift": [
-                            98750000,
+                            110000000,
                             110000000
                         ]
                     },
@@ -10702,7 +10862,7 @@
                         "angle": 0,
                         "mirror": false,
                         "shift": [
-                            148750000,
+                            160000000,
                             101250000
                         ]
                     },
@@ -10740,7 +10900,7 @@
                         "angle": 0,
                         "mirror": false,
                         "shift": [
-                            90000000,
+                            77500000,
                             57500000
                         ]
                     },
@@ -10759,7 +10919,7 @@
                         "angle": 0,
                         "mirror": false,
                         "shift": [
-                            240000000,
+                            251250000,
                             101250000
                         ]
                     },
@@ -10832,7 +10992,7 @@
                         "angle": 0,
                         "mirror": false,
                         "shift": [
-                            122500000,
+                            133750000,
                             127500000
                         ]
                     },
@@ -10849,7 +11009,7 @@
                         "angle": 0,
                         "mirror": true,
                         "shift": [
-                            97500000,
+                            110000000,
                             41250000
                         ]
                     },
@@ -10866,7 +11026,7 @@
                         "angle": 0,
                         "mirror": true,
                         "shift": [
-                            97500000,
+                            110000000,
                             93750000
                         ]
                     },
