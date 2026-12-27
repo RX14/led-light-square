@@ -1,15 +1,15 @@
 {
     "MPN": [
         false,
-        "A788MN107M1JLAS018"
+        "A768KE276M1JLAE054"
     ],
     "datasheet": [
         false,
-        "https://yageogroup.com/content/datasheet/asset/file/KEM_A4145_A788"
+        "https://content.kemet.com/datasheets/KEM_A4088_A768.pdf"
     ],
     "description": [
         false,
-        "Hybrid Aluminum Polymer Capacitor, 100 µF, 63 V, 4000hr @ 135 °C, AEC-Q100"
+        "Solid Aluminium Polymer Capacitor, 27 µF, 63 V, 2000hr @ 125 °C"
     ],
     "entity": "b0c2b8f8-aecf-4873-9458-c06eee2f7a00",
     "inherit_model": true,
@@ -19,13 +19,13 @@
         "KEMET"
     ],
     "model": "00000000-0000-0000-0000-000000000000",
-    "package": "c6d21417-99ca-4767-9a31-bce58cef13d8",
+    "package": "64af55a2-d42c-41ef-93a9-52a6c6e37939",
     "pad_map": {
-        "9ce29178-a953-44d4-aefe-58c7a16a4c64": {
+        "0432f758-67db-4c20-a2de-0ce69a1d273a": {
             "gate": "23766b63-6ffc-4831-baee-ba1635a735b3",
             "pin": "bb8460b5-34e6-41b0-9a9f-10eed3a3d8d6"
         },
-        "bf007a85-cc3c-4d61-acdb-77a54aa7d188": {
+        "fae1226f-c9a0-4951-9da0-501c6b0b0ff9": {
             "gate": "23766b63-6ffc-4831-baee-ba1635a735b3",
             "pin": "1e7cd34f-86db-4b34-9e0b-c276756301ab"
         }
@@ -34,14 +34,14 @@
         "table": "capacitors",
         "tolerance": "20",
         "type": "Electrolytic",
-        "value": "0.0001",
+        "value": "2.7e-05",
         "wvdc": "63"
     },
     "tags": [],
     "type": "part",
-    "uuid": "75dcf074-73bb-4129-a99f-1929b38a983c",
+    "uuid": "b353ed31-441d-40f3-9fac-dd27d8883acd",
     "value": [
         false,
-        "100 µF"
+        "27 µF"
     ]
 }

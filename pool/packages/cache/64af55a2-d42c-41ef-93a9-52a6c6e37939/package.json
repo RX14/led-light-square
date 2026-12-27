@@ -19,247 +19,169 @@
         "grids": {}
     },
     "junctions": {
-        "10e18978-9142-47ef-bb24-aafaa106873e": {
+        "1c4c6b79-c141-40b9-8f9d-404db5096fed": {
             "position": [
-                -5425000,
-                -4263909
+                -4425000,
+                3263909
             ]
         },
-        "32c75fb7-d3e3-497a-ac00-053e6ab0a4fa": {
+        "5089f7fc-ea94-4b7d-83c2-6a31445d36f1": {
             "position": [
-                5425000,
-                5425000
+                -3263909,
+                4425000
             ]
         },
-        "3c291f7f-78aa-48f6-9286-da42fb0abb46": {
+        "5ed08565-57c9-46bb-bc4f-7cd8c46b5100": {
             "position": [
-                5425000,
-                5425000
+                -3263909,
+                -4425000
             ]
         },
-        "5a29ddc7-ecc8-41cb-8ae9-c27e764db45e": {
+        "76190a82-6f46-4385-9387-e3a12eb264b5": {
             "position": [
-                -5425000,
-                1325001
+                4425000,
+                -1525001
             ]
         },
-        "68880d3d-05fa-4ff7-bec1-c32b690f2d5f": {
+        "7a02c05b-696a-4436-b180-1de2e2a6d9e8": {
             "position": [
-                5425000,
-                -1325001
+                -4425000,
+                -1525001
             ]
         },
-        "6b751e30-408c-4ac2-83a5-e843e8a5883f": {
+        "8cc93316-e1e8-43c9-a57a-97516613e360": {
             "position": [
-                -5425000,
-                4263909
+                4425000,
+                4425000
             ]
         },
-        "837dbe9a-2c3e-455d-a3a9-418768c8dc53": {
+        "9d7c4ab2-0126-49b1-93d7-684614ac3efa": {
             "position": [
-                5425000,
-                -5425000
+                4425000,
+                -4425000
             ]
         },
-        "927013ea-7c03-4bb6-a3e9-e19105cd744d": {
+        "9f553c3e-2155-4ba0-82b4-286cc8231c55": {
             "position": [
-                -4263909,
-                5425000
+                -4425000,
+                -3263909
             ]
         },
-        "a01d4faf-3d98-4358-b011-997fd6d997dc": {
+        "a3c5954d-b588-4248-872d-645275fad4e9": {
             "position": [
-                -5425000,
-                -1325001
+                4425000,
+                1525001
             ]
         },
-        "e45e198d-9580-4cfe-a751-e1c6cd55d770": {
+        "be3cdc23-14ff-4671-9308-c68e66087097": {
             "position": [
-                5425000,
-                1325001
+                -4425000,
+                1525001
             ]
         },
-        "e46eac7d-f110-4202-bf58-7aaa3615a249": {
+        "fa8361e8-70ec-49da-8ee9-11242b33bfa1": {
             "position": [
-                -4263909,
-                -5425000
+                4425000,
+                4425000
             ]
         }
     },
     "keepouts": {},
     "lines": {
-        "0127129f-8684-4bab-b24c-c408b2737a68": {
-            "from": "837dbe9a-2c3e-455d-a3a9-418768c8dc53",
+        "188e3a59-212f-469e-a24a-9f398448118a": {
+            "from": "5089f7fc-ea94-4b7d-83c2-6a31445d36f1",
             "layer": 20,
-            "to": "68880d3d-05fa-4ff7-bec1-c32b690f2d5f",
+            "to": "1c4c6b79-c141-40b9-8f9d-404db5096fed",
             "width": 150000
         },
-        "1ad67997-2ec6-4b48-be85-18e98eccf538": {
-            "from": "3c291f7f-78aa-48f6-9286-da42fb0abb46",
+        "1f7071ac-8621-42c8-977b-6683c0971cd4": {
+            "from": "5ed08565-57c9-46bb-bc4f-7cd8c46b5100",
             "layer": 20,
-            "to": "927013ea-7c03-4bb6-a3e9-e19105cd744d",
+            "to": "9d7c4ab2-0126-49b1-93d7-684614ac3efa",
             "width": 150000
         },
-        "1f948bbe-6eb2-4180-96fc-3957c394b2c0": {
-            "from": "e46eac7d-f110-4202-bf58-7aaa3615a249",
+        "77c48977-bab9-4b50-aed9-6280af4355b0": {
+            "from": "1c4c6b79-c141-40b9-8f9d-404db5096fed",
             "layer": 20,
-            "to": "837dbe9a-2c3e-455d-a3a9-418768c8dc53",
+            "to": "be3cdc23-14ff-4671-9308-c68e66087097",
             "width": 150000
         },
-        "89122dfd-76ff-46e8-95ca-4270dcfb394c": {
-            "from": "e45e198d-9580-4cfe-a751-e1c6cd55d770",
+        "858c6c8d-2c6e-469d-a8f3-f05155e087cb": {
+            "from": "a3c5954d-b588-4248-872d-645275fad4e9",
             "layer": 20,
-            "to": "32c75fb7-d3e3-497a-ac00-053e6ab0a4fa",
+            "to": "fa8361e8-70ec-49da-8ee9-11242b33bfa1",
             "width": 150000
         },
-        "a71d8a19-1a3a-4a24-bb00-b6782de95139": {
-            "from": "10e18978-9142-47ef-bb24-aafaa106873e",
+        "b0c8c107-7d93-4e92-8d49-857bc96720dc": {
+            "from": "8cc93316-e1e8-43c9-a57a-97516613e360",
             "layer": 20,
-            "to": "e46eac7d-f110-4202-bf58-7aaa3615a249",
+            "to": "5089f7fc-ea94-4b7d-83c2-6a31445d36f1",
             "width": 150000
         },
-        "b5e3c906-9824-4b67-b63e-a5f38f8519d6": {
-            "from": "6b751e30-408c-4ac2-83a5-e843e8a5883f",
+        "b7e122b5-97f2-4082-9d70-2c88c897ba61": {
+            "from": "7a02c05b-696a-4436-b180-1de2e2a6d9e8",
             "layer": 20,
-            "to": "5a29ddc7-ecc8-41cb-8ae9-c27e764db45e",
+            "to": "9f553c3e-2155-4ba0-82b4-286cc8231c55",
             "width": 150000
         },
-        "b922ceb8-86c8-4ea1-801e-6c3b2f6a94ec": {
-            "from": "927013ea-7c03-4bb6-a3e9-e19105cd744d",
+        "d79c4782-d05a-4c63-858f-1c77502c96fb": {
+            "from": "9d7c4ab2-0126-49b1-93d7-684614ac3efa",
             "layer": 20,
-            "to": "6b751e30-408c-4ac2-83a5-e843e8a5883f",
+            "to": "76190a82-6f46-4385-9387-e3a12eb264b5",
             "width": 150000
         },
-        "cb1a53c1-ac14-4935-ab8d-f7d0d2b33879": {
-            "from": "a01d4faf-3d98-4358-b011-997fd6d997dc",
+        "f8066f39-75f2-4fb4-abaa-febdfe0ec654": {
+            "from": "9f553c3e-2155-4ba0-82b4-286cc8231c55",
             "layer": 20,
-            "to": "10e18978-9142-47ef-bb24-aafaa106873e",
+            "to": "5ed08565-57c9-46bb-bc4f-7cd8c46b5100",
             "width": 150000
         }
     },
     "manufacturer": "",
     "models": {},
-    "name": "Capacitor, SMT Canister, 10x10.2 mm",
+    "name": "SMD Aluminium Electrolytic Capacitor, 8x6.7mm",
     "pads": {
-        "9ce29178-a953-44d4-aefe-58c7a16a4c64": {
+        "0432f758-67db-4c20-a2de-0ce69a1d273a": {
             "name": "2",
             "padstack": "8e762581-e1b1-4fb4-81d3-7f8a1cabb97f",
             "parameter_set": {
                 "corner_radius": 250000,
-                "pad_height": 2100000,
-                "pad_width": 4600000
+                "pad_height": 2500000,
+                "pad_width": 4000000
             },
             "placement": {
                 "angle": 0,
                 "mirror": false,
                 "shift": [
-                    4400000,
+                    3050000,
                     0
                 ]
             }
         },
-        "bf007a85-cc3c-4d61-acdb-77a54aa7d188": {
+        "fae1226f-c9a0-4951-9da0-501c6b0b0ff9": {
             "name": "1",
             "padstack": "8e762581-e1b1-4fb4-81d3-7f8a1cabb97f",
             "parameter_set": {
                 "corner_radius": 250000,
-                "pad_height": 2100000,
-                "pad_width": 4600000
+                "pad_height": 2500000,
+                "pad_width": 4000000
             },
             "placement": {
                 "angle": 0,
                 "mirror": false,
                 "shift": [
-                    -4400000,
+                    -3050000,
                     0
                 ]
             }
         }
     },
-    "parameter_program": "13.400mm 10.300mm\nget-parameter [ courtyard_expansion ]\n2 * +xy\nset-polygon [ courtyard rectangle 0.000mm 0.000mm ]",
+    "parameter_program": "10.100mm 8.300mm\nget-parameter [ courtyard_expansion ]\n2 * +xy\nset-polygon [ courtyard rectangle 0.000mm 0.000mm ]",
     "parameter_set": {
         "courtyard_expansion": 250000
     },
     "polygons": {
-        "153dc67a-f6d2-423d-96bc-ea88c045ee6a": {
-            "layer": 40,
-            "parameter_class": "",
-            "vertices": [
-                {
-                    "arc_center": [
-                        0,
-                        0
-                    ],
-                    "arc_reverse": false,
-                    "position": [
-                        -5150000,
-                        4150000
-                    ],
-                    "type": "line"
-                },
-                {
-                    "arc_center": [
-                        0,
-                        0
-                    ],
-                    "arc_reverse": false,
-                    "position": [
-                        -4150000,
-                        5150000
-                    ],
-                    "type": "line"
-                },
-                {
-                    "arc_center": [
-                        0,
-                        0
-                    ],
-                    "arc_reverse": false,
-                    "position": [
-                        5150000,
-                        5150000
-                    ],
-                    "type": "line"
-                },
-                {
-                    "arc_center": [
-                        0,
-                        0
-                    ],
-                    "arc_reverse": false,
-                    "position": [
-                        5150000,
-                        -5150000
-                    ],
-                    "type": "line"
-                },
-                {
-                    "arc_center": [
-                        0,
-                        0
-                    ],
-                    "arc_reverse": false,
-                    "position": [
-                        -4150000,
-                        -5150000
-                    ],
-                    "type": "line"
-                },
-                {
-                    "arc_center": [
-                        0,
-                        0
-                    ],
-                    "arc_reverse": false,
-                    "position": [
-                        -5150000,
-                        -4150000
-                    ],
-                    "type": "line"
-                }
-            ]
-        },
-        "c9f530d5-1fbe-4682-b7e8-c8bb8c8470bd": {
+        "0b98c94a-c1cb-40f2-9601-44006ef9e243": {
             "layer": 50,
             "parameter_class": "",
             "vertices": [
@@ -270,7 +192,19 @@
                     ],
                     "arc_reverse": false,
                     "position": [
-                        -5150000,
+                        -4150000,
+                        3150000
+                    ],
+                    "type": "line"
+                },
+                {
+                    "arc_center": [
+                        0,
+                        0
+                    ],
+                    "arc_reverse": false,
+                    "position": [
+                        -3150000,
                         4150000
                     ],
                     "type": "line"
@@ -282,8 +216,8 @@
                     ],
                     "arc_reverse": false,
                     "position": [
-                        -4150000,
-                        5150000
+                        4150000,
+                        4150000
                     ],
                     "type": "line"
                 },
@@ -294,50 +228,38 @@
                     ],
                     "arc_reverse": false,
                     "position": [
-                        5150000,
-                        5150000
-                    ],
-                    "type": "line"
-                },
-                {
-                    "arc_center": [
-                        0,
-                        0
-                    ],
-                    "arc_reverse": false,
-                    "position": [
-                        5150000,
-                        -5150000
-                    ],
-                    "type": "line"
-                },
-                {
-                    "arc_center": [
-                        0,
-                        0
-                    ],
-                    "arc_reverse": false,
-                    "position": [
-                        -4150000,
-                        -5150000
-                    ],
-                    "type": "line"
-                },
-                {
-                    "arc_center": [
-                        0,
-                        0
-                    ],
-                    "arc_reverse": false,
-                    "position": [
-                        -5150000,
+                        4150000,
                         -4150000
+                    ],
+                    "type": "line"
+                },
+                {
+                    "arc_center": [
+                        0,
+                        0
+                    ],
+                    "arc_reverse": false,
+                    "position": [
+                        -3150000,
+                        -4150000
+                    ],
+                    "type": "line"
+                },
+                {
+                    "arc_center": [
+                        0,
+                        0
+                    ],
+                    "arc_reverse": false,
+                    "position": [
+                        -4150000,
+                        -3150000
                     ],
                     "type": "line"
                 }
             ]
         },
-        "e7e223fc-9ab1-4a10-a164-5a827e2c3ef1": {
+        "1130728f-8756-4831-bb93-f867df389ca6": {
             "layer": 60,
             "parameter_class": "courtyard",
             "vertices": [
@@ -348,8 +270,8 @@
                     ],
                     "arc_reverse": false,
                     "position": [
-                        -6950000,
-                        -5400000
+                        -5300000,
+                        -4400000
                     ],
                     "type": "line"
                 },
@@ -360,8 +282,8 @@
                     ],
                     "arc_reverse": false,
                     "position": [
-                        -6950000,
-                        5400000
+                        -5300000,
+                        4400000
                     ],
                     "type": "line"
                 },
@@ -372,8 +294,8 @@
                     ],
                     "arc_reverse": false,
                     "position": [
-                        6950000,
-                        5400000
+                        5300000,
+                        4400000
                     ],
                     "type": "line"
                 },
@@ -384,8 +306,86 @@
                     ],
                     "arc_reverse": false,
                     "position": [
-                        6950000,
-                        -5400000
+                        5300000,
+                        -4400000
+                    ],
+                    "type": "line"
+                }
+            ]
+        },
+        "ca30d5ed-7484-4ec4-b122-9d8180c7ecc4": {
+            "layer": 40,
+            "parameter_class": "",
+            "vertices": [
+                {
+                    "arc_center": [
+                        0,
+                        0
+                    ],
+                    "arc_reverse": false,
+                    "position": [
+                        -4150000,
+                        3150000
+                    ],
+                    "type": "line"
+                },
+                {
+                    "arc_center": [
+                        0,
+                        0
+                    ],
+                    "arc_reverse": false,
+                    "position": [
+                        -3150000,
+                        4150000
+                    ],
+                    "type": "line"
+                },
+                {
+                    "arc_center": [
+                        0,
+                        0
+                    ],
+                    "arc_reverse": false,
+                    "position": [
+                        4150000,
+                        4150000
+                    ],
+                    "type": "line"
+                },
+                {
+                    "arc_center": [
+                        0,
+                        0
+                    ],
+                    "arc_reverse": false,
+                    "position": [
+                        4150000,
+                        -4150000
+                    ],
+                    "type": "line"
+                },
+                {
+                    "arc_center": [
+                        0,
+                        0
+                    ],
+                    "arc_reverse": false,
+                    "position": [
+                        -3150000,
+                        -4150000
+                    ],
+                    "type": "line"
+                },
+                {
+                    "arc_center": [
+                        0,
+                        0
+                    ],
+                    "arc_reverse": false,
+                    "position": [
+                        -4150000,
+                        -3150000
                     ],
                     "type": "line"
                 }
@@ -409,24 +409,24 @@
         "electrolytic"
     ],
     "texts": {
-        "b1adc2ce-a314-40bb-8561-6f6082ce5b0b": {
+        "322a69b3-cf5b-45de-8f35-a659e78fee18": {
             "font": "simplex",
             "from_smash": false,
             "layer": 20,
             "origin": "center",
             "placement": {
                 "angle": 0,
-                "mirror": true,
+                "mirror": false,
                 "shift": [
-                    5100000,
-                    6400000
+                    -3400000,
+                    5600000
                 ]
             },
             "size": 1000000,
             "text": "$RD",
             "width": 150000
         },
-        "ef2c304d-ad63-47d9-ba93-7a6a43692100": {
+        "417eceaa-66aa-421a-b66d-0cf1091a7b8f": {
             "font": "simplex",
             "from_smash": false,
             "layer": 50,
@@ -435,15 +435,15 @@
                 "angle": 0,
                 "mirror": false,
                 "shift": [
-                    -4900000,
+                    -3750000,
                     0
                 ]
             },
-            "size": 2000000,
+            "size": 1500000,
             "text": "$RD",
             "width": 0
         }
     },
     "type": "package",
-    "uuid": "c6d21417-99ca-4767-9a31-bce58cef13d8"
+    "uuid": "64af55a2-d42c-41ef-93a9-52a6c6e37939"
 }
