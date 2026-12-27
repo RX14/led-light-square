@@ -1,7 +1,7 @@
 {
     "MPN": [
         false,
-        "SK16"
+        "SK18"
     ],
     "base": "e6aa2020-1559-4b66-aa74-f029c90de4bd",
     "datasheet": [
@@ -10,7 +10,7 @@
     ],
     "description": [
         false,
-        "Schottky Diode 1A, 60 Vrrm, 48Vdc, 0.7 Vf"
+        "Schottky Diode 1A, 80 Vrrm, 0.86 Vf"
     ],
     "inherit_model": true,
     "inherit_tags": true,
@@ -22,7 +22,7 @@
     "parametric": {},
     "tags": [],
     "type": "part",
-    "uuid": "1b6429f7-3350-4310-a7f9-256677ffc0d7",
+    "uuid": "ebec51ca-722a-4e68-8f59-ccc70d5c9902",
     "value": [
         true,
         "base SMA schottky diode"
