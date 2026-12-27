@@ -4062,15 +4062,6 @@
                 "hole_pth"
             ],
             "polygon": "b0438ebc-bd47-459a-adfe-3d70e30f938b"
-        },
-        "e2ab4cb3-77fc-4d63-acad-a1ef23f4184e": {
-            "all_cu_layers": false,
-            "exposed_cu_only": false,
-            "keepout_class": "",
-            "patch_types_cu": [
-                "plane"
-            ],
-            "polygon": "4731c1fc-1881-4284-a02b-4fc51867c76d"
         }
     },
     "lines": {},
@@ -9170,7 +9161,7 @@
             "from_rules": true,
             "net": "fa7ed24a-c4de-4c2d-bd33-a1f4a47a62d6",
             "polygon": "6ee622b3-445d-4dc8-8800-aa147e2751bb",
-            "priority": 9,
+            "priority": 7,
             "settings": {
                 "angle": 0,
                 "connect_style": "solid",
@@ -11277,60 +11268,6 @@
                     "position": [
                         45200000,
                         -31900000
-                    ],
-                    "type": "line"
-                }
-            ]
-        },
-        "4731c1fc-1881-4284-a02b-4fc51867c76d": {
-            "layer": 0,
-            "parameter_class": "",
-            "vertices": [
-                {
-                    "arc_center": [
-                        0,
-                        0
-                    ],
-                    "arc_reverse": false,
-                    "position": [
-                        39400000,
-                        -28400000
-                    ],
-                    "type": "line"
-                },
-                {
-                    "arc_center": [
-                        0,
-                        0
-                    ],
-                    "arc_reverse": false,
-                    "position": [
-                        43200000,
-                        -28400000
-                    ],
-                    "type": "line"
-                },
-                {
-                    "arc_center": [
-                        0,
-                        0
-                    ],
-                    "arc_reverse": false,
-                    "position": [
-                        43200000,
-                        -27900000
-                    ],
-                    "type": "line"
-                },
-                {
-                    "arc_center": [
-                        0,
-                        0
-                    ],
-                    "arc_reverse": false,
-                    "position": [
-                        39400000,
-                        -27900000
                     ],
                     "type": "line"
                 }
