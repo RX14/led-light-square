@@ -4448,8 +4448,10 @@
                     -45500000
                 ]
             },
-            "smashed": false,
-            "texts": []
+            "smashed": true,
+            "texts": [
+                "059e7299-21e4-4f83-a61d-cd0f0f6b37a8"
+            ]
         },
         "1955fcce-0014-42f5-8120-0fc739d69d29": {
             "component": "26a55a11-03a9-46d5-b4d1-6ab923e5a4f8",
@@ -4480,8 +4482,10 @@
                     10000000
                 ]
             },
-            "smashed": false,
-            "texts": []
+            "smashed": true,
+            "texts": [
+                "6ad257b6-0f4a-41a0-8dca-397058d2357e"
+            ]
         },
         "1b208a27-648e-43f9-a426-dd1d65b13a00": {
             "component": "510e1d3b-2ccb-4078-8423-4836d8d552cc",
@@ -4996,8 +5000,10 @@
                     -45500000
                 ]
             },
-            "smashed": false,
-            "texts": []
+            "smashed": true,
+            "texts": [
+                "2a8b07fa-e524-4c75-8887-899c3ffefd03"
+            ]
         },
         "517eab93-106c-4320-9b69-29bde0701079": {
             "component": "4af27a4a-89ac-4baa-bd80-578b90d0d4fb",
@@ -5114,8 +5120,10 @@
                     10000000
                 ]
             },
-            "smashed": false,
-            "texts": []
+            "smashed": true,
+            "texts": [
+                "7d4500a3-6c89-4732-aed7-abcbae884fc0"
+            ]
         },
         "594bb846-e7eb-4daa-bfb5-5d994a71ee51": {
             "component": "d571d16a-3dca-437b-9ff3-2d21a80de35e",
@@ -5130,8 +5138,10 @@
                     45500000
                 ]
             },
-            "smashed": false,
-            "texts": []
+            "smashed": true,
+            "texts": [
+                "880f48d6-8a42-4b64-a06b-72a5a76b6e7c"
+            ]
         },
         "5a8a4378-4594-4207-aab5-507744e2fc41": {
             "component": "2a3ef178-49b0-4e88-8f8d-60e809bb397e",
@@ -5476,8 +5486,10 @@
                     -10000000
                 ]
             },
-            "smashed": false,
-            "texts": []
+            "smashed": true,
+            "texts": [
+                "c018739f-d88f-486e-ae40-42b665b47f32"
+            ]
         },
         "72519a9a-bec0-4b19-a786-441c9e7fa959": {
             "component": "b1899aff-3e6c-4b16-949f-f95044621ef1",
@@ -5640,8 +5652,10 @@
                     45500000
                 ]
             },
-            "smashed": false,
-            "texts": []
+            "smashed": true,
+            "texts": [
+                "67a9e0f4-3157-405b-8906-ffa9bcabe160"
+            ]
         },
         "83df0652-4403-478b-ab24-b839f73e333a": {
             "component": "3ce62454-8db7-4386-8ce1-4a5ee9729439",
@@ -6086,8 +6100,10 @@
                     45500000
                 ]
             },
-            "smashed": false,
-            "texts": []
+            "smashed": true,
+            "texts": [
+                "b0369dec-27e9-44cd-a2f9-5238694e97b2"
+            ]
         },
         "ae93374c-cfeb-4d15-94e2-cbe4a6c4dd0a": {
             "component": "6c963095-7222-4688-934b-0154ceefea86",
@@ -6404,8 +6420,10 @@
                     -10000000
                 ]
             },
-            "smashed": false,
-            "texts": []
+            "smashed": true,
+            "texts": [
+                "9e98dd1f-fad4-4104-9f47-4883f3dce0bb"
+            ]
         },
         "c74d4aaf-3aab-4e7d-abc6-ae42cc36581c": {
             "component": "d4e7df7e-3bf4-4e20-b404-d3f97fb3fbe2",
@@ -6454,8 +6472,10 @@
                     -45500000
                 ]
             },
-            "smashed": false,
-            "texts": []
+            "smashed": true,
+            "texts": [
+                "29c0440c-a16c-46de-83f5-c1b64caebb87"
+            ]
         },
         "d1f528a1-b41e-4ea4-a43f-713da01f30df": {
             "component": "3fe12591-4d13-4574-9cc1-159ac4eb0ec3",
@@ -6486,8 +6506,10 @@
                     5050000
                 ]
             },
-            "smashed": false,
-            "texts": []
+            "smashed": true,
+            "texts": [
+                "42d6f6df-e835-47da-972d-6e49aa0bbf59"
+            ]
         },
         "d5e7df98-8479-4906-8e00-4c30af0bbf18": {
             "component": "6c22eeb8-7f87-4ca3-8f53-81d204db8606",
@@ -6936,8 +6958,10 @@
                     4800000
                 ]
             },
-            "smashed": false,
-            "texts": []
+            "smashed": true,
+            "texts": [
+                "4fa4e9fd-5fb3-4f80-a092-0e17f2e92763"
+            ]
         }
     },
     "pdf_export_settings": {
@@ -17870,6 +17894,23 @@
             "text": "$RD",
             "width": 150000
         },
+        "059e7299-21e4-4f83-a61d-cd0f0f6b37a8": {
+            "font": "simplex",
+            "from_smash": true,
+            "layer": 20,
+            "origin": "center",
+            "placement": {
+                "angle": 0,
+                "mirror": false,
+                "shift": [
+                    -11000000,
+                    -42000000
+                ]
+            },
+            "size": 1000000,
+            "text": "Vin",
+            "width": 150000
+        },
         "062863ef-3711-40c2-b1df-d116582d7a09": {
             "font": "simplex",
             "from_smash": true,
@@ -17902,6 +17943,40 @@
             },
             "size": 1000000,
             "text": "$RD",
+            "width": 150000
+        },
+        "29c0440c-a16c-46de-83f5-c1b64caebb87": {
+            "font": "simplex",
+            "from_smash": true,
+            "layer": 20,
+            "origin": "center",
+            "placement": {
+                "angle": 0,
+                "mirror": false,
+                "shift": [
+                    -6200000,
+                    -42000000
+                ]
+            },
+            "size": 1000000,
+            "text": "GND",
+            "width": 150000
+        },
+        "2a8b07fa-e524-4c75-8887-899c3ffefd03": {
+            "font": "simplex",
+            "from_smash": true,
+            "layer": 20,
+            "origin": "center",
+            "placement": {
+                "angle": 16384,
+                "mirror": false,
+                "shift": [
+                    7300000,
+                    -48500000
+                ]
+            },
+            "size": 1000000,
+            "text": "comm",
             "width": 150000
         },
         "2d9ee60b-a2bc-405a-aeba-e0858498e0de": {
@@ -17953,6 +18028,40 @@
             },
             "size": 1000000,
             "text": "$RD",
+            "width": 150000
+        },
+        "42d6f6df-e835-47da-972d-6e49aa0bbf59": {
+            "font": "simplex",
+            "from_smash": true,
+            "layer": 20,
+            "origin": "center",
+            "placement": {
+                "angle": 49152,
+                "mirror": false,
+                "shift": [
+                    42000000,
+                    6450000
+                ]
+            },
+            "size": 1000000,
+            "text": "GND",
+            "width": 150000
+        },
+        "4fa4e9fd-5fb3-4f80-a092-0e17f2e92763": {
+            "font": "simplex",
+            "from_smash": true,
+            "layer": 20,
+            "origin": "center",
+            "placement": {
+                "angle": 16384,
+                "mirror": false,
+                "shift": [
+                    -41900000,
+                    3300000
+                ]
+            },
+            "size": 1000000,
+            "text": "GND",
             "width": 150000
         },
         "534e4901-abb1-46bf-b550-039003001d8b": {
@@ -18040,6 +18149,23 @@
             "text": "$RD",
             "width": 150000
         },
+        "67a9e0f4-3157-405b-8906-ffa9bcabe160": {
+            "font": "simplex",
+            "from_smash": true,
+            "layer": 20,
+            "origin": "center",
+            "placement": {
+                "angle": 0,
+                "mirror": false,
+                "shift": [
+                    -6400000,
+                    42000000
+                ]
+            },
+            "size": 1000000,
+            "text": "GND",
+            "width": 150000
+        },
         "67eb72a0-c90b-4357-9ad2-ade18dc51770": {
             "font": "simplex",
             "from_smash": true,
@@ -18089,6 +18215,23 @@
             },
             "size": 1000000,
             "text": "$RD",
+            "width": 150000
+        },
+        "6ad257b6-0f4a-41a0-8dca-397058d2357e": {
+            "font": "simplex",
+            "from_smash": true,
+            "layer": 20,
+            "origin": "center",
+            "placement": {
+                "angle": 16384,
+                "mirror": false,
+                "shift": [
+                    -42000000,
+                    9950000
+                ]
+            },
+            "size": 1000000,
+            "text": "Vin",
             "width": 150000
         },
         "6b7fe432-13ce-4136-9fcc-cdc9fbcd321d": {
@@ -18193,6 +18336,40 @@
             "text": "$RD",
             "width": 150000
         },
+        "7d4500a3-6c89-4732-aed7-abcbae884fc0": {
+            "font": "simplex",
+            "from_smash": true,
+            "layer": 20,
+            "origin": "center",
+            "placement": {
+                "angle": 0,
+                "mirror": false,
+                "shift": [
+                    43000000,
+                    12500000
+                ]
+            },
+            "size": 1000000,
+            "text": "Vin",
+            "width": 150000
+        },
+        "880f48d6-8a42-4b64-a06b-72a5a76b6e7c": {
+            "font": "simplex",
+            "from_smash": true,
+            "layer": 20,
+            "origin": "center",
+            "placement": {
+                "angle": 49152,
+                "mirror": false,
+                "shift": [
+                    12700000,
+                    48500000
+                ]
+            },
+            "size": 1000000,
+            "text": "comm",
+            "width": 150000
+        },
         "8bd3203d-c57d-4e52-a066-2ad2a59dcd00": {
             "font": "simplex",
             "from_smash": true,
@@ -18225,6 +18402,23 @@
             },
             "size": 1000000,
             "text": "$RD",
+            "width": 150000
+        },
+        "9e98dd1f-fad4-4104-9f47-4883f3dce0bb": {
+            "font": "simplex",
+            "from_smash": true,
+            "layer": 20,
+            "origin": "center",
+            "placement": {
+                "angle": 32768,
+                "mirror": false,
+                "shift": [
+                    48500000,
+                    -12700000
+                ]
+            },
+            "size": 1000000,
+            "text": "comm",
             "width": 150000
         },
         "a28fb265-7dc9-4c38-840f-67b9ad948fbb": {
@@ -18312,6 +18506,23 @@
             "text": "$RD",
             "width": 150000
         },
+        "b0369dec-27e9-44cd-a2f9-5238694e97b2": {
+            "font": "simplex",
+            "from_smash": true,
+            "layer": 20,
+            "origin": "center",
+            "placement": {
+                "angle": 0,
+                "mirror": false,
+                "shift": [
+                    -10900000,
+                    41900000
+                ]
+            },
+            "size": 1000000,
+            "text": "Vin",
+            "width": 150000
+        },
         "b1e45a6f-c79f-426a-ab01-9b6afd98874f": {
             "font": "simplex",
             "from_smash": true,
@@ -18361,6 +18572,23 @@
             },
             "size": 1000000,
             "text": "$RD",
+            "width": 150000
+        },
+        "c018739f-d88f-486e-ae40-42b665b47f32": {
+            "font": "simplex",
+            "from_smash": true,
+            "layer": 20,
+            "origin": "center",
+            "placement": {
+                "angle": 0,
+                "mirror": false,
+                "shift": [
+                    -48500000,
+                    -7300000
+                ]
+            },
+            "size": 1000000,
+            "text": "comm",
             "width": 150000
         },
         "c0454b59-9c27-446f-a8b2-0b086316eaee": {
