@@ -4552,8 +4552,10 @@
                     29999999
                 ]
             },
-            "smashed": false,
-            "texts": []
+            "smashed": true,
+            "texts": [
+                "2951278e-53a0-41fa-ba0e-342184f79b37"
+            ]
         },
         "22f6533c-19f5-4ce1-8c90-a0ea77364f9d": {
             "component": "51aa2ed6-fc28-423e-a9f1-6ca73d6ae3fe",
@@ -17939,6 +17941,23 @@
                 "shift": [
                     3000000,
                     -32400000
+                ]
+            },
+            "size": 1000000,
+            "text": "$RD",
+            "width": 150000
+        },
+        "2951278e-53a0-41fa-ba0e-342184f79b37": {
+            "font": "simplex",
+            "from_smash": true,
+            "layer": 20,
+            "origin": "center",
+            "placement": {
+                "angle": 49152,
+                "mirror": false,
+                "shift": [
+                    40500000,
+                    33399999
                 ]
             },
             "size": 1000000,
