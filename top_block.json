@@ -56,6 +56,24 @@
             "tag": "adc2c6c1-a888-497e-9f3c-dac6584681d3",
             "value": ""
         },
+        "00d20899-e47c-4fe1-b893-b4042804aa65": {
+            "alt_pins": {},
+            "connections": {
+                "48af78e5-730e-44eb-977a-cf188e4fcb39/6a44037c-65e2-4876-9359-42890048841d": {
+                    "net": "99bb9a17-6ce4-4b5c-bd35-67c9f1241703"
+                },
+                "48af78e5-730e-44eb-977a-cf188e4fcb39/dda0ec99-5d70-4fbe-a8db-897542e7554e": {
+                    "net": "3b9e4947-a30b-4737-87b3-9aa0e8f632f7"
+                }
+            },
+            "entity": "3ce770af-7be0-4f72-b2af-2c8010911aaf",
+            "group": "00000000-0000-0000-0000-000000000000",
+            "part": "43d01214-4600-439d-89ec-0ee900a5cc05",
+            "pin_names": {},
+            "refdes": "R140",
+            "tag": "306e991d-1505-43c2-b775-51818cb20c7b",
+            "value": ""
+        },
         "01319403-5804-4ff2-8f78-1a1c949f4284": {
             "alt_pins": {},
             "connections": {
@@ -336,6 +354,24 @@
             "pin_names": {},
             "refdes": "J108",
             "tag": "655e438d-f019-4b71-b962-d7068dd97e64",
+            "value": ""
+        },
+        "1f4e8a06-4957-4b14-89ec-f5c527e38325": {
+            "alt_pins": {},
+            "connections": {
+                "48af78e5-730e-44eb-977a-cf188e4fcb39/6a44037c-65e2-4876-9359-42890048841d": {
+                    "net": "99bb9a17-6ce4-4b5c-bd35-67c9f1241703"
+                },
+                "48af78e5-730e-44eb-977a-cf188e4fcb39/dda0ec99-5d70-4fbe-a8db-897542e7554e": {
+                    "net": "fa7ed24a-c4de-4c2d-bd33-a1f4a47a62d6"
+                }
+            },
+            "entity": "3ce770af-7be0-4f72-b2af-2c8010911aaf",
+            "group": "00000000-0000-0000-0000-000000000000",
+            "part": "43d01214-4600-439d-89ec-0ee900a5cc05",
+            "pin_names": {},
+            "refdes": "R139",
+            "tag": "306e991d-1505-43c2-b775-51818cb20c7b",
             "value": ""
         },
         "1fe7abdf-700b-45ad-87bf-21731010a2fb": {

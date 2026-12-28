@@ -732,6 +732,12 @@
                 -18800000
             ]
         },
+        "217e6bea-1dfb-4409-868a-fe5ecff99e02": {
+            "position": [
+                39500000,
+                11000000
+            ]
+        },
         "21da2c35-0b36-4579-91f5-931ab6e17a4b": {
             "position": [
                 -5000000,
@@ -1134,6 +1140,12 @@
                 -35600000
             ]
         },
+        "381dfdef-5dc1-43f9-b6df-7911f0aed0ef": {
+            "position": [
+                39500000,
+                10050527
+            ]
+        },
         "39192703-88b0-4fad-afe7-1dc5ef6a1dd6": {
             "position": [
                 -6600000,
@@ -1168,6 +1180,12 @@
             "position": [
                 19799999,
                 33700000
+            ]
+        },
+        "3a633c18-709a-4c4b-813a-2790bb3332d6": {
+            "position": [
+                42775000,
+                10925000
             ]
         },
         "3afa77b2-d6af-4a94-8314-ec326271df37": {
@@ -1938,6 +1956,12 @@
                 -48690020
             ]
         },
+        "6f4f0615-1805-4b81-b1b8-c805cbc91e48": {
+            "position": [
+                46906164,
+                -14456164
+            ]
+        },
         "6ffc3a5f-d84c-40d7-b786-d48376549129": {
             "position": [
                 9900000,
@@ -2530,6 +2554,12 @@
             "position": [
                 -43200000,
                 -46500000
+            ]
+        },
+        "9303862e-2566-4a14-8202-d864ce618d36": {
+            "position": [
+                41900000,
+                11800000
             ]
         },
         "93413c3a-85cf-46aa-897b-3761e5e38ced": {
@@ -3682,6 +3712,12 @@
             "position": [
                 30463495,
                 -8649989
+            ]
+        },
+        "e2a9447b-dacc-47bc-b477-25f88e5e54a6": {
+            "position": [
+                39950000,
+                11450000
             ]
         },
         "e3007554-79a8-49d4-ba99-d3e88c046abc": {
@@ -4871,6 +4907,22 @@
                 "aeac5e94-6e66-4997-b861-986133c6028f"
             ]
         },
+        "3a335d46-8847-4378-8009-2e6c0441df94": {
+            "component": "1f4e8a06-4957-4b14-89ec-f5c527e38325",
+            "fixed": false,
+            "flip": false,
+            "omit_silkscreen": false,
+            "placement": {
+                "angle": 32768,
+                "mirror": false,
+                "shift": [
+                    46100000,
+                    -14400000
+                ]
+            },
+            "smashed": false,
+            "texts": []
+        },
         "3b90b1fb-28e3-41d8-b247-f7eb0df4ee76": {
             "component": "5c19af7a-370c-4cbb-8572-0e824ee40fe6",
             "fixed": false,
@@ -5125,6 +5177,24 @@
             "smashed": true,
             "texts": [
                 "7d4500a3-6c89-4732-aed7-abcbae884fc0"
+            ]
+        },
+        "590ecad6-b4ec-4656-bc92-5fc6adb9babe": {
+            "component": "00d20899-e47c-4fe1-b893-b4042804aa65",
+            "fixed": false,
+            "flip": false,
+            "omit_silkscreen": false,
+            "placement": {
+                "angle": 32768,
+                "mirror": false,
+                "shift": [
+                    40700000,
+                    11800000
+                ]
+            },
+            "smashed": true,
+            "texts": [
+                "5f934ec3-6efe-46a4-bfcb-3bcf4d661d88"
             ]
         },
         "594bb846-e7eb-4daa-bfb5-5d994a71ee51": {
@@ -18151,6 +18221,23 @@
             "text": "$RD",
             "width": 150000
         },
+        "5f934ec3-6efe-46a4-bfcb-3bcf4d661d88": {
+            "font": "simplex",
+            "from_smash": true,
+            "layer": 20,
+            "origin": "center",
+            "placement": {
+                "angle": 32768,
+                "mirror": false,
+                "shift": [
+                    39200000,
+                    11800000
+                ]
+            },
+            "size": 1000000,
+            "text": "$RD",
+            "width": 150000
+        },
         "63f66c89-a32b-40fd-8b86-0c2921070649": {
             "font": "simplex",
             "from_smash": true,
@@ -21006,6 +21093,20 @@
             "width": 200000,
             "width_from_net_class": false
         },
+        "2dc79628-1e53-4dae-b443-94c2ab9a74a6": {
+            "from": {
+                "junc": "9303862e-2566-4a14-8202-d864ce618d36",
+                "pad": null
+            },
+            "layer": 0,
+            "locked": false,
+            "to": {
+                "junc": "3a633c18-709a-4c4b-813a-2790bb3332d6",
+                "pad": null
+            },
+            "width": 200000,
+            "width_from_net_class": false
+        },
         "2dc8cce5-bfb8-425a-9257-f31c20d5efc8": {
             "center": [
                 31241400,
@@ -22748,6 +22849,20 @@
             "width": 200000,
             "width_from_net_class": false
         },
+        "5591b982-5951-4cec-bcf1-66ff23c7b3e1": {
+            "from": {
+                "junc": null,
+                "pad": "590ecad6-b4ec-4656-bc92-5fc6adb9babe/6dd73a26-6e83-43b6-8317-09836acef67d"
+            },
+            "layer": 0,
+            "locked": false,
+            "to": {
+                "junc": "e2a9447b-dacc-47bc-b477-25f88e5e54a6",
+                "pad": null
+            },
+            "width": 200000,
+            "width_from_net_class": false
+        },
         "55eab6c7-7c79-4c77-a0ca-d20faab7946c": {
             "from": {
                 "junc": "54c90545-642c-4fa3-adcb-fcf333f2f9ac",
@@ -22960,6 +23075,20 @@
                 "pad": null
             },
             "width": 400000,
+            "width_from_net_class": false
+        },
+        "5b5db385-606e-467f-b68c-1efb64cbac5e": {
+            "from": {
+                "junc": "6f4f0615-1805-4b81-b1b8-c805cbc91e48",
+                "pad": null
+            },
+            "layer": 0,
+            "locked": false,
+            "to": {
+                "junc": "56aa9bac-def1-4c86-ac0b-c650c9a179c0",
+                "pad": null
+            },
+            "width": 200000,
             "width_from_net_class": false
         },
         "5b637244-1d6f-40a0-89a0-5210e9d3f907": {
@@ -23385,6 +23514,20 @@
             "locked": false,
             "to": {
                 "junc": "2e6a4f24-1f67-432d-8980-1ce2eb225888",
+                "pad": null
+            },
+            "width": 200000,
+            "width_from_net_class": false
+        },
+        "62689e7d-3cb2-4e74-9976-5ed7dd42adf1": {
+            "from": {
+                "junc": "e2a9447b-dacc-47bc-b477-25f88e5e54a6",
+                "pad": null
+            },
+            "layer": 0,
+            "locked": false,
+            "to": {
+                "junc": "217e6bea-1dfb-4409-868a-fe5ecff99e02",
                 "pad": null
             },
             "width": 200000,
@@ -26436,6 +26579,20 @@
             "width": 200000,
             "width_from_net_class": false
         },
+        "a3c64af3-371e-4b2a-aa89-7b660af8fe40": {
+            "from": {
+                "junc": null,
+                "pad": "590ecad6-b4ec-4656-bc92-5fc6adb9babe/63256dd2-2eab-46fe-9201-b2e553476e98"
+            },
+            "layer": 0,
+            "locked": false,
+            "to": {
+                "junc": "9303862e-2566-4a14-8202-d864ce618d36",
+                "pad": null
+            },
+            "width": 200000,
+            "width_from_net_class": false
+        },
         "a40dd296-ead0-4092-b259-a6aa10eb9810": {
             "from": {
                 "junc": "52dbcec2-fa6d-482c-b92a-d7928dc58cd6",
@@ -27289,6 +27446,20 @@
             "locked": false,
             "to": {
                 "junc": "d0413891-93e9-46b9-b6c6-24c9b67cf5d2",
+                "pad": null
+            },
+            "width": 200000,
+            "width_from_net_class": false
+        },
+        "bbe17e85-f30f-4aa3-a565-43b0cbe82876": {
+            "from": {
+                "junc": "217e6bea-1dfb-4409-868a-fe5ecff99e02",
+                "pad": null
+            },
+            "layer": 0,
+            "locked": false,
+            "to": {
+                "junc": "381dfdef-5dc1-43f9-b6df-7911f0aed0ef",
                 "pad": null
             },
             "width": 200000,
@@ -28206,20 +28377,6 @@
             "width": 200000,
             "width_from_net_class": false
         },
-        "d1352748-baef-4e9a-b195-6ebc5bd34a5c": {
-            "from": {
-                "junc": "0e7cb42f-8b6a-4195-ba7e-9e5350172bc6",
-                "pad": null
-            },
-            "layer": 0,
-            "locked": false,
-            "to": {
-                "junc": null,
-                "pad": "55baf236-5ff8-4a27-b40b-479d31ec87e1/f28a1e5b-da49-4168-93ab-785c6d4b1115"
-            },
-            "width": 400000,
-            "width_from_net_class": true
-        },
         "d16b8e95-9bb0-449e-8725-0cbe6c759d29": {
             "center": [
                 46401900,
@@ -28294,6 +28451,20 @@
             "to": {
                 "junc": "0ae640ac-4127-450c-aa5f-ebf589ae1b23",
                 "pad": null
+            },
+            "width": 200000,
+            "width_from_net_class": false
+        },
+        "d264be02-bc51-4214-92ea-6df37343fa9b": {
+            "from": {
+                "junc": "3a633c18-709a-4c4b-813a-2790bb3332d6",
+                "pad": null
+            },
+            "layer": 0,
+            "locked": false,
+            "to": {
+                "junc": null,
+                "pad": "55baf236-5ff8-4a27-b40b-479d31ec87e1/f28a1e5b-da49-4168-93ab-785c6d4b1115"
             },
             "width": 200000,
             "width_from_net_class": false
@@ -28741,6 +28912,20 @@
             "locked": false,
             "to": {
                 "junc": "01b96c69-27a1-4dbd-a065-0b6eda788f2a",
+                "pad": null
+            },
+            "width": 200000,
+            "width_from_net_class": false
+        },
+        "da33ceec-712c-4935-8068-8992ed03c021": {
+            "from": {
+                "junc": null,
+                "pad": "3a335d46-8847-4378-8009-2e6c0441df94/63256dd2-2eab-46fe-9201-b2e553476e98"
+            },
+            "layer": 0,
+            "locked": false,
+            "to": {
+                "junc": "6f4f0615-1805-4b81-b1b8-c805cbc91e48",
                 "pad": null
             },
             "width": 200000,
